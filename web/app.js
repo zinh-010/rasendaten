@@ -431,6 +431,198 @@ function viewVorschau() {
   );
 }
 
+/* ------------------------------------------------------- Wettbewerbswahl --- */
+
+/**
+ * Die Wettbewerbsauswahl als dreistufige Liste: Liga, dann Saison, dann Gruppe.
+ *
+ * Eine flache Liste funktioniert bis etwa ein Dutzend Einträge. Mit dem
+ * gesamten Aktivbereich eines Verbands sind es zwanzig, mit Junioren und
+ * weiteren Verbänden Hunderte - dann muss die Struktur der Daten auch die
+ * Struktur der Bedienung sein.
+ */
+
+/** Sortierschlüssel: 2. Liga vor 3. Liga vor … , Cups danach. */
+function competitionOrder(name) {
+  const m = String(name ?? '').match(/^(\d+)\.\s*Liga/);
+  return m ? Number(m[1]) : 100;
+}
+
+/** index.json -> { Liga: { Saison: [Wettbewerbe] } } */
+function buildHierarchy() {
+  const tree = new Map();
+  for (const c of state.index?.competitions ?? []) {
+    const top = c.type === 'cup' ? c.label : (c.league ?? c.label);
+    if (!tree.has(top)) tree.set(top, new Map());
+    const seasons = tree.get(top);
+    if (!seasons.has(c.seasonLabel)) seasons.set(c.seasonLabel, []);
+    seasons.get(c.seasonLabel).push(c);
+  }
+  for (const seasons of tree.values()) {
+    for (const list of seasons.values()) {
+      list.sort((a, b) => String(a.group ?? '').localeCompare(String(b.group ?? ''), 'de', { numeric: true }));
+    }
+  }
+  return new Map(
+    [...tree.entries()].sort(
+      (a, b) => competitionOrder(a[0]) - competitionOrder(b[0]) || a[0].localeCompare(b[0]),
+    ),
+  );
+}
+
+const competitionLabel = (c) =>
+  c
+    ? [c.type === 'cup' ? c.label : c.league ?? c.label, c.group, c.seasonLabel].filter(Boolean).join(' · ')
+    : '–';
+
+function updatePickerLabel() {
+  const current = (state.index?.competitions ?? []).find((c) => c.key === state.key);
+  const el = document.getElementById('picker-value');
+  if (el) el.textContent = competitionLabel(current);
+}
+
+/** Wettbewerb wechseln - der eine Weg, den alle Aufrufer benutzen. */
+async function switchCompetition(key) {
+  if (!key || key === state.key) return;
+  await loadCompetition(key);
+  updatePickerLabel();
+  applyHash();
+  render();
+}
+
+function closePicker() {
+  document.querySelector('#picker .picker__panel')?.remove();
+  document.getElementById('picker-button')?.setAttribute('aria-expanded', 'false');
+}
+
+function openPicker() {
+  const box = document.getElementById('picker');
+  if (!box || box.querySelector('.picker__panel')) return closePicker();
+  document.getElementById('picker-button')?.setAttribute('aria-expanded', 'true');
+
+  const tree = buildHierarchy();
+  const current = (state.index?.competitions ?? []).find((c) => c.key === state.key);
+  const currentTop = current ? (current.type === 'cup' ? current.label : current.league ?? current.label) : null;
+
+  const sel = { top: currentTop ?? [...tree.keys()][0], season: current?.seasonLabel ?? null };
+
+  const panel = h('div', { class: 'picker__panel' });
+  box.append(panel);
+
+  const draw = () => {
+    const seasons = tree.get(sel.top) ?? new Map();
+    const seasonKeys = [...seasons.keys()].sort((a, b) => b.localeCompare(a));
+    if (!seasonKeys.includes(sel.season)) sel.season = seasonKeys[0] ?? null;
+    const groups = seasons.get(sel.season) ?? [];
+
+    const col = (title, items) =>
+      h('div', { class: 'picker__col' }, h('div', { class: 'picker__col-title' }, title), items);
+
+    panel.replaceChildren(
+      col(
+        'Wettbewerb',
+        [...tree.keys()].map((top) =>
+          h(
+            'button',
+            {
+              class: 'picker__item',
+              type: 'button',
+              'aria-selected': String(top === sel.top),
+              // stopPropagation ist noetig: draw() ersetzt den geklickten
+              // Knoten, danach liegt er ausserhalb des DOM - der Schliessen-
+              // Handler am Document haelte den Klick sonst fuer "daneben".
+              onclick: (e) => {
+                e.stopPropagation();
+                sel.top = top;
+                sel.season = null;
+                draw();
+              },
+            },
+            top,
+            h('small', {}, `${[...(tree.get(top)?.values() ?? [])].flat().length}`),
+          ),
+        ),
+      ),
+      col(
+        'Saison',
+        seasonKeys.map((s) =>
+          h(
+            'button',
+            {
+              class: 'picker__item',
+              type: 'button',
+              'aria-selected': String(s === sel.season),
+              onclick: (e) => {
+                e.stopPropagation();
+                sel.season = s;
+                draw();
+              },
+            },
+            s,
+          ),
+        ),
+      ),
+      // Bei nur einem Eintrag (Cup) wäre eine Gruppenspalte sinnlos.
+      groups.length > 1 || groups[0]?.group
+        ? col(
+            'Gruppe',
+            groups.map((c) =>
+              h(
+                'button',
+                {
+                  class: 'picker__item',
+                  type: 'button',
+                  'aria-selected': String(c.key === state.key),
+                  onclick: () => {
+                    closePicker();
+                    switchCompetition(c.key);
+                  },
+                },
+                c.group ?? c.label,
+                c.matches ? h('small', {}, `${c.matches} Sp`) : null,
+              ),
+            ),
+          )
+        : col(
+            'Öffnen',
+            groups.map((c) =>
+              h(
+                'button',
+                {
+                  class: 'picker__item',
+                  type: 'button',
+                  'aria-selected': String(c.key === state.key),
+                  onclick: () => {
+                    closePicker();
+                    switchCompetition(c.key);
+                  },
+                },
+                c.label,
+              ),
+            ),
+          ),
+    );
+  };
+
+  draw();
+}
+
+function initPicker() {
+  const btn = document.getElementById('picker-button');
+  if (!btn) return;
+  btn.addEventListener('click', (e) => {
+    e.stopPropagation();
+    openPicker();
+  });
+  document.addEventListener('click', (e) => {
+    if (!document.getElementById('picker')?.contains(e.target)) closePicker();
+  });
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closePicker();
+  });
+  updatePickerLabel();
+}
+
 /* --------------------------------------------------------------- Suche --- */
 
 /**
@@ -570,25 +762,14 @@ function closeSearch() {
 
 /** Mannschaft öffnen, egal in welchem Wettbewerb sie erfasst ist. */
 async function openTeamAnywhere(entry) {
-  const target = entry.competitions?.[0];
-  if (target && target.key !== state.key) {
-    await loadCompetition(target.key);
-    const select = document.getElementById('competition-select');
-    if (select) select.value = target.key;
-    render();
-  }
+  await switchCompetition(entry.competitions?.[0]?.key);
   showTeam(entry.name);
 }
 
 async function openPlayerAnywhere(p) {
   const ref = p.teams[0];
   if (!ref) return;
-  if (ref.competitionKey !== state.key) {
-    await loadCompetition(ref.competitionKey);
-    const select = document.getElementById('competition-select');
-    if (select) select.value = ref.competitionKey;
-    render();
-  }
+  await switchCompetition(ref.competitionKey);
   showPlayer(ref.playerKey);
 }
 
@@ -1892,12 +2073,7 @@ const teamHistory = (name) => state.teams?.[slugify(name)] ?? null;
 
 /** Eine Partie öffnen, auch wenn sie zu einem anderen Wettbewerb gehört. */
 async function openMatchAnywhere(competitionKey, id) {
-  if (competitionKey && competitionKey !== state.key) {
-    const select = document.getElementById('competition-select');
-    await loadCompetition(competitionKey);
-    if (select) select.value = competitionKey;
-    render();
-  }
+  await switchCompetition(competitionKey);
   showMatch(id);
 }
 
@@ -2112,10 +2288,7 @@ function showTeam(keyOrName) {
                 onRow: async (c) => {
                   if (c.key === state.key) return;
                   document.getElementById('drawer')?.close();
-                  const select = document.getElementById('competition-select');
-                  await loadCompetition(c.key);
-                  if (select) select.value = c.key;
-                  render();
+                  await switchCompetition(c.key);
                   showTeam(name);
                 },
               },
@@ -2444,48 +2617,21 @@ async function boot() {
   try {
     const index = await loadJson('data/index.json');
     state.index = index;
-    // Bei zwei Dutzend Gruppen wird eine flache Liste unbrauchbar: nach
-    // Saison und Liga buendeln.
-    const select = document.getElementById('competition-select');
-    const buckets = new Map();
-    for (const c of index.competitions) {
-      const label = `${c.seasonLabel} · ${c.type === 'cup' ? 'Cup' : (c.league ?? c.label)}`;
-      if (!buckets.has(label)) buckets.set(label, []);
-      buckets.get(label).push(c);
-    }
-    select.replaceChildren(
-      ...[...buckets.entries()].map(([label, list]) =>
-        h(
-          'optgroup',
-          { label },
-          // Im zugeklappten Zustand zeigt ein select nur den Optionstext -
-          // deshalb steht die Liga dort mit drin, nicht nur die Gruppe.
-          list.map((c) =>
-            h(
-              'option',
-              { value: c.key },
-              c.type === 'cup' ? c.label : [c.league ?? c.label, c.group].filter(Boolean).join(' · '),
-            ),
-          ),
-        ),
-      ),
-    );
-    select.addEventListener('change', async () => {
-      await loadCompetition(select.value);
-      applyHash();
-      render();
-    });
-
-    // Wettbewerbsuebergreifender Team-Index; ohne ihn laeuft alles weiter.
-    try {
-      state.teams = (await loadJson('data/teams.json')).teams;
-    } catch {
-      state.teams = null;
-    }
-
-    await loadCompetition(index.competitions[0].key);
+    // Startpunkt: laufende Saison, darin der Wettbewerb mit den meisten
+    // ausgetragenen Spielen. So landet niemand auf einer leeren Gruppe, und
+    // sobald die Saison rollt, ist sie auch die Startseite.
+    const gespielt = index.competitions.filter((c) => (c.matches ?? 0) > 0);
+    const first =
+      [...(gespielt.length ? gespielt : index.competitions)].sort(
+        (a, b) =>
+          String(b.seasonLabel).localeCompare(String(a.seasonLabel)) ||
+          (a.type === 'league' ? 0 : 1) - (b.type === 'league' ? 0 : 1) ||
+          (b.matches ?? 0) - (a.matches ?? 0),
+      )[0] ?? index.competitions[0];
+    await loadCompetition(first.key);
     applyHash();
     render();
+    initPicker();
     initSearch();
     addEventListener('hashchange', () => {
       applyHash();

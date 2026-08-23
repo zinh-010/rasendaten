@@ -8,7 +8,10 @@
     "crawl": "node src/cli.js crawl",
     "build": "node src/cli.js build",
     "update": "node src/cli.js update",
-    "serve": "node src/cli.js serve"
+    "serve": "node src/cli.js serve",
+    "bundle": "node src/cli.js bundle",
+    "survey": "node src/cli.js survey",
+    "publish": "powershell -ExecutionPolicy Bypass -File scripts/update.ps1"
   },
   "dependencies": {
     "playwright-core": "^1.49.0"

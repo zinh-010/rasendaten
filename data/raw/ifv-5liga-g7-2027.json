@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70474&a=mrr",
-  "collectedAt": "2026-08-18T02:12:44.734Z",
+  "collectedAt": "2026-08-23T06:15:53.498Z",
   "matches": [
     {
       "telegramId": 4329008,
@@ -75,9 +75,9 @@
       "away": "FC Dietwil",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 0,
+      "awayGoals": 8,
+      "played": true,
       "note": null,
       "date": "2026-08-21",
       "section": "5. Liga - Gruppe 7"
@@ -95,6 +95,21 @@
       "played": false,
       "note": null,
       "date": "2026-08-28",
+      "section": "5. Liga - Gruppe 7"
+    },
+    {
+      "telegramId": 4329017,
+      "matchNo": 118064,
+      "time": "18:00",
+      "home": "FC Luzern I",
+      "away": "FC Dietwil",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-08-29",
       "section": "5. Liga - Gruppe 7"
     },
     {
@@ -155,21 +170,6 @@
       "played": false,
       "note": null,
       "date": "2026-09-02",
-      "section": "5. Liga - Gruppe 7"
-    },
-    {
-      "telegramId": 4329017,
-      "matchNo": 118064,
-      "time": "18:00",
-      "home": "FC Luzern I",
-      "away": "FC Dietwil",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-09-05",
       "section": "5. Liga - Gruppe 7"
     },
     {
@@ -911,6 +911,84 @@
   "ranking": [
     {
       "rank": 1,
+      "team": "FC Dietwil",
+      "clubPageId": 400,
+      "played": 3,
+      "wins": 1,
+      "draws": 2,
+      "losses": 0,
+      "bonus": "(0)",
+      "goalsFor": 8,
+      "goalsAgainst": 0,
+      "goalDiff": 8,
+      "points": 3,
+      "remark": null,
+      "lineBelow": true,
+      "_clubTeams": [
+        {
+          "teamId": 31587,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 31592,
+          "label": "Junioren C 3. Stärkeklasse | FC Sins/Dietwil b",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 75363,
+          "label": "Junioren D-9 | FC Sins/Dietwil d",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 75364,
+          "label": "Junioren D-7 D7",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 31594,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 31593,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 42257,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 63364,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 78251,
+          "label": "Junioren F b2",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 62015,
+          "label": "Junioren G a",
+          "orgId": 7,
+          "clubPageId": 400
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "team": "FC Luzern I",
       "clubPageId": 363,
       "played": 2,
@@ -923,7 +1001,7 @@
       "goalDiff": 0,
       "points": 0,
       "remark": null,
-      "lineBelow": true,
+      "lineBelow": false,
       "_clubTeams": [
         {
           "teamId": 57644,
@@ -1056,336 +1134,6 @@
           "label": "Junioren G a",
           "orgId": 7,
           "clubPageId": 614975
-        }
-      ]
-    },
-    {
-      "rank": null,
-      "team": "FC Dietwil",
-      "clubPageId": 400,
-      "played": 2,
-      "wins": 0,
-      "draws": 2,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31587,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 31592,
-          "label": "Junioren C 3. Stärkeklasse | FC Sins/Dietwil b",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 75363,
-          "label": "Junioren D-9 | FC Sins/Dietwil d",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 75364,
-          "label": "Junioren D-7 D7",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 31594,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 31593,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 42257,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 63364,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 78251,
-          "label": "Junioren F b2",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 62015,
-          "label": "Junioren G a",
-          "orgId": 7,
-          "clubPageId": 400
-        }
-      ]
-    },
-    {
-      "rank": null,
-      "team": "FC Baar III",
-      "clubPageId": 394,
-      "played": 2,
-      "wins": 0,
-      "draws": 2,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31488,
-          "label": "2. Liga",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 41433,
-          "label": "Frauen 1. Liga 1",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31493,
-          "label": "Youth League A A",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 57610,
-          "label": "Frauen 2. Liga II",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 56571,
-          "label": "4. Liga II",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31489,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75669,
-          "label": "Frauen 4. Liga III",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 71960,
-          "label": "Youth League Futsal Cup FF-19 | FF-19",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31494,
-          "label": "Junioren B 1. Stärkeklasse Ba",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 54095,
-          "label": "Junioren B 3. Stärkeklasse Bb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75660,
-          "label": "Juniorinnen FF-17 1. Stärkeklasse | FF-17",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31495,
-          "label": "Junioren C 1. Stärkeklasse Ca",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31496,
-          "label": "Junioren C 2. Stärkeklasse Cb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 74525,
-          "label": "Youth League Futsal Cup FF-15 | FF-15",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31491,
-          "label": "Senioren 30+ Regional | Senioren 30+",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 78529,
-          "label": "Seniorinnen (7/7) | Seniorinnen 25+",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75689,
-          "label": "Junioren D-9 | D9 blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75690,
-          "label": "Junioren D-9 | D9 gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75691,
-          "label": "Junioren D-9 | D9 schwarz",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 78528,
-          "label": "Junioren D-9 | Juniorinnen D9",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75692,
-          "label": "Junioren D-7 | D7 blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 76555,
-          "label": "Junioren D-7 | D7 gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 76327,
-          "label": "Junioren D-7 | Juniorinnen D7",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75663,
-          "label": "Juniorinnen FF-14 (7v7) | FF-14",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75661,
-          "label": "Juniorinnen E / FF-11 | FF11",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 51632,
-          "label": "Junioren E | Ea blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31503,
-          "label": "Junioren E | Ea gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31505,
-          "label": "Junioren E | Eb blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 42250,
-          "label": "Junioren E | Eb gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 47640,
-          "label": "Junioren E | Ec blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 66528,
-          "label": "Junioren E | Ec gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 49421,
-          "label": "Junioren F | Fa blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 46494,
-          "label": "Junioren F | Fa gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 42782,
-          "label": "Junioren F | Fb blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 41434,
-          "label": "Junioren F | Fb gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 70091,
-          "label": "Junioren F | Fc blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31506,
-          "label": "Junioren F | Fc gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 62036,
-          "label": "Junioren G | G blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 78269,
-          "label": "Junioren G | G gelb",
-          "orgId": 7,
-          "clubPageId": 394
         }
       ]
     },
@@ -2056,6 +1804,258 @@
       ]
     },
     {
+      "rank": 8,
+      "team": "FC Baar III",
+      "clubPageId": 394,
+      "played": 3,
+      "wins": 0,
+      "draws": 2,
+      "losses": 1,
+      "bonus": "(0)",
+      "goalsFor": 0,
+      "goalsAgainst": 8,
+      "goalDiff": -8,
+      "points": 0,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31488,
+          "label": "2. Liga",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 41433,
+          "label": "Frauen 1. Liga 1",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31493,
+          "label": "Youth League A A",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 57610,
+          "label": "Frauen 2. Liga II",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 56571,
+          "label": "4. Liga II",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31489,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75669,
+          "label": "Frauen 4. Liga III",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 71960,
+          "label": "Youth League Futsal Cup FF-19 | FF-19",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31494,
+          "label": "Junioren B 1. Stärkeklasse Ba",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 54095,
+          "label": "Junioren B 3. Stärkeklasse Bb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75660,
+          "label": "Juniorinnen FF-17 1. Stärkeklasse | FF-17",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31495,
+          "label": "Junioren C 1. Stärkeklasse Ca",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31496,
+          "label": "Junioren C 2. Stärkeklasse Cb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 74525,
+          "label": "Youth League Futsal Cup FF-15 | FF-15",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31491,
+          "label": "Senioren 30+ Regional | Senioren 30+",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 78529,
+          "label": "Seniorinnen (7/7) | Seniorinnen 25+",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75689,
+          "label": "Junioren D-9 | D9 blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75690,
+          "label": "Junioren D-9 | D9 gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75691,
+          "label": "Junioren D-9 | D9 schwarz",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 78528,
+          "label": "Junioren D-9 | Juniorinnen D9",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75692,
+          "label": "Junioren D-7 | D7 blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 76555,
+          "label": "Junioren D-7 | D7 gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 76327,
+          "label": "Junioren D-7 | Juniorinnen D7",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75663,
+          "label": "Juniorinnen FF-14 (7v7) | FF-14",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75661,
+          "label": "Juniorinnen E / FF-11 | FF11",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 51632,
+          "label": "Junioren E | Ea blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31503,
+          "label": "Junioren E | Ea gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31505,
+          "label": "Junioren E | Eb blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 42250,
+          "label": "Junioren E | Eb gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 47640,
+          "label": "Junioren E | Ec blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 66528,
+          "label": "Junioren E | Ec gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 49421,
+          "label": "Junioren F | Fa blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 46494,
+          "label": "Junioren F | Fa gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 42782,
+          "label": "Junioren F | Fb blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 41434,
+          "label": "Junioren F | Fb gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 70091,
+          "label": "Junioren F | Fc blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31506,
+          "label": "Junioren F | Fc gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 62036,
+          "label": "Junioren G | G blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 78269,
+          "label": "Junioren G | G gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        }
+      ]
+    },
+    {
       "rank": 9,
       "team": "FC Emmenbrücke IV",
       "clubPageId": 350,
@@ -2260,9 +2260,593 @@
       ]
     }
   ],
-  "rankingNote": "Rangliste mit Spalte 'Strafpunkte' gemäss Wettspielreglement Art.48 Für die Rangierung ist der Quotient aus der Anzahl Strafpunkte und der Anzahl tatsächlich auf dem Spielfeld ausgetragenen Meisterschaftsspiele abzustellen (Strafpunkte geteilt durch ausgetragene Spiele). Reglement betreffend Wertung der Strafpunkte in der Rangliste.",
-  "officialScorers": [],
+  "rankingNote": null,
+  "officialScorers": [
+    {
+      "goals": 3,
+      "name": "Zurkirch Marco",
+      "club": "FC Dietwil"
+    },
+    {
+      "goals": 1,
+      "name": "Arnet Nando",
+      "club": "FC Dietwil"
+    },
+    {
+      "goals": 1,
+      "name": "Hofstetter Lukas",
+      "club": "FC Dietwil"
+    },
+    {
+      "goals": 1,
+      "name": "Müller Mattias",
+      "club": "FC Dietwil"
+    },
+    {
+      "goals": 1,
+      "name": "Schmid Elias",
+      "club": "FC Dietwil"
+    },
+    {
+      "goals": 1,
+      "name": "Steinger Jonas",
+      "club": "FC Dietwil"
+    }
+  ],
   "dossiers": [
+    {
+      "team": "FC Dietwil",
+      "clubPageId": 400,
+      "orgId": 7,
+      "teamId": 31587,
+      "teamLabel": "5. Liga",
+      "clubNumber": 2650,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2650.gif",
+      "clubTeams": [
+        {
+          "teamId": 31587,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 31592,
+          "label": "Junioren C 3. Stärkeklasse | FC Sins/Dietwil b",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 75363,
+          "label": "Junioren D-9 | FC Sins/Dietwil d",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 75364,
+          "label": "Junioren D-7 D7",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 31594,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 31593,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 42257,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 63364,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 78251,
+          "label": "Junioren F b2",
+          "orgId": 7,
+          "clubPageId": 400
+        },
+        {
+          "teamId": 62015,
+          "label": "Junioren G a",
+          "orgId": 7,
+          "clubPageId": 400
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4333192,
+          "matchNo": 703816,
+          "status": null,
+          "date": "2026-08-04",
+          "time": "20:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Brunnen II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "homeGoals": 4,
+          "awayGoals": 7,
+          "played": true
+        },
+        {
+          "telegramId": 4345884,
+          "matchNo": 704446,
+          "status": null,
+          "date": "2026-08-11",
+          "time": "20:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hochdorf 04",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": 4337732,
+          "matchNo": 510245,
+          "status": null,
+          "date": "2026-08-16",
+          "time": "16:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": 4329008,
+          "matchNo": 118055,
+          "status": null,
+          "date": "2026-08-21",
+          "time": "20:00",
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 394,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 8,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118057,
+          "status": "Nullwertung",
+          "date": "2026-08-29",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Emmenbrücke IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 350,
+            "orgId": 7
+          },
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118064,
+          "status": null,
+          "date": "2026-08-29",
+          "time": "18:00",
+          "home": {
+            "name": "FC Luzern I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 363,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 512494,
+          "status": null,
+          "date": "2026-09-01",
+          "time": "20:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 347,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118072,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sins b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118073,
+          "status": null,
+          "date": "2026-10-04",
+          "time": "13:00",
+          "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118079,
+          "status": null,
+          "date": "2026-10-10",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Adligenswil lll",
+            "tier": null,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118082,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "18:00",
+          "home": {
+            "name": "SK Root II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 372,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118086,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118091,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 394,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118093,
+          "status": "Nullwertung",
+          "date": "2027-04-18",
+          "time": null,
+          "home": {
+            "name": "FC Emmenbrücke IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 350,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118100,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Luzern I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 363,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118108,
+          "status": null,
+          "date": "2027-05-08",
+          "time": null,
+          "home": {
+            "name": "FC Sins b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118109,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118115,
+          "status": null,
+          "date": "2027-05-29",
+          "time": null,
+          "home": {
+            "name": "FC Adligenswil lll",
+            "tier": null,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118118,
+          "status": null,
+          "date": "2027-06-05",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SK Root II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 372,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118122,
+          "status": null,
+          "date": "2027-06-13",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
     {
       "team": "FC Luzern I",
       "clubPageId": 363,
@@ -2470,7 +3054,7 @@
           "telegramId": null,
           "matchNo": 118064,
           "status": null,
-          "date": "2026-09-05",
+          "date": "2026-08-29",
           "time": "18:00",
           "home": {
             "name": "FC Luzern I",
@@ -3403,1238 +3987,6 @@
             "tier": null,
             "own": false,
             "clubPageId": 400,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "FC Dietwil",
-      "clubPageId": 400,
-      "orgId": 7,
-      "teamId": 31587,
-      "teamLabel": "5. Liga",
-      "clubNumber": 2650,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2650.gif",
-      "clubTeams": [
-        {
-          "teamId": 31587,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 31592,
-          "label": "Junioren C 3. Stärkeklasse | FC Sins/Dietwil b",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 75363,
-          "label": "Junioren D-9 | FC Sins/Dietwil d",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 75364,
-          "label": "Junioren D-7 D7",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 31594,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 31593,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 42257,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 63364,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 78251,
-          "label": "Junioren F b2",
-          "orgId": 7,
-          "clubPageId": 400
-        },
-        {
-          "teamId": 62015,
-          "label": "Junioren G a",
-          "orgId": 7,
-          "clubPageId": 400
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4333192,
-          "matchNo": 703816,
-          "status": null,
-          "date": "2026-08-04",
-          "time": "20:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Brunnen II",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "homeGoals": 4,
-          "awayGoals": 7,
-          "played": true
-        },
-        {
-          "telegramId": 4345884,
-          "matchNo": 704446,
-          "status": null,
-          "date": "2026-08-11",
-          "time": "20:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hochdorf 04",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "homeGoals": 2,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": 4337732,
-          "matchNo": 510245,
-          "status": null,
-          "date": "2026-08-16",
-          "time": "16:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 5,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118055,
-          "status": null,
-          "date": "2026-08-21",
-          "time": "20:00",
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 394,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 512494,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 347,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118057,
-          "status": "Nullwertung",
-          "date": "2026-08-29",
-          "time": "18:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Emmenbrücke IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 350,
-            "orgId": 7
-          },
-          "homeGoals": 0,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118064,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "18:00",
-          "home": {
-            "name": "FC Luzern I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 363,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118072,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Sins b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118073,
-          "status": null,
-          "date": "2026-10-04",
-          "time": "13:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118079,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "18:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118082,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "18:00",
-          "home": {
-            "name": "SK Root II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118086,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "18:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hünenberg III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118091,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "18:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 394,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118093,
-          "status": "Nullwertung",
-          "date": "2027-04-18",
-          "time": null,
-          "home": {
-            "name": "FC Emmenbrücke IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 350,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 0,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118100,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "18:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Luzern I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 363,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118108,
-          "status": null,
-          "date": "2027-05-08",
-          "time": null,
-          "home": {
-            "name": "FC Sins b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118109,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "18:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118115,
-          "status": null,
-          "date": "2027-05-29",
-          "time": null,
-          "home": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118118,
-          "status": null,
-          "date": "2027-06-05",
-          "time": "18:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SK Root II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118122,
-          "status": null,
-          "date": "2027-06-13",
-          "time": "20:00",
-          "home": {
-            "name": "FC Hünenberg III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "FC Baar III",
-      "clubPageId": 394,
-      "orgId": 7,
-      "teamId": 31489,
-      "teamLabel": "5. Liga III",
-      "clubNumber": 2604,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2604.gif",
-      "clubTeams": [
-        {
-          "teamId": 31488,
-          "label": "2. Liga",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 41433,
-          "label": "Frauen 1. Liga 1",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31493,
-          "label": "Youth League A A",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 57610,
-          "label": "Frauen 2. Liga II",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 56571,
-          "label": "4. Liga II",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31489,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75669,
-          "label": "Frauen 4. Liga III",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 71960,
-          "label": "Youth League Futsal Cup FF-19 | FF-19",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31494,
-          "label": "Junioren B 1. Stärkeklasse Ba",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 54095,
-          "label": "Junioren B 3. Stärkeklasse Bb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75660,
-          "label": "Juniorinnen FF-17 1. Stärkeklasse | FF-17",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31495,
-          "label": "Junioren C 1. Stärkeklasse Ca",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31496,
-          "label": "Junioren C 2. Stärkeklasse Cb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 74525,
-          "label": "Youth League Futsal Cup FF-15 | FF-15",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31491,
-          "label": "Senioren 30+ Regional | Senioren 30+",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 78529,
-          "label": "Seniorinnen (7/7) | Seniorinnen 25+",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75689,
-          "label": "Junioren D-9 | D9 blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75690,
-          "label": "Junioren D-9 | D9 gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75691,
-          "label": "Junioren D-9 | D9 schwarz",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 78528,
-          "label": "Junioren D-9 | Juniorinnen D9",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75692,
-          "label": "Junioren D-7 | D7 blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 76555,
-          "label": "Junioren D-7 | D7 gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 76327,
-          "label": "Junioren D-7 | Juniorinnen D7",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75663,
-          "label": "Juniorinnen FF-14 (7v7) | FF-14",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 75661,
-          "label": "Juniorinnen E / FF-11 | FF11",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 51632,
-          "label": "Junioren E | Ea blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31503,
-          "label": "Junioren E | Ea gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31505,
-          "label": "Junioren E | Eb blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 42250,
-          "label": "Junioren E | Eb gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 47640,
-          "label": "Junioren E | Ec blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 66528,
-          "label": "Junioren E | Ec gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 49421,
-          "label": "Junioren F | Fa blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 46494,
-          "label": "Junioren F | Fa gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 42782,
-          "label": "Junioren F | Fb blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 41434,
-          "label": "Junioren F | Fb gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 70091,
-          "label": "Junioren F | Fc blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 31506,
-          "label": "Junioren F | Fc gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 62036,
-          "label": "Junioren G | G blau",
-          "orgId": 7,
-          "clubPageId": 394
-        },
-        {
-          "teamId": 78269,
-          "label": "Junioren G | G gelb",
-          "orgId": 7,
-          "clubPageId": 394
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": null,
-          "matchNo": 704018,
-          "status": "Spiel findet nicht statt (keine Neuansetzung)",
-          "date": "2026-07-25",
-          "time": "17:30",
-          "home": {
-            "name": "FC Baar III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Sportclub Hedingen 1",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 1363798,
-            "orgId": 11
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118055,
-          "status": null,
-          "date": "2026-08-21",
-          "time": "20:00",
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 400,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 512483,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:00",
-          "home": {
-            "name": "FC Baar III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ruswil III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118058,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "18:00",
-          "home": {
-            "name": "FC Sins b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118062,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "19:00",
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118067,
-          "status": null,
-          "date": "2026-09-13",
-          "time": "14:00",
-          "home": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118069,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "19:30",
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SK Root II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118076,
-          "status": null,
-          "date": "2026-10-04",
-          "time": "14:00",
-          "home": {
-            "name": "FC Hünenberg III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118084,
-          "status": "Nullwertung",
-          "date": "2026-10-18",
-          "time": "14:00",
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Emmenbrücke IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 350,
-            "orgId": 7
-          },
-          "homeGoals": 0,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118085,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "18:00",
-          "home": {
-            "name": "FC Luzern I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 363,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118091,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "18:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 400,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118094,
-          "status": null,
-          "date": "2027-04-18",
-          "time": null,
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Sins b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118098,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "20:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118103,
-          "status": null,
-          "date": "2027-05-02",
-          "time": null,
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118105,
-          "status": null,
-          "date": "2027-05-08",
-          "time": null,
-          "home": {
-            "name": "SK Root II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118112,
-          "status": null,
-          "date": "2027-05-23",
-          "time": null,
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hünenberg III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118120,
-          "status": "Nullwertung",
-          "date": "2027-06-06",
-          "time": null,
-          "home": {
-            "name": "FC Emmenbrücke IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 350,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 0,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118121,
-          "status": null,
-          "date": "2027-06-13",
-          "time": null,
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Luzern I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 363,
             "orgId": 7
           },
           "homeGoals": null,
@@ -7153,6 +6505,685 @@
             "tier": null,
             "own": false,
             "clubPageId": 378,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "FC Baar III",
+      "clubPageId": 394,
+      "orgId": 7,
+      "teamId": 31489,
+      "teamLabel": "5. Liga III",
+      "clubNumber": 2604,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2604.gif",
+      "clubTeams": [
+        {
+          "teamId": 31488,
+          "label": "2. Liga",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 41433,
+          "label": "Frauen 1. Liga 1",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31493,
+          "label": "Youth League A A",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 57610,
+          "label": "Frauen 2. Liga II",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 56571,
+          "label": "4. Liga II",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31489,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75669,
+          "label": "Frauen 4. Liga III",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 71960,
+          "label": "Youth League Futsal Cup FF-19 | FF-19",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31494,
+          "label": "Junioren B 1. Stärkeklasse Ba",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 54095,
+          "label": "Junioren B 3. Stärkeklasse Bb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75660,
+          "label": "Juniorinnen FF-17 1. Stärkeklasse | FF-17",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31495,
+          "label": "Junioren C 1. Stärkeklasse Ca",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31496,
+          "label": "Junioren C 2. Stärkeklasse Cb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 74525,
+          "label": "Youth League Futsal Cup FF-15 | FF-15",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31491,
+          "label": "Senioren 30+ Regional | Senioren 30+",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 78529,
+          "label": "Seniorinnen (7/7) | Seniorinnen 25+",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75689,
+          "label": "Junioren D-9 | D9 blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75690,
+          "label": "Junioren D-9 | D9 gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75691,
+          "label": "Junioren D-9 | D9 schwarz",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 78528,
+          "label": "Junioren D-9 | Juniorinnen D9",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75692,
+          "label": "Junioren D-7 | D7 blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 76555,
+          "label": "Junioren D-7 | D7 gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 76327,
+          "label": "Junioren D-7 | Juniorinnen D7",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75663,
+          "label": "Juniorinnen FF-14 (7v7) | FF-14",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 75661,
+          "label": "Juniorinnen E / FF-11 | FF11",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 51632,
+          "label": "Junioren E | Ea blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31503,
+          "label": "Junioren E | Ea gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31505,
+          "label": "Junioren E | Eb blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 42250,
+          "label": "Junioren E | Eb gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 47640,
+          "label": "Junioren E | Ec blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 66528,
+          "label": "Junioren E | Ec gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 49421,
+          "label": "Junioren F | Fa blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 46494,
+          "label": "Junioren F | Fa gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 42782,
+          "label": "Junioren F | Fb blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 41434,
+          "label": "Junioren F | Fb gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 70091,
+          "label": "Junioren F | Fc blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 31506,
+          "label": "Junioren F | Fc gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 62036,
+          "label": "Junioren G | G blau",
+          "orgId": 7,
+          "clubPageId": 394
+        },
+        {
+          "teamId": 78269,
+          "label": "Junioren G | G gelb",
+          "orgId": 7,
+          "clubPageId": 394
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": null,
+          "matchNo": 704018,
+          "status": "Spiel findet nicht statt (keine Neuansetzung)",
+          "date": "2026-07-25",
+          "time": "17:30",
+          "home": {
+            "name": "FC Baar III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Sportclub Hedingen 1",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 1363798,
+            "orgId": 11
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": 4329008,
+          "matchNo": 118055,
+          "status": null,
+          "date": "2026-08-21",
+          "time": "20:00",
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 400,
+            "orgId": 7
+          },
+          "homeGoals": 0,
+          "awayGoals": 8,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 512483,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:00",
+          "home": {
+            "name": "FC Baar III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ruswil III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118058,
+          "status": null,
+          "date": "2026-08-29",
+          "time": "18:00",
+          "home": {
+            "name": "FC Sins b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118062,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "19:00",
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118067,
+          "status": null,
+          "date": "2026-09-13",
+          "time": "14:00",
+          "home": {
+            "name": "FC Adligenswil lll",
+            "tier": null,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118069,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "19:30",
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SK Root II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 372,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118076,
+          "status": null,
+          "date": "2026-10-04",
+          "time": "14:00",
+          "home": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118084,
+          "status": "Nullwertung",
+          "date": "2026-10-18",
+          "time": "14:00",
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Emmenbrücke IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 350,
+            "orgId": 7
+          },
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118085,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "18:00",
+          "home": {
+            "name": "FC Luzern I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 363,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118091,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 400,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118094,
+          "status": null,
+          "date": "2027-04-18",
+          "time": null,
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sins b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118098,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "20:00",
+          "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118103,
+          "status": null,
+          "date": "2027-05-02",
+          "time": null,
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Adligenswil lll",
+            "tier": null,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118105,
+          "status": null,
+          "date": "2027-05-08",
+          "time": null,
+          "home": {
+            "name": "SK Root II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 372,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118112,
+          "status": null,
+          "date": "2027-05-23",
+          "time": null,
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118120,
+          "status": "Nullwertung",
+          "date": "2027-06-06",
+          "time": null,
+          "home": {
+            "name": "FC Emmenbrücke IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 350,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118121,
+          "status": null,
+          "date": "2027-06-13",
+          "time": null,
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Luzern I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 363,
             "orgId": 7
           },
           "homeGoals": null,
@@ -15491,6 +15522,613 @@
             },
             {
               "name": "Aberan Sivalingam"
+            }
+          ]
+        }
+      }
+    },
+    "4329008": {
+      "telegramId": 4329008,
+      "matchNo": 118055,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 7",
+      "date": "2026-08-21",
+      "time": "20:00",
+      "venue": "Fussballanlage Lättich, Baar - 1",
+      "home": {
+        "name": "FC Baar III",
+        "teamId": 31489,
+        "clubId": 2604,
+        "logo": "https://blob.football.ch/logos/Verein/2604.gif"
+      },
+      "away": {
+        "name": "FC Dietwil",
+        "teamId": 31587,
+        "clubId": 2650,
+        "logo": "https://blob.football.ch/logos/Verein/2650.gif"
+      },
+      "score": {
+        "home": 0,
+        "away": 8
+      },
+      "halftime": {
+        "home": 0,
+        "away": 3
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 623772,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 6,
+          "stoppage": 0,
+          "minuteRaw": "6'",
+          "label": "Tor Dietwil",
+          "detail": "0:1Torschütze Marco Zurkirch",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marco Zurkirch"
+        },
+        {
+          "eventId": 1,
+          "roleId": 623772,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 9,
+          "stoppage": 0,
+          "minuteRaw": "9'",
+          "label": "Tor Dietwil",
+          "detail": "0:2Torschütze Marco Zurkirch",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marco Zurkirch"
+        },
+        {
+          "eventId": 1,
+          "roleId": 623772,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 40,
+          "stoppage": 0,
+          "minuteRaw": "40'",
+          "label": "Tor Dietwil",
+          "detail": "0:3Torschütze Marco Zurkirch",
+          "runningScore": {
+            "home": 0,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marco Zurkirch"
+        },
+        {
+          "eventId": 1,
+          "roleId": 851711,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 62,
+          "stoppage": 0,
+          "minuteRaw": "62'",
+          "label": "Tor Dietwil",
+          "detail": "0:4Torschütze Nando Arnet",
+          "runningScore": {
+            "home": 0,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Nando Arnet"
+        },
+        {
+          "eventId": 1,
+          "roleId": 921529,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 79,
+          "stoppage": 0,
+          "minuteRaw": "79'",
+          "label": "Tor Dietwil",
+          "detail": "0:5Torschütze Mattias Müller",
+          "runningScore": {
+            "home": 0,
+            "away": 5
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Mattias Müller"
+        },
+        {
+          "eventId": 1,
+          "roleId": 646455,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 83,
+          "stoppage": 0,
+          "minuteRaw": "83'",
+          "label": "Tor Dietwil",
+          "detail": "0:6Torschütze Elias Schmid",
+          "runningScore": {
+            "home": 0,
+            "away": 6
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Elias Schmid"
+        },
+        {
+          "eventId": 1,
+          "roleId": 825405,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 89,
+          "stoppage": 0,
+          "minuteRaw": "89'",
+          "label": "Tor Dietwil",
+          "detail": "0:7Torschütze Jonas Steinger",
+          "runningScore": {
+            "home": 0,
+            "away": 7
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Jonas Steinger"
+        },
+        {
+          "eventId": 1,
+          "roleId": 794302,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 2,
+          "minuteRaw": "90'+2'",
+          "label": "Tor Dietwil",
+          "detail": "0:8Torschütze Lukas Hofstetter",
+          "runningScore": {
+            "home": 0,
+            "away": 8
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Lukas Hofstetter"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Baar III",
+          "starters": [
+            {
+              "personId": 95927,
+              "roleId": 95927,
+              "number": 46,
+              "name": "Fabricio Martins Nogueira",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 576695,
+              "roleId": 607212,
+              "number": 7,
+              "name": "Sven Schicker",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 736450,
+              "roleId": 816542,
+              "number": 88,
+              "name": "Danilo Bruno",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1028474,
+              "roleId": 1181164,
+              "number": 4,
+              "name": "Beni Elsener",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 515772,
+              "roleId": 535699,
+              "number": 45,
+              "name": "Gino Stefania",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 41165,
+              "roleId": 41168,
+              "number": 5,
+              "name": "Petar Eldic",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 97197,
+              "roleId": 97197,
+              "number": 10,
+              "name": "Roger Matter-Schneebeli",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 779880,
+              "roleId": 871986,
+              "number": 66,
+              "name": "Luca Masoch",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 825202,
+              "roleId": 928964,
+              "number": 8,
+              "name": "Lukas Zerfass",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 749011,
+              "roleId": 832296,
+              "number": 97,
+              "name": "Daniel Elsener",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 779878,
+              "roleId": 871984,
+              "number": 16,
+              "name": "Angelo Marchese",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 694872,
+              "roleId": 762152,
+              "number": 1,
+              "name": "Flavio Schatzmann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 478568,
+              "roleId": 490876,
+              "number": 69,
+              "name": "Kevin Betschart",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 498726,
+              "roleId": 517106,
+              "number": 22,
+              "name": "Simone Scialo",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 10059,
+              "roleId": 10067,
+              "number": 15,
+              "name": "Roberto Branca",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 60246,
+              "roleId": 60248,
+              "number": 12,
+              "name": "Jusuf Hadzic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 478568,
+              "name": "Kevin Betschart"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Nicola Deflorin"
+            },
+            {
+              "name": "Leandro Facchin"
+            },
+            {
+              "name": "Tobias Hotz"
+            },
+            {
+              "name": "Piotr Roszak"
+            },
+            {
+              "name": "Vithur Palendran"
+            },
+            {
+              "name": "Robin Friedli"
+            },
+            {
+              "name": "Jano Dossenbach"
+            },
+            {
+              "name": "Michelangelo Messina"
+            },
+            {
+              "name": "Michel Ruf"
+            },
+            {
+              "name": "Daniel Andermatt"
+            },
+            {
+              "name": "Adrian Hegglin"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Dietwil",
+          "starters": [
+            {
+              "personId": 533736,
+              "roleId": 556344,
+              "number": 21,
+              "name": "Severin Marchon",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 719047,
+              "roleId": 794302,
+              "number": 8,
+              "name": "Lukas Hofstetter",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'+2'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 764189,
+              "roleId": 851711,
+              "number": 2,
+              "name": "Nando Arnet",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "62'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 743705,
+              "roleId": 825369,
+              "number": 4,
+              "name": "Vincent Bär",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 650968,
+              "roleId": 701701,
+              "number": 16,
+              "name": "Sebastian Schmid",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 743729,
+              "roleId": 825405,
+              "number": 18,
+              "name": "Jonas Steinger",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "89'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 606857,
+              "roleId": 645677,
+              "number": 1,
+              "name": "Jory Sjardijn",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 826448,
+              "roleId": 930615,
+              "number": 13,
+              "name": "Andrin Sjardijn",
+              "captain": true,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 590172,
+              "roleId": 622945,
+              "number": 23,
+              "name": "Raphael Kuchling",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 507557,
+              "roleId": 526741,
+              "number": 9,
+              "name": "Joël Kaufmann",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 590861,
+              "roleId": 623772,
+              "number": 5,
+              "name": "Marco Zurkirch",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "40'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "9'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "6'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 607529,
+              "roleId": 646455,
+              "number": 17,
+              "name": "Elias Schmid",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "83'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 819292,
+              "roleId": 921529,
+              "number": 10,
+              "name": "Mattias Müller",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "79'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 950801,
+              "roleId": 1086298,
+              "number": 7,
+              "name": "Jon Bytyqi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 515377,
+              "roleId": 535235,
+              "number": 11,
+              "name": "Manuel Kuchling",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 528737,
+              "roleId": 550912,
+              "number": 22,
+              "name": "Pascal Kuchling",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 590861,
+              "name": "Marco Zurkirch"
+            },
+            {
+              "personId": 764189,
+              "name": "Nando Arnet"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Leonardo Ciccone"
+            },
+            {
+              "name": "Stefan Huwiler"
             }
           ]
         }

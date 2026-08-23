@@ -1299,3 +1299,125 @@ table.data tr.line-below td {
   font-size: 11.5px;
   margin-left: auto;
 }
+
+/* ------------------------------------------------------------ auswahl */
+
+.picker {
+  position: relative;
+}
+
+.picker__button {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1px;
+  font: inherit;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-sm);
+  padding: 5px 12px 6px;
+  cursor: pointer;
+  color: var(--ink);
+  min-width: 190px;
+  text-align: left;
+}
+
+.picker__button:hover {
+  border-color: var(--ink-3);
+}
+
+.picker__button .k {
+  font-size: 10.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.07em;
+  color: var(--ink-3);
+}
+
+.picker__button .v {
+  font-size: 13.5px;
+  font-weight: 550;
+  white-space: nowrap;
+}
+
+.picker__panel {
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  display: flex;
+  gap: 0;
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius);
+  box-shadow: 0 20px 50px -20px rgba(0, 0, 0, 0.5);
+  z-index: 70;
+  overflow: hidden;
+  max-width: min(92vw, 640px);
+}
+
+.picker__col {
+  min-width: 150px;
+  max-height: 60vh;
+  overflow-y: auto;
+  padding: 6px;
+  border-right: 1px solid var(--line);
+}
+
+.picker__col:last-child {
+  border-right: none;
+}
+
+.picker__col-title {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: var(--ink-3);
+  padding: 4px 8px 6px;
+}
+
+.picker__item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  width: 100%;
+  font: inherit;
+  font-size: 13.5px;
+  text-align: left;
+  background: none;
+  border: none;
+  color: var(--ink);
+  padding: 6px 9px;
+  border-radius: 7px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.picker__item:hover,
+.picker__item:focus-visible {
+  background: var(--surface-sunk);
+  outline: none;
+}
+
+.picker__item[aria-selected="true"] {
+  background: var(--ink);
+  color: var(--plane);
+}
+
+.picker__item small {
+  font-size: 11px;
+  opacity: 0.65;
+}
+
+@media (max-width: 640px) {
+  .picker__panel {
+    flex-direction: column;
+    right: auto;
+    left: 0;
+  }
+
+  .picker__col {
+    border-right: none;
+    border-bottom: 1px solid var(--line);
+    max-height: 30vh;
+  }
+}

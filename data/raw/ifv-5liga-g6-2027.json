@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70473&a=mrr",
-  "collectedAt": "2026-08-18T02:12:43.983Z",
+  "collectedAt": "2026-08-23T06:15:32.082Z",
   "matches": [
     {
       "telegramId": 4328935,
@@ -75,9 +75,9 @@
       "away": "FC Stans",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "played": true,
       "note": null,
       "date": "2026-08-22",
       "section": "5. Liga - Gruppe 6"
@@ -90,9 +90,9 @@
       "away": "FC Alpnach a",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 1,
+      "awayGoals": 8,
+      "played": true,
       "note": null,
       "date": "2026-08-22",
       "section": "5. Liga - Gruppe 6"
@@ -105,9 +105,9 @@
       "away": "Luzerner SC II",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "played": true,
       "note": null,
       "date": "2026-08-22",
       "section": "5. Liga - Gruppe 6"
@@ -133,21 +133,6 @@
       "time": "18:00",
       "home": "FC Alpnach a",
       "away": "FC Südstern II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-08-29",
-      "section": "5. Liga - Gruppe 6"
-    },
-    {
-      "telegramId": 4328939,
-      "matchNo": 117986,
-      "time": "19:30",
-      "home": "FC Stans",
-      "away": "FC Inter Altstadt",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -248,6 +233,21 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
+      "telegramId": 4328939,
+      "matchNo": 117986,
+      "time": "20:00",
+      "home": "FC Stans",
+      "away": "FC Inter Altstadt",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-09-08",
+      "section": "5. Liga - Gruppe 6"
+    },
+    {
       "telegramId": 4328949,
       "matchNo": 117996,
       "time": "20:00",
@@ -260,21 +260,6 @@
       "played": false,
       "note": null,
       "date": "2026-09-11",
-      "section": "5. Liga - Gruppe 6"
-    },
-    {
-      "telegramId": 4328948,
-      "matchNo": 117995,
-      "time": null,
-      "home": "FC Horw IV",
-      "away": "FC Inter Altstadt",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-09-12",
       "section": "5. Liga - Gruppe 6"
     },
     {
@@ -298,6 +283,21 @@
       "time": "20:00",
       "home": "SC Kriens IIII",
       "away": "FC Südstern II",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-09-12",
+      "section": "5. Liga - Gruppe 6"
+    },
+    {
+      "telegramId": 4328948,
+      "matchNo": 117995,
+      "time": "20:30",
+      "home": "FC Horw IV",
+      "away": "FC Inter Altstadt",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -338,11 +338,11 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4328951,
-      "matchNo": 117998,
+      "telegramId": 4328952,
+      "matchNo": 117999,
       "time": "14:00",
-      "home": "FC Südstern II",
-      "away": "FC Horw IV",
+      "home": "Luzerner SC II",
+      "away": "SC Kriens IIII",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -353,11 +353,11 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4328952,
-      "matchNo": 117999,
+      "telegramId": 4328951,
+      "matchNo": 117998,
       "time": "14:00",
-      "home": "Luzerner SC II",
-      "away": "SC Kriens IIII",
+      "home": "FC Südstern II",
+      "away": "FC Horw IV",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -395,21 +395,6 @@
       "played": false,
       "note": null,
       "date": "2026-10-02",
-      "section": "5. Liga - Gruppe 6"
-    },
-    {
-      "telegramId": 4328955,
-      "matchNo": 118002,
-      "time": null,
-      "home": "FC Horw IV",
-      "away": "Luzerner SC II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-03",
       "section": "5. Liga - Gruppe 6"
     },
     {
@@ -488,6 +473,21 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
+      "telegramId": 4328955,
+      "matchNo": 118002,
+      "time": "20:30",
+      "home": "FC Horw IV",
+      "away": "Luzerner SC II",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-14",
+      "section": "5. Liga - Gruppe 6"
+    },
+    {
       "telegramId": 4328963,
       "matchNo": 118010,
       "time": "20:00",
@@ -503,11 +503,11 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4328962,
-      "matchNo": 118009,
-      "time": null,
-      "home": "FC Horw IV",
-      "away": "FC Stans",
+      "telegramId": 4328965,
+      "matchNo": 118012,
+      "time": "18:00",
+      "home": "FC Inter Altstadt",
+      "away": "FC Südstern II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -533,11 +533,11 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4328965,
-      "matchNo": 118012,
-      "time": "18:00",
-      "home": "FC Inter Altstadt",
-      "away": "FC Südstern II",
+      "telegramId": 4328962,
+      "matchNo": 118009,
+      "time": "20:15",
+      "home": "FC Horw IV",
+      "away": "FC Stans",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -683,11 +683,11 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4328974,
-      "matchNo": 118021,
+      "telegramId": 4328975,
+      "matchNo": 118022,
       "time": "18:00",
-      "home": "FC Südstern II",
-      "away": "FC Alpnach a",
+      "home": "FC Inter Altstadt",
+      "away": "FC Stans",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -698,11 +698,11 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4328975,
-      "matchNo": 118022,
+      "telegramId": 4328974,
+      "matchNo": 118021,
       "time": "18:00",
-      "home": "FC Inter Altstadt",
-      "away": "FC Stans",
+      "home": "FC Südstern II",
+      "away": "FC Alpnach a",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -728,11 +728,11 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4328978,
-      "matchNo": 118025,
+      "telegramId": 4328979,
+      "matchNo": 118026,
       "time": null,
-      "home": "FC Horw IV",
-      "away": "SC Buochs III",
+      "home": "SC Kriens IIII",
+      "away": "FC Inter Altstadt",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -743,11 +743,11 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4328979,
-      "matchNo": 118026,
+      "telegramId": 4328978,
+      "matchNo": 118025,
       "time": null,
-      "home": "SC Kriens IIII",
-      "away": "FC Inter Altstadt",
+      "home": "FC Horw IV",
+      "away": "SC Buochs III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1028,11 +1028,11 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4328999,
-      "matchNo": 118046,
+      "telegramId": 4329001,
+      "matchNo": 118048,
       "time": "18:00",
-      "home": "FC Alpnach a",
-      "away": "FC Lungern",
+      "home": "FC Südstern II",
+      "away": "FC Inter Altstadt",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1043,11 +1043,11 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4329001,
-      "matchNo": 118048,
+      "telegramId": 4328999,
+      "matchNo": 118046,
       "time": "18:00",
-      "home": "FC Südstern II",
-      "away": "FC Inter Altstadt",
+      "home": "FC Alpnach a",
+      "away": "FC Lungern",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1151,6 +1151,636 @@
   "ranking": [
     {
       "rank": 1,
+      "team": "FC Alpnach a",
+      "clubPageId": 336,
+      "played": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "bonus": "(0)",
+      "goalsFor": 8,
+      "goalsAgainst": 1,
+      "goalDiff": 7,
+      "points": 3,
+      "remark": null,
+      "lineBelow": true,
+      "_clubTeams": [
+        {
+          "teamId": 60449,
+          "label": "Frauen 2. Liga | SG Obwalden I",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30719,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30717,
+          "label": "5. Liga a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30718,
+          "label": "5. Liga b",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 65301,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 45900,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30727,
+          "label": "Juniorinnen FF-14 (9v9) | SG Obwalden FF -14",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 78624,
+          "label": "Junioren D-7",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 56602,
+          "label": "Junioren D-7 | Team Obwalden UN 12",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30725,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 58111,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30728,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 71610,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 71099,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 56603,
+          "label": "Junioren G",
+          "orgId": 7,
+          "clubPageId": 336
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "team": "Luzerner SC II",
+      "clubPageId": 364,
+      "played": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "bonus": "(0)",
+      "goalsFor": 2,
+      "goalsAgainst": 0,
+      "goalDiff": 2,
+      "points": 3,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31125,
+          "label": "3. Liga I",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 31126,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 73310,
+          "label": "Frauen 4. Liga II",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78576,
+          "label": "Junioren C 3. Stärkeklasse | Team Luzern City - Ca",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78577,
+          "label": "Junioren C 3. Stärkeklasse | Team Luzern City - Cb",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78575,
+          "label": "Seniorinnen (7/7) | Seniorinnen 30+",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 60405,
+          "label": "Senioren 50+ II | LSC/FCL",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 76581,
+          "label": "Junioren D-9 Da",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78572,
+          "label": "Junioren D-7 | Da grün",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78573,
+          "label": "Junioren D-7 | Da schwarz",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 31137,
+          "label": "Junioren E | Ea grün",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78574,
+          "label": "Junioren E | Ea schwarz",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 71110,
+          "label": "Junioren E | Eb grün",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 31136,
+          "label": "Junioren E | Eb schwarz",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 66543,
+          "label": "Junioren F | F grün",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 31138,
+          "label": "Junioren F | F schwarz",
+          "orgId": 7,
+          "clubPageId": 364
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "team": "SC Buochs III",
+      "clubPageId": 343,
+      "played": 1,
+      "wins": 0,
+      "draws": 1,
+      "losses": 0,
+      "bonus": "(0)",
+      "goalsFor": 3,
+      "goalsAgainst": 3,
+      "goalDiff": 0,
+      "points": 1,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 30774,
+          "label": "1. Liga",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 30775,
+          "label": "3. Liga II",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 30783,
+          "label": "Youth League C | SG Buochs-Stans a",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 30776,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 30782,
+          "label": "Junioren B 3. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 30784,
+          "label": "Junioren C 2. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 30777,
+          "label": "Senioren 30+ Promotion",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 76624,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 76625,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 79538,
+          "label": "Junioren D-9 c",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 76623,
+          "label": "Junioren D-7 a",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 76622,
+          "label": "Junioren D-7 b",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 78608,
+          "label": "Junioren D-7 c",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 30791,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 30792,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 30793,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 30795,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 46517,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 50884,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 343
+        },
+        {
+          "teamId": 50587,
+          "label": "Junioren F d",
+          "orgId": 7,
+          "clubPageId": 343
+        }
+      ]
+    },
+    {
+      "rank": null,
+      "team": "FC Stans",
+      "clubPageId": 345,
+      "played": 1,
+      "wins": 0,
+      "draws": 1,
+      "losses": 0,
+      "bonus": "(0)",
+      "goalsFor": 3,
+      "goalsAgainst": 3,
+      "goalDiff": 0,
+      "points": 1,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 30807,
+          "label": "2. Liga",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 70834,
+          "label": "Frauen 2. Liga | SG Stans-Engelberg I",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30808,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 60434,
+          "label": "Frauen 4. Liga | SG Stans-Engelberg II",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 73550,
+          "label": "Junioren B 1. Stärkeklasse | SG Buochs-Stans a",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30813,
+          "label": "Junioren B 3. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 76425,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse | SG Stans-Engelberg",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30815,
+          "label": "Junioren C 2. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 59507,
+          "label": "Junioren C 3. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30810,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30811,
+          "label": "Senioren 40+ Meister",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 70783,
+          "label": "Senioren 50+ II",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30816,
+          "label": "Junioren D-9 | Bürgensto",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30818,
+          "label": "Junioren D-9 | Pilatus",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 55560,
+          "label": "Junioren D-9 | Stanserh.",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30817,
+          "label": "Junioren D-9 | SG Stans/Buochs",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 76426,
+          "label": "Juniorinnen FF-14 (9v9) | SG Stans-Engelberg",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 76487,
+          "label": "Junioren D-7 | Brisen",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 76488,
+          "label": "Junioren D-7 | Pilatus",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 79198,
+          "label": "Juniorinnen FF-14 (7v7) | SG Stans/Engelberg",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 76427,
+          "label": "Juniorinnen E / FF-11 | SG Stans-Engelberg",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30819,
+          "label": "Junioren E | - Brisen",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 55561,
+          "label": "Junioren E | Bürgenst.",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 77337,
+          "label": "Junioren E | Pilatus Gelb",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30821,
+          "label": "Junioren E | Pilatus Rot",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 48915,
+          "label": "Junioren E | Stanserh.",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 46992,
+          "label": "Junioren F | - Brisen",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 71016,
+          "label": "Junioren F | Bürgenstock",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 77338,
+          "label": "Junioren F | Haldigrat",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 53420,
+          "label": "Junioren F | Pilatus Gelb",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 43649,
+          "label": "Junioren F | Pilatus rot",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 30822,
+          "label": "Junioren F | Pilatus Schwarz",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 66159,
+          "label": "Junioren F | Stanserhorn",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 76489,
+          "label": "Junioren G | Brisen",
+          "orgId": 7,
+          "clubPageId": 345
+        },
+        {
+          "teamId": 77937,
+          "label": "Junioren G | Pilatus",
+          "orgId": 7,
+          "clubPageId": 345
+        }
+      ]
+    },
+    {
+      "rank": 5,
+      "team": "FC Lungern",
+      "clubPageId": 338,
+      "played": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "bonus": "(0)",
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDiff": 0,
+      "points": 0,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 30739,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 338
+        },
+        {
+          "teamId": 52711,
+          "label": "Junioren C 1. Stärkeklasse | Team Obwalden",
+          "orgId": 7,
+          "clubPageId": 338
+        },
+        {
+          "teamId": 46542,
+          "label": "Junioren E",
+          "orgId": 7,
+          "clubPageId": 338
+        },
+        {
+          "teamId": 46543,
+          "label": "Junioren F",
+          "orgId": 7,
+          "clubPageId": 338
+        }
+      ]
+    },
+    {
+      "rank": null,
       "team": "FC Horw IV",
       "clubPageId": 356,
       "played": 0,
@@ -1163,7 +1793,7 @@
       "goalDiff": 0,
       "points": 0,
       "remark": null,
-      "lineBelow": true,
+      "lineBelow": false,
       "_clubTeams": [
         {
           "teamId": 30996,
@@ -1410,522 +2040,6 @@
           "label": "Junioren G 4",
           "orgId": 7,
           "clubPageId": 356
-        }
-      ]
-    },
-    {
-      "rank": null,
-      "team": "FC Alpnach a",
-      "clubPageId": 336,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 60449,
-          "label": "Frauen 2. Liga | SG Obwalden I",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30719,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30717,
-          "label": "5. Liga a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30718,
-          "label": "5. Liga b",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 65301,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 45900,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30727,
-          "label": "Juniorinnen FF-14 (9v9) | SG Obwalden FF -14",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 78624,
-          "label": "Junioren D-7",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 56602,
-          "label": "Junioren D-7 | Team Obwalden UN 12",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30725,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 58111,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30728,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 71610,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 71099,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 56603,
-          "label": "Junioren G",
-          "orgId": 7,
-          "clubPageId": 336
-        }
-      ]
-    },
-    {
-      "rank": null,
-      "team": "FC Lungern",
-      "clubPageId": 338,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 30739,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 338
-        },
-        {
-          "teamId": 52711,
-          "label": "Junioren C 1. Stärkeklasse | Team Obwalden",
-          "orgId": 7,
-          "clubPageId": 338
-        },
-        {
-          "teamId": 46542,
-          "label": "Junioren E",
-          "orgId": 7,
-          "clubPageId": 338
-        },
-        {
-          "teamId": 46543,
-          "label": "Junioren F",
-          "orgId": 7,
-          "clubPageId": 338
-        }
-      ]
-    },
-    {
-      "rank": null,
-      "team": "SC Buochs III",
-      "clubPageId": 343,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 30774,
-          "label": "1. Liga",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 30775,
-          "label": "3. Liga II",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 30783,
-          "label": "Youth League C | SG Buochs-Stans a",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 30776,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 30782,
-          "label": "Junioren B 3. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 30784,
-          "label": "Junioren C 2. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 30777,
-          "label": "Senioren 30+ Promotion",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 76624,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 76625,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 79538,
-          "label": "Junioren D-9 c",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 76623,
-          "label": "Junioren D-7 a",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 76622,
-          "label": "Junioren D-7 b",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 78608,
-          "label": "Junioren D-7 c",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 30791,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 30792,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 30793,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 30795,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 46517,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 50884,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 343
-        },
-        {
-          "teamId": 50587,
-          "label": "Junioren F d",
-          "orgId": 7,
-          "clubPageId": 343
-        }
-      ]
-    },
-    {
-      "rank": null,
-      "team": "FC Stans",
-      "clubPageId": 345,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 30807,
-          "label": "2. Liga",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 70834,
-          "label": "Frauen 2. Liga | SG Stans-Engelberg I",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30808,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 60434,
-          "label": "Frauen 4. Liga | SG Stans-Engelberg II",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 73550,
-          "label": "Junioren B 1. Stärkeklasse | SG Buochs-Stans a",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30813,
-          "label": "Junioren B 3. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 76425,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse | SG Stans-Engelberg",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30815,
-          "label": "Junioren C 2. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 59507,
-          "label": "Junioren C 3. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30810,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30811,
-          "label": "Senioren 40+ Meister",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 70783,
-          "label": "Senioren 50+ II",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30816,
-          "label": "Junioren D-9 | Bürgensto",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30818,
-          "label": "Junioren D-9 | Pilatus",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 55560,
-          "label": "Junioren D-9 | Stanserh.",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30817,
-          "label": "Junioren D-9 | SG Stans/Buochs",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 76426,
-          "label": "Juniorinnen FF-14 (9v9) | SG Stans-Engelberg",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 76487,
-          "label": "Junioren D-7 | Brisen",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 76488,
-          "label": "Junioren D-7 | Pilatus",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 79198,
-          "label": "Juniorinnen FF-14 (7v7) | SG Stans/Engelberg",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 76427,
-          "label": "Juniorinnen E / FF-11 | SG Stans-Engelberg",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30819,
-          "label": "Junioren E | - Brisen",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 55561,
-          "label": "Junioren E | Bürgenst.",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 77337,
-          "label": "Junioren E | Pilatus Gelb",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30821,
-          "label": "Junioren E | Pilatus Rot",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 48915,
-          "label": "Junioren E | Stanserh.",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 46992,
-          "label": "Junioren F | - Brisen",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 71016,
-          "label": "Junioren F | Bürgenstock",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 77338,
-          "label": "Junioren F | Haldigrat",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 53420,
-          "label": "Junioren F | Pilatus Gelb",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 43649,
-          "label": "Junioren F | Pilatus rot",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 30822,
-          "label": "Junioren F | Pilatus Schwarz",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 66159,
-          "label": "Junioren F | Stanserhorn",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 76489,
-          "label": "Junioren G | Brisen",
-          "orgId": 7,
-          "clubPageId": 345
-        },
-        {
-          "teamId": 77937,
-          "label": "Junioren G | Pilatus",
-          "orgId": 7,
-          "clubPageId": 345
         }
       ]
     },
@@ -2212,131 +2326,17 @@
       ]
     },
     {
-      "rank": null,
-      "team": "Luzerner SC II",
-      "clubPageId": 364,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31125,
-          "label": "3. Liga I",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 31126,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 73310,
-          "label": "Frauen 4. Liga II",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78576,
-          "label": "Junioren C 3. Stärkeklasse | Team Luzern City - Ca",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78577,
-          "label": "Junioren C 3. Stärkeklasse | Team Luzern City - Cb",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78575,
-          "label": "Seniorinnen (7/7) | Seniorinnen 30+",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 60405,
-          "label": "Senioren 50+ II | LSC/FCL",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 76581,
-          "label": "Junioren D-9 Da",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78572,
-          "label": "Junioren D-7 | Da grün",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78573,
-          "label": "Junioren D-7 | Da schwarz",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 31137,
-          "label": "Junioren E | Ea grün",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78574,
-          "label": "Junioren E | Ea schwarz",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 71110,
-          "label": "Junioren E | Eb grün",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 31136,
-          "label": "Junioren E | Eb schwarz",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 66543,
-          "label": "Junioren F | F grün",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 31138,
-          "label": "Junioren F | F schwarz",
-          "orgId": 7,
-          "clubPageId": 364
-        }
-      ]
-    },
-    {
-      "rank": null,
+      "rank": 8,
       "team": "FC Südstern II",
       "clubPageId": 366,
-      "played": 0,
+      "played": 1,
       "wins": 0,
       "draws": 0,
-      "losses": 0,
+      "losses": 1,
       "bonus": "(0)",
       "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "goalsAgainst": 2,
+      "goalDiff": -2,
       "points": 0,
       "remark": null,
       "lineBelow": false,
@@ -2440,17 +2440,17 @@
       ]
     },
     {
-      "rank": null,
+      "rank": 9,
       "team": "FC Inter Altstadt",
       "clubPageId": 374,
-      "played": 0,
+      "played": 1,
       "wins": 0,
       "draws": 0,
-      "losses": 0,
+      "losses": 1,
       "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "goalsFor": 1,
+      "goalsAgainst": 8,
+      "goalDiff": -7,
       "points": 0,
       "remark": null,
       "lineBelow": false,
@@ -2470,724 +2470,9 @@
       ]
     }
   ],
-  "rankingNote": "Rangliste mit Spalte 'Strafpunkte' gemäss Wettspielreglement Art.48 Für die Rangierung ist der Quotient aus der Anzahl Strafpunkte und der Anzahl tatsächlich auf dem Spielfeld ausgetragenen Meisterschaftsspiele abzustellen (Strafpunkte geteilt durch ausgetragene Spiele). Reglement betreffend Wertung der Strafpunkte in der Rangliste.",
+  "rankingNote": null,
   "officialScorers": [],
   "dossiers": [
-    {
-      "team": "FC Horw IV",
-      "clubPageId": 356,
-      "orgId": 7,
-      "teamId": 61583,
-      "teamLabel": "5. Liga IV",
-      "clubNumber": 2516,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2516.gif",
-      "clubTeams": [
-        {
-          "teamId": 30996,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 30995,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 55486,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 61583,
-          "label": "5. Liga IV",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 46033,
-          "label": "Junioren A 1. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 31001,
-          "label": "Junioren B 2. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 50848,
-          "label": "Junioren B 3. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 31002,
-          "label": "Junioren C 1. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 48889,
-          "label": "Junioren C 3. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 68235,
-          "label": "Senioren 30+ Meister a",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 71270,
-          "label": "Senioren 30+ Regional b",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 30999,
-          "label": "Senioren 40+ Meister",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 78567,
-          "label": "Seniorinnen (7/7)",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 55472,
-          "label": "Senioren 50+ II",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 31003,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 65270,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 47136,
-          "label": "Junioren D-9 c",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 76959,
-          "label": "Junioren D-7 D7a",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 76961,
-          "label": "Junioren D-7 D7b",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 76960,
-          "label": "Junioren D-7 D7c",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 78568,
-          "label": "Junioren D-7 D7d",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 76629,
-          "label": "Juniorinnen FF-14 (7v7)",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 76627,
-          "label": "Juniorinnen E / FF-11",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 31005,
-          "label": "Junioren E 1",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 31006,
-          "label": "Junioren E 2",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 52708,
-          "label": "Junioren E 3",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 54937,
-          "label": "Junioren E 4",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 58594,
-          "label": "Junioren E 5",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 42210,
-          "label": "Junioren E 6",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 57663,
-          "label": "Junioren F 1",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 62010,
-          "label": "Junioren F 2",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 54942,
-          "label": "Junioren F 3",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 50897,
-          "label": "Junioren F 4",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 65271,
-          "label": "Junioren F 5",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 69648,
-          "label": "Junioren F 6",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 71274,
-          "label": "Junioren F 7",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 71275,
-          "label": "Junioren F 8",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 62534,
-          "label": "Junioren G 1",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 62535,
-          "label": "Junioren G 2",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 68028,
-          "label": "Junioren G 3",
-          "orgId": 7,
-          "clubPageId": 356
-        },
-        {
-          "teamId": 68029,
-          "label": "Junioren G 4",
-          "orgId": 7,
-          "clubPageId": 356
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": null,
-          "matchNo": 701384,
-          "status": "Spiel findet nicht statt (keine Neuansetzung)",
-          "date": "2026-07-11",
-          "time": "18:00",
-          "home": {
-            "name": "FC Hünenberg I",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 512479,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:30",
-          "home": {
-            "name": "FC Horw IV",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117988,
-          "status": null,
-          "date": "2026-08-30",
-          "time": "13:30",
-          "home": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": false,
-            "clubPageId": 338,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117989,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "18:00",
-          "home": {
-            "name": "SC Buochs III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 343,
-            "orgId": 3
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117995,
-          "status": null,
-          "date": "2026-09-12",
-          "time": null,
-          "home": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Inter Altstadt",
-            "tier": null,
-            "own": false,
-            "clubPageId": 374,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 702085,
-          "status": null,
-          "date": "2026-09-18",
-          "time": "20:00",
-          "home": {
-            "name": "FC Triengen",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 386,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117998,
-          "status": null,
-          "date": "2026-09-27",
-          "time": "14:00",
-          "home": {
-            "name": "FC Südstern II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 366,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118002,
-          "status": null,
-          "date": "2026-10-03",
-          "time": null,
-          "home": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 364,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118007,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "18:00",
-          "home": {
-            "name": "FC Alpnach a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 336,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118009,
-          "status": null,
-          "date": "2026-10-17",
-          "time": null,
-          "home": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Stans",
-            "tier": null,
-            "own": false,
-            "clubPageId": 345,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118016,
-          "status": null,
-          "date": "2026-10-25",
-          "time": null,
-          "home": {
-            "name": "SC Kriens IIII",
-            "tier": null,
-            "own": false,
-            "clubPageId": 359,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118024,
-          "status": null,
-          "date": "2027-04-16",
-          "time": "20:00",
-          "home": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": false,
-            "clubPageId": 338,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118025,
-          "status": null,
-          "date": "2027-04-24",
-          "time": null,
-          "home": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Buochs III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 343,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118031,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "18:00",
-          "home": {
-            "name": "FC Inter Altstadt",
-            "tier": null,
-            "own": false,
-            "clubPageId": 374,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118034,
-          "status": null,
-          "date": "2027-05-08",
-          "time": null,
-          "home": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Südstern II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 366,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118038,
-          "status": null,
-          "date": "2027-05-23",
-          "time": "14:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 364,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118043,
-          "status": null,
-          "date": "2027-05-29",
-          "time": null,
-          "home": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Alpnach a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 336,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118045,
-          "status": null,
-          "date": "2027-06-05",
-          "time": "19:30",
-          "home": {
-            "name": "FC Stans",
-            "tier": null,
-            "own": false,
-            "clubPageId": 345,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118052,
-          "status": null,
-          "date": "2027-06-12",
-          "time": null,
-          "home": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Kriens IIII",
-            "tier": null,
-            "own": false,
-            "clubPageId": 359,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
     {
       "team": "FC Alpnach a",
       "clubPageId": 336,
@@ -3357,9 +2642,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 8,
+          "played": true
         },
         {
           "telegramId": null,
@@ -3748,80 +3033,320 @@
       ]
     },
     {
-      "team": "FC Lungern",
-      "clubPageId": 338,
+      "team": "Luzerner SC II",
+      "clubPageId": 364,
       "orgId": 7,
-      "teamId": 30739,
-      "teamLabel": "5. Liga",
-      "clubNumber": 2335,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2335.gif",
+      "teamId": 31126,
+      "teamLabel": "5. Liga II",
+      "clubNumber": 2524,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2524.gif",
       "clubTeams": [
         {
-          "teamId": 30739,
-          "label": "5. Liga",
+          "teamId": 31125,
+          "label": "3. Liga I",
           "orgId": 7,
-          "clubPageId": 338
+          "clubPageId": 364
         },
         {
-          "teamId": 52711,
-          "label": "Junioren C 1. Stärkeklasse | Team Obwalden",
+          "teamId": 31126,
+          "label": "5. Liga II",
           "orgId": 7,
-          "clubPageId": 338
+          "clubPageId": 364
         },
         {
-          "teamId": 46542,
-          "label": "Junioren E",
+          "teamId": 73310,
+          "label": "Frauen 4. Liga II",
           "orgId": 7,
-          "clubPageId": 338
+          "clubPageId": 364
         },
         {
-          "teamId": 46543,
-          "label": "Junioren F",
+          "teamId": 78576,
+          "label": "Junioren C 3. Stärkeklasse | Team Luzern City - Ca",
           "orgId": 7,
-          "clubPageId": 338
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78577,
+          "label": "Junioren C 3. Stärkeklasse | Team Luzern City - Cb",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78575,
+          "label": "Seniorinnen (7/7) | Seniorinnen 30+",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 60405,
+          "label": "Senioren 50+ II | LSC/FCL",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 76581,
+          "label": "Junioren D-9 Da",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78572,
+          "label": "Junioren D-7 | Da grün",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78573,
+          "label": "Junioren D-7 | Da schwarz",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 31137,
+          "label": "Junioren E | Ea grün",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 78574,
+          "label": "Junioren E | Ea schwarz",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 71110,
+          "label": "Junioren E | Eb grün",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 31136,
+          "label": "Junioren E | Eb schwarz",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 66543,
+          "label": "Junioren F | F grün",
+          "orgId": 7,
+          "clubPageId": 364
+        },
+        {
+          "teamId": 31138,
+          "label": "Junioren F | F schwarz",
+          "orgId": 7,
+          "clubPageId": 364
         }
       ],
       "matches": [
         {
-          "telegramId": 4337734,
-          "matchNo": 510247,
+          "telegramId": 4309883,
+          "matchNo": 702549,
           "status": null,
-          "date": "2026-08-13",
-          "time": "20:00",
+          "date": "2026-07-18",
+          "time": "18:00",
           "home": {
-            "name": "FC Lungern",
+            "name": "Luzerner SC II",
             "tier": 5,
             "own": true,
             "clubPageId": null,
             "orgId": null
           },
           "away": {
-            "name": "FC Horw",
-            "tier": 3,
+            "name": "FC Adligenswil ll",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": 4344393,
+          "matchNo": 704363,
+          "status": null,
+          "date": "2026-07-22",
+          "time": "20:00",
+          "home": {
+            "name": "Luzerner SC II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Horw III",
+            "tier": 5,
             "own": false,
             "clubPageId": 356,
             "orgId": 7
           },
-          "homeGoals": 1,
-          "awayGoals": 7,
+          "homeGoals": 5,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": 4309884,
+          "matchNo": 702550,
+          "status": null,
+          "date": "2026-08-08",
+          "time": "20:00",
+          "home": {
+            "name": "Luzerner SC II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Rothenburg III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 373,
+            "orgId": 7
+          },
+          "homeGoals": 7,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4312266,
+          "matchNo": 702803,
+          "status": null,
+          "date": "2026-08-13",
+          "time": "20:15",
+          "home": {
+            "name": "SC Kriens IIII",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 359,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Luzerner SC II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4309916,
+          "matchNo": 702587,
+          "status": null,
+          "date": "2026-08-15",
+          "time": "18:00",
+          "home": {
+            "name": "SC Reiden b",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 371,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Luzerner SC II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 6,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": 4328937,
+          "matchNo": 117984,
+          "status": null,
+          "date": "2026-08-22",
+          "time": "18:00",
+          "home": {
+            "name": "FC Südstern II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 366,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 2,
           "played": true
         },
         {
           "telegramId": null,
-          "matchNo": 512495,
+          "matchNo": 512503,
           "status": null,
           "date": "2026-08-25",
           "time": "20:00",
           "home": {
-            "name": "FC Malters b",
+            "name": "Luzerner SC II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "ESC Erstfeld II",
             "tier": 5,
             "own": false,
-            "clubPageId": 367,
+            "clubPageId": 327,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117992,
+          "status": null,
+          "date": "2026-09-06",
+          "time": "14:00",
+          "home": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Alpnach a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 336,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117993,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "19:00",
+          "home": {
+            "name": "FC Stans",
+            "tier": null,
+            "own": false,
+            "clubPageId": 345,
             "orgId": 7
           },
           "away": {
-            "name": "FC Lungern",
-            "tier": 5,
+            "name": "Luzerner SC II",
+            "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
@@ -3832,36 +3357,12 @@
         },
         {
           "telegramId": null,
-          "matchNo": 117988,
+          "matchNo": 117999,
           "status": null,
-          "date": "2026-08-30",
-          "time": "13:30",
+          "date": "2026-09-27",
+          "time": "14:00",
           "home": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117981,
-          "status": null,
-          "date": "2026-09-03",
-          "time": "20:00",
-          "home": {
-            "name": "FC Lungern",
+            "name": "Luzerner SC II",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -3872,78 +3373,6 @@
             "tier": null,
             "own": false,
             "clubPageId": 359,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117996,
-          "status": null,
-          "date": "2026-09-11",
-          "time": "20:00",
-          "home": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Buochs III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 343,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117997,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "FC Inter Altstadt",
-            "tier": null,
-            "own": false,
-            "clubPageId": 374,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118003,
-          "status": null,
-          "date": "2026-10-02",
-          "time": "20:00",
-          "home": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Südstern II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 366,
             "orgId": 7
           },
           "homeGoals": null,
@@ -3959,39 +3388,15 @@
           "home": {
             "name": "Luzerner SC II",
             "tier": null,
-            "own": false,
-            "clubPageId": 364,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118010,
-          "status": null,
-          "date": "2026-10-16",
-          "time": "20:00",
-          "home": {
-            "name": "FC Lungern",
-            "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
           },
           "away": {
-            "name": "FC Alpnach a",
+            "name": "FC Lungern",
             "tier": null,
             "own": false,
-            "clubPageId": 336,
+            "clubPageId": 338,
             "orgId": 7
           },
           "homeGoals": null,
@@ -4000,82 +3405,34 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118015,
+          "matchNo": 118002,
           "status": null,
-          "date": "2026-10-25",
-          "time": null,
+          "date": "2026-10-14",
+          "time": "20:30",
           "home": {
-            "name": "FC Stans",
-            "tier": null,
-            "own": false,
-            "clubPageId": 345,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118017,
-          "status": null,
-          "date": "2027-04-10",
-          "time": null,
-          "home": {
-            "name": "SC Kriens IIII",
-            "tier": null,
-            "own": false,
-            "clubPageId": 359,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118024,
-          "status": null,
-          "date": "2027-04-16",
-          "time": "20:00",
-          "home": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
             "name": "FC Horw IV",
             "tier": null,
             "own": false,
             "clubPageId": 356,
             "orgId": 7
           },
+          "away": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
           "homeGoals": null,
           "awayGoals": null,
           "played": false
         },
         {
           "telegramId": null,
-          "matchNo": 118032,
+          "matchNo": 118011,
           "status": null,
-          "date": "2027-05-01",
-          "time": "20:15",
+          "date": "2026-10-17",
+          "time": "18:00",
           "home": {
             "name": "SC Buochs III",
             "tier": null,
@@ -4084,7 +3441,7 @@
             "orgId": 3
           },
           "away": {
-            "name": "FC Lungern",
+            "name": "Luzerner SC II",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -4096,12 +3453,12 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118033,
+          "matchNo": 118013,
           "status": null,
-          "date": "2027-05-07",
-          "time": "20:00",
+          "date": "2026-10-25",
+          "time": "14:00",
           "home": {
-            "name": "FC Lungern",
+            "name": "Luzerner SC II",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -4120,23 +3477,119 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118039,
+          "matchNo": 118020,
           "status": null,
-          "date": "2027-05-22",
-          "time": "18:00",
+          "date": "2027-04-11",
+          "time": "14:00",
           "home": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
             "name": "FC Südstern II",
             "tier": null,
             "own": false,
             "clubPageId": 366,
             "orgId": 7
           },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118028,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 336,
+            "orgId": 7
+          },
           "away": {
-            "name": "FC Lungern",
+            "name": "Luzerner SC II",
             "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118029,
+          "status": null,
+          "date": "2027-05-02",
+          "time": "14:00",
+          "home": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Stans",
+            "tier": null,
+            "own": false,
+            "clubPageId": 345,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118035,
+          "status": null,
+          "date": "2027-05-08",
+          "time": null,
+          "home": {
+            "name": "SC Kriens IIII",
+            "tier": null,
+            "own": false,
+            "clubPageId": 359,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118038,
+          "status": null,
+          "date": "2027-05-23",
+          "time": "14:00",
+          "home": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -4151,16 +3604,16 @@
           "home": {
             "name": "FC Lungern",
             "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
+            "own": false,
+            "clubPageId": 338,
+            "orgId": 7
           },
           "away": {
             "name": "Luzerner SC II",
             "tier": null,
-            "own": false,
-            "clubPageId": 364,
-            "orgId": 7
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -4168,47 +3621,47 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118046,
+          "matchNo": 118047,
           "status": null,
-          "date": "2027-06-05",
+          "date": "2027-06-06",
+          "time": "14:00",
+          "home": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Buochs III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118049,
+          "status": null,
+          "date": "2027-06-12",
           "time": "18:00",
           "home": {
-            "name": "FC Alpnach a",
+            "name": "FC Inter Altstadt",
             "tier": null,
             "own": false,
-            "clubPageId": 336,
+            "clubPageId": 374,
             "orgId": 7
           },
           "away": {
-            "name": "FC Lungern",
+            "name": "Luzerner SC II",
             "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118051,
-          "status": null,
-          "date": "2027-06-11",
-          "time": "20:00",
-          "home": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Stans",
-            "tier": null,
-            "own": false,
-            "clubPageId": 345,
-            "orgId": 7
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -4391,9 +3844,9 @@
             "clubPageId": 345,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
         },
         {
           "telegramId": null,
@@ -5070,9 +4523,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
         },
         {
           "telegramId": null,
@@ -5100,30 +4553,6 @@
         },
         {
           "telegramId": null,
-          "matchNo": 117986,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "19:30",
-          "home": {
-            "name": "FC Stans",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Inter Altstadt",
-            "tier": null,
-            "own": false,
-            "clubPageId": 374,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
           "matchNo": 117991,
           "status": null,
           "date": "2026-09-06",
@@ -5141,6 +4570,30 @@
             "own": true,
             "clubPageId": null,
             "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117986,
+          "status": null,
+          "date": "2026-09-08",
+          "time": "20:00",
+          "home": {
+            "name": "FC Stans",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Inter Altstadt",
+            "tier": null,
+            "own": false,
+            "clubPageId": 374,
+            "orgId": 7
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -5223,7 +4676,7 @@
           "matchNo": 118009,
           "status": null,
           "date": "2026-10-17",
-          "time": null,
+          "time": "20:15",
           "home": {
             "name": "FC Horw IV",
             "tier": null,
@@ -5453,6 +4906,1190 @@
             "own": true,
             "clubPageId": null,
             "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "FC Lungern",
+      "clubPageId": 338,
+      "orgId": 7,
+      "teamId": 30739,
+      "teamLabel": "5. Liga",
+      "clubNumber": 2335,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2335.gif",
+      "clubTeams": [
+        {
+          "teamId": 30739,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 338
+        },
+        {
+          "teamId": 52711,
+          "label": "Junioren C 1. Stärkeklasse | Team Obwalden",
+          "orgId": 7,
+          "clubPageId": 338
+        },
+        {
+          "teamId": 46542,
+          "label": "Junioren E",
+          "orgId": 7,
+          "clubPageId": 338
+        },
+        {
+          "teamId": 46543,
+          "label": "Junioren F",
+          "orgId": 7,
+          "clubPageId": 338
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4337734,
+          "matchNo": 510247,
+          "status": null,
+          "date": "2026-08-13",
+          "time": "20:00",
+          "home": {
+            "name": "FC Lungern",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Horw",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 7,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 512495,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:00",
+          "home": {
+            "name": "FC Malters b",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 367,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Lungern",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117988,
+          "status": null,
+          "date": "2026-08-30",
+          "time": "13:30",
+          "home": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117981,
+          "status": null,
+          "date": "2026-09-03",
+          "time": "20:00",
+          "home": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Kriens IIII",
+            "tier": null,
+            "own": false,
+            "clubPageId": 359,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117996,
+          "status": null,
+          "date": "2026-09-11",
+          "time": "20:00",
+          "home": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Buochs III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117997,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
+            "name": "FC Inter Altstadt",
+            "tier": null,
+            "own": false,
+            "clubPageId": 374,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118003,
+          "status": null,
+          "date": "2026-10-02",
+          "time": "20:00",
+          "home": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Südstern II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 366,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118006,
+          "status": null,
+          "date": "2026-10-11",
+          "time": "14:00",
+          "home": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 364,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118010,
+          "status": null,
+          "date": "2026-10-16",
+          "time": "20:00",
+          "home": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Alpnach a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 336,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118015,
+          "status": null,
+          "date": "2026-10-25",
+          "time": null,
+          "home": {
+            "name": "FC Stans",
+            "tier": null,
+            "own": false,
+            "clubPageId": 345,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118017,
+          "status": null,
+          "date": "2027-04-10",
+          "time": null,
+          "home": {
+            "name": "SC Kriens IIII",
+            "tier": null,
+            "own": false,
+            "clubPageId": 359,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118024,
+          "status": null,
+          "date": "2027-04-16",
+          "time": "20:00",
+          "home": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118032,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "20:15",
+          "home": {
+            "name": "SC Buochs III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "away": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118033,
+          "status": null,
+          "date": "2027-05-07",
+          "time": "20:00",
+          "home": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Inter Altstadt",
+            "tier": null,
+            "own": false,
+            "clubPageId": 374,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118039,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "18:00",
+          "home": {
+            "name": "FC Südstern II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 366,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118042,
+          "status": null,
+          "date": "2027-05-28",
+          "time": "20:00",
+          "home": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 364,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118046,
+          "status": null,
+          "date": "2027-06-05",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 336,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118051,
+          "status": null,
+          "date": "2027-06-11",
+          "time": "20:00",
+          "home": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Stans",
+            "tier": null,
+            "own": false,
+            "clubPageId": 345,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "FC Horw IV",
+      "clubPageId": 356,
+      "orgId": 7,
+      "teamId": 61583,
+      "teamLabel": "5. Liga IV",
+      "clubNumber": 2516,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2516.gif",
+      "clubTeams": [
+        {
+          "teamId": 30996,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 30995,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 55486,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 61583,
+          "label": "5. Liga IV",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 46033,
+          "label": "Junioren A 1. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 31001,
+          "label": "Junioren B 2. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 50848,
+          "label": "Junioren B 3. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 31002,
+          "label": "Junioren C 1. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 48889,
+          "label": "Junioren C 3. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 68235,
+          "label": "Senioren 30+ Meister a",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 71270,
+          "label": "Senioren 30+ Regional b",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 30999,
+          "label": "Senioren 40+ Meister",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 78567,
+          "label": "Seniorinnen (7/7)",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 55472,
+          "label": "Senioren 50+ II",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 31003,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 65270,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 47136,
+          "label": "Junioren D-9 c",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 76959,
+          "label": "Junioren D-7 D7a",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 76961,
+          "label": "Junioren D-7 D7b",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 76960,
+          "label": "Junioren D-7 D7c",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 78568,
+          "label": "Junioren D-7 D7d",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 76629,
+          "label": "Juniorinnen FF-14 (7v7)",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 76627,
+          "label": "Juniorinnen E / FF-11",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 31005,
+          "label": "Junioren E 1",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 31006,
+          "label": "Junioren E 2",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 52708,
+          "label": "Junioren E 3",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 54937,
+          "label": "Junioren E 4",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 58594,
+          "label": "Junioren E 5",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 42210,
+          "label": "Junioren E 6",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 57663,
+          "label": "Junioren F 1",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 62010,
+          "label": "Junioren F 2",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 54942,
+          "label": "Junioren F 3",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 50897,
+          "label": "Junioren F 4",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 65271,
+          "label": "Junioren F 5",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 69648,
+          "label": "Junioren F 6",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 71274,
+          "label": "Junioren F 7",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 71275,
+          "label": "Junioren F 8",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 62534,
+          "label": "Junioren G 1",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 62535,
+          "label": "Junioren G 2",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 68028,
+          "label": "Junioren G 3",
+          "orgId": 7,
+          "clubPageId": 356
+        },
+        {
+          "teamId": 68029,
+          "label": "Junioren G 4",
+          "orgId": 7,
+          "clubPageId": 356
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": null,
+          "matchNo": 701384,
+          "status": "Spiel findet nicht statt (keine Neuansetzung)",
+          "date": "2026-07-11",
+          "time": "18:00",
+          "home": {
+            "name": "FC Hünenberg I",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 512479,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:30",
+          "home": {
+            "name": "FC Horw IV",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117988,
+          "status": null,
+          "date": "2026-08-30",
+          "time": "13:30",
+          "home": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": false,
+            "clubPageId": 338,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117989,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "18:00",
+          "home": {
+            "name": "SC Buochs III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117995,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "20:30",
+          "home": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Inter Altstadt",
+            "tier": null,
+            "own": false,
+            "clubPageId": 374,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 702085,
+          "status": null,
+          "date": "2026-09-18",
+          "time": "20:00",
+          "home": {
+            "name": "FC Triengen",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 386,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117998,
+          "status": null,
+          "date": "2026-09-27",
+          "time": "14:00",
+          "home": {
+            "name": "FC Südstern II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 366,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118007,
+          "status": null,
+          "date": "2026-10-10",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 336,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118002,
+          "status": null,
+          "date": "2026-10-14",
+          "time": "20:30",
+          "home": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 364,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118009,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "20:15",
+          "home": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Stans",
+            "tier": null,
+            "own": false,
+            "clubPageId": 345,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118016,
+          "status": null,
+          "date": "2026-10-25",
+          "time": null,
+          "home": {
+            "name": "SC Kriens IIII",
+            "tier": null,
+            "own": false,
+            "clubPageId": 359,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118024,
+          "status": null,
+          "date": "2027-04-16",
+          "time": "20:00",
+          "home": {
+            "name": "FC Lungern",
+            "tier": null,
+            "own": false,
+            "clubPageId": 338,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118025,
+          "status": null,
+          "date": "2027-04-24",
+          "time": null,
+          "home": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Buochs III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118031,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "18:00",
+          "home": {
+            "name": "FC Inter Altstadt",
+            "tier": null,
+            "own": false,
+            "clubPageId": 374,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118034,
+          "status": null,
+          "date": "2027-05-08",
+          "time": null,
+          "home": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Südstern II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 366,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118038,
+          "status": null,
+          "date": "2027-05-23",
+          "time": "14:00",
+          "home": {
+            "name": "Luzerner SC II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 364,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118043,
+          "status": null,
+          "date": "2027-05-29",
+          "time": null,
+          "home": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Alpnach a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 336,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118045,
+          "status": null,
+          "date": "2027-06-05",
+          "time": "19:30",
+          "home": {
+            "name": "FC Stans",
+            "tier": null,
+            "own": false,
+            "clubPageId": 345,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118052,
+          "status": null,
+          "date": "2027-06-12",
+          "time": null,
+          "home": {
+            "name": "FC Horw IV",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Kriens IIII",
+            "tier": null,
+            "own": false,
+            "clubPageId": 359,
+            "orgId": 7
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -6218,643 +6855,6 @@
       ]
     },
     {
-      "team": "Luzerner SC II",
-      "clubPageId": 364,
-      "orgId": 7,
-      "teamId": 31126,
-      "teamLabel": "5. Liga II",
-      "clubNumber": 2524,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2524.gif",
-      "clubTeams": [
-        {
-          "teamId": 31125,
-          "label": "3. Liga I",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 31126,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 73310,
-          "label": "Frauen 4. Liga II",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78576,
-          "label": "Junioren C 3. Stärkeklasse | Team Luzern City - Ca",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78577,
-          "label": "Junioren C 3. Stärkeklasse | Team Luzern City - Cb",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78575,
-          "label": "Seniorinnen (7/7) | Seniorinnen 30+",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 60405,
-          "label": "Senioren 50+ II | LSC/FCL",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 76581,
-          "label": "Junioren D-9 Da",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78572,
-          "label": "Junioren D-7 | Da grün",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78573,
-          "label": "Junioren D-7 | Da schwarz",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 31137,
-          "label": "Junioren E | Ea grün",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 78574,
-          "label": "Junioren E | Ea schwarz",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 71110,
-          "label": "Junioren E | Eb grün",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 31136,
-          "label": "Junioren E | Eb schwarz",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 66543,
-          "label": "Junioren F | F grün",
-          "orgId": 7,
-          "clubPageId": 364
-        },
-        {
-          "teamId": 31138,
-          "label": "Junioren F | F schwarz",
-          "orgId": 7,
-          "clubPageId": 364
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4309883,
-          "matchNo": 702549,
-          "status": null,
-          "date": "2026-07-18",
-          "time": "18:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Adligenswil ll",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 5,
-          "played": true
-        },
-        {
-          "telegramId": 4344393,
-          "matchNo": 704363,
-          "status": null,
-          "date": "2026-07-22",
-          "time": "20:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Horw III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "homeGoals": 5,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": 4309884,
-          "matchNo": 702550,
-          "status": null,
-          "date": "2026-08-08",
-          "time": "20:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Rothenburg III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 373,
-            "orgId": 7
-          },
-          "homeGoals": 7,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4312266,
-          "matchNo": 702803,
-          "status": null,
-          "date": "2026-08-13",
-          "time": "20:15",
-          "home": {
-            "name": "SC Kriens IIII",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 359,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 2,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4309916,
-          "matchNo": 702587,
-          "status": null,
-          "date": "2026-08-15",
-          "time": "18:00",
-          "home": {
-            "name": "SC Reiden b",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 371,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 6,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117984,
-          "status": null,
-          "date": "2026-08-22",
-          "time": "18:00",
-          "home": {
-            "name": "FC Südstern II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 366,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 512503,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "ESC Erstfeld II",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 327,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117992,
-          "status": null,
-          "date": "2026-09-06",
-          "time": "14:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Alpnach a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 336,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117993,
-          "status": null,
-          "date": "2026-09-12",
-          "time": "19:00",
-          "home": {
-            "name": "FC Stans",
-            "tier": null,
-            "own": false,
-            "clubPageId": 345,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117999,
-          "status": null,
-          "date": "2026-09-27",
-          "time": "14:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Kriens IIII",
-            "tier": null,
-            "own": false,
-            "clubPageId": 359,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118002,
-          "status": null,
-          "date": "2026-10-03",
-          "time": null,
-          "home": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118006,
-          "status": null,
-          "date": "2026-10-11",
-          "time": "14:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": false,
-            "clubPageId": 338,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118011,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "18:00",
-          "home": {
-            "name": "SC Buochs III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 343,
-            "orgId": 3
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118013,
-          "status": null,
-          "date": "2026-10-25",
-          "time": "14:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Inter Altstadt",
-            "tier": null,
-            "own": false,
-            "clubPageId": 374,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118020,
-          "status": null,
-          "date": "2027-04-11",
-          "time": "14:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Südstern II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 366,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118028,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "18:00",
-          "home": {
-            "name": "FC Alpnach a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 336,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118029,
-          "status": null,
-          "date": "2027-05-02",
-          "time": "14:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Stans",
-            "tier": null,
-            "own": false,
-            "clubPageId": 345,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118035,
-          "status": null,
-          "date": "2027-05-08",
-          "time": null,
-          "home": {
-            "name": "SC Kriens IIII",
-            "tier": null,
-            "own": false,
-            "clubPageId": 359,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118038,
-          "status": null,
-          "date": "2027-05-23",
-          "time": "14:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Horw IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118042,
-          "status": null,
-          "date": "2027-05-28",
-          "time": "20:00",
-          "home": {
-            "name": "FC Lungern",
-            "tier": null,
-            "own": false,
-            "clubPageId": 338,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118047,
-          "status": null,
-          "date": "2027-06-06",
-          "time": "14:00",
-          "home": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Buochs III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 343,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118049,
-          "status": null,
-          "date": "2027-06-12",
-          "time": "18:00",
-          "home": {
-            "name": "FC Inter Altstadt",
-            "tier": null,
-            "own": false,
-            "clubPageId": 374,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Luzerner SC II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
       "team": "FC Südstern II",
       "clubPageId": 366,
       "orgId": 7,
@@ -6962,7 +6962,7 @@
       ],
       "matches": [
         {
-          "telegramId": null,
+          "telegramId": 4328937,
           "matchNo": 117984,
           "status": null,
           "date": "2026-08-22",
@@ -6981,9 +6981,9 @@
             "clubPageId": 364,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "played": true
         },
         {
           "telegramId": null,
@@ -7486,9 +7486,9 @@
             "clubPageId": 336,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 8,
+          "played": true
         },
         {
           "telegramId": null,
@@ -7506,30 +7506,6 @@
           "away": {
             "name": "FC Inter Altstadt",
             "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117986,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "19:30",
-          "home": {
-            "name": "FC Stans",
-            "tier": null,
-            "own": false,
-            "clubPageId": 345,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Inter Altstadt",
-            "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
@@ -7564,10 +7540,34 @@
         },
         {
           "telegramId": null,
+          "matchNo": 117986,
+          "status": null,
+          "date": "2026-09-08",
+          "time": "20:00",
+          "home": {
+            "name": "FC Stans",
+            "tier": null,
+            "own": false,
+            "clubPageId": 345,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Inter Altstadt",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 117995,
           "status": null,
           "date": "2026-09-12",
-          "time": null,
+          "time": "20:30",
           "home": {
             "name": "FC Horw IV",
             "tier": null,
@@ -14812,6 +14812,1267 @@
           "absent": [
             {
               "name": "Simon Spiess"
+            }
+          ]
+        }
+      }
+    },
+    "4328935": {
+      "telegramId": 4328935,
+      "matchNo": 117982,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 6",
+      "date": "2026-08-22",
+      "time": "18:00",
+      "venue": "Seefeld, Buochs - 2 (Kunststoffrasen)",
+      "home": {
+        "name": "SC Buochs III",
+        "teamId": 30776,
+        "clubId": 2406,
+        "logo": "https://blob.football.ch/logos/Verein/2406.gif"
+      },
+      "away": {
+        "name": "FC Stans",
+        "teamId": 30808,
+        "clubId": 2415,
+        "logo": "https://blob.football.ch/logos/Verein/2415.gif"
+      },
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "halftime": null,
+      "events": [],
+      "lineups": {
+        "home": {
+          "team": "SC Buochs III",
+          "starters": [
+            {
+              "personId": 1189881,
+              "roleId": 1383902,
+              "number": 1,
+              "name": "Andreas Durrer",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 748890,
+              "roleId": 832157,
+              "number": 15,
+              "name": "Manuel Amstad",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 530660,
+              "roleId": 553045,
+              "number": 14,
+              "name": "Roger Amberg",
+              "captain": true,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 835730,
+              "roleId": 941741,
+              "number": 4,
+              "name": "Patrick Peixoto Matanovic",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 787030,
+              "roleId": 881148,
+              "number": 19,
+              "name": "Dario Casu",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1041892,
+              "roleId": 1198786,
+              "number": 10,
+              "name": "Colin Flury",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 590804,
+              "roleId": 623712,
+              "number": 9,
+              "name": "Remo Käslin",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 986569,
+              "roleId": 1128693,
+              "number": 11,
+              "name": "Maurice Voegtlin",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 748130,
+              "roleId": 831116,
+              "number": 17,
+              "name": "Lukas Niederberger",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 547297,
+              "roleId": 572276,
+              "number": 20,
+              "name": "Yannic Filliger",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 623024,
+              "roleId": 666191,
+              "number": 12,
+              "name": "Sandro May",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1176050,
+              "roleId": 1365380,
+              "number": 7,
+              "name": "Justin Huber",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 71838,
+              "roleId": 71838,
+              "number": 6,
+              "name": "Elio Voci",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1278812,
+              "roleId": 1501703,
+              "number": 8,
+              "name": "Alex Zimmermann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 560378,
+              "name": "Stefan Eicher"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "FC Stans",
+          "starters": [
+            {
+              "personId": 1176615,
+              "roleId": 1366307,
+              "number": 55,
+              "name": "Nils Flühler",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 892256,
+              "roleId": 1012915,
+              "number": 8,
+              "name": "Silvan Eggel",
+              "captain": false,
+              "position": "Libero",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 926019,
+              "roleId": 1055217,
+              "number": 2,
+              "name": "Noa Heimler",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 921420,
+              "roleId": 1049294,
+              "number": 7,
+              "name": "Dario Langensand",
+              "captain": true,
+              "position": "Verteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1050524,
+              "roleId": 1209308,
+              "number": 6,
+              "name": "David Zumbühl",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1133197,
+              "roleId": 1310624,
+              "number": 5,
+              "name": "Silas Alpstäg",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 958861,
+              "roleId": 1097223,
+              "number": 4,
+              "name": "Jonas von Holzen",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1123601,
+              "roleId": 1298992,
+              "number": 9,
+              "name": "Pascal Reiser",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1140280,
+              "roleId": 1319918,
+              "number": 3,
+              "name": "Tenzin Namgyal Taksogtsang",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 820201,
+              "roleId": 922714,
+              "number": 10,
+              "name": "Samson Mathis",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1137957,
+              "roleId": 1316375,
+              "number": 11,
+              "name": "Nico Schleiss",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1048982,
+              "roleId": 1207342,
+              "number": 16,
+              "name": "Chris Imboden",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1309784,
+              "roleId": 1541001,
+              "number": 12,
+              "name": "Nureddin Abuduchaliki",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 126719,
+              "roleId": 126721,
+              "number": 17,
+              "name": "Jovan Milenkovic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1115970,
+              "roleId": 1289138,
+              "number": 15,
+              "name": "Rui Pedro Oliveira Aguiar",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 362005,
+              "name": "Thomas Odermatt"
+            },
+            {
+              "personId": 382736,
+              "name": "Adrian Burch"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Nico Stalder"
+            },
+            {
+              "name": "Levin Antener"
+            },
+            {
+              "name": "Raimond Krasniqi"
+            },
+            {
+              "name": "Fabio Cannabona"
+            },
+            {
+              "name": "Frank Dilckson Da Conceicao"
+            },
+            {
+              "name": "Michael Z Rotz"
+            },
+            {
+              "name": "Yannick Konrad"
+            },
+            {
+              "name": "Navid Zelger"
+            },
+            {
+              "name": "Joël Furger"
+            },
+            {
+              "name": "Fabio Flühler"
+            },
+            {
+              "name": "André Christen"
+            },
+            {
+              "name": "Jon Bachmann"
+            }
+          ]
+        }
+      }
+    },
+    "4328936": {
+      "telegramId": 4328936,
+      "matchNo": 117983,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 6",
+      "date": "2026-08-22",
+      "time": "18:00",
+      "venue": "Sportanlagen Allmend, Luzern - Wird vor Ort zugeteilt",
+      "home": {
+        "name": "FC Inter Altstadt",
+        "teamId": 31255,
+        "clubId": 2534,
+        "logo": "https://blob.football.ch/logos/Verein/2534.gif"
+      },
+      "away": {
+        "name": "FC Alpnach a",
+        "teamId": 30717,
+        "clubId": 2302,
+        "logo": "https://blob.football.ch/logos/Verein/2302.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 8
+      },
+      "halftime": null,
+      "events": [],
+      "lineups": {
+        "home": {
+          "team": "FC Inter Altstadt",
+          "starters": [
+            {
+              "personId": 1443439,
+              "roleId": 1707656,
+              "number": 1,
+              "name": "Vahid Hosseinidokht",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1444688,
+              "roleId": 1709249,
+              "number": 15,
+              "name": "Bruk Nguse Reda",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 761504,
+              "roleId": 847928,
+              "number": 21,
+              "name": "Pedro Miguel Dias Alves",
+              "captain": false,
+              "position": "Verteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 74244,
+              "roleId": 74244,
+              "number": 4,
+              "name": "Sascha Elsener",
+              "captain": false,
+              "position": "Verteidigung mitte",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1283503,
+              "roleId": 1507872,
+              "number": 14,
+              "name": "Mahushi Malosha",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1151376,
+              "roleId": 1334268,
+              "number": 8,
+              "name": "Temessghen Ghebresilassie",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1171910,
+              "roleId": 1360095,
+              "number": 11,
+              "name": "Florian Sahiti",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 722211,
+              "roleId": 797969,
+              "number": 17,
+              "name": "Ramazan Biseri",
+              "captain": true,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1158121,
+              "roleId": 1341893,
+              "number": 10,
+              "name": "Pablo Andres Adanez Vera",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 490685,
+              "roleId": 508007,
+              "number": 9,
+              "name": "Khwin Duski",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 758681,
+              "roleId": 844235,
+              "number": 22,
+              "name": "Blerant Tikoski",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 752754,
+              "roleId": 837357,
+              "number": 13,
+              "name": "Fuad Hodzic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 636687,
+              "roleId": 683790,
+              "number": 5,
+              "name": "Lon Oroshi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1085669,
+              "roleId": 1252286,
+              "number": 16,
+              "name": "Kapisan Srikaran",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1208719,
+              "roleId": 1407470,
+              "number": 12,
+              "name": "Sohail Stanakzay",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 636687,
+              "name": "Lon Oroshi"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Yannick Achleitner"
+            },
+            {
+              "name": "Rafael Rosa Frade"
+            },
+            {
+              "name": "Diego Amorim"
+            },
+            {
+              "name": "Haidar Al Hajar"
+            },
+            {
+              "name": "Zejne Ballabani"
+            },
+            {
+              "name": "Arianit Hakiu"
+            },
+            {
+              "name": "Herry Ugbebor"
+            },
+            {
+              "name": "André Xavier Carvalho Da Costa"
+            },
+            {
+              "name": "Maximilian Paul Ferstl"
+            },
+            {
+              "name": "Jim Manolo Oswald"
+            },
+            {
+              "name": "Bilel Oueslati"
+            },
+            {
+              "name": "Gustavo Henrique Queiroz"
+            },
+            {
+              "name": "Najibullah Buri"
+            },
+            {
+              "name": "Tenzin Sonam Chokphay"
+            },
+            {
+              "name": "Edison Emilio Delgado"
+            },
+            {
+              "name": "René Bünzli"
+            },
+            {
+              "name": "Robert Burri-Domaschke"
+            },
+            {
+              "name": "Tiago Manuel Goncalves Serrao"
+            },
+            {
+              "name": "Mohamed Salah Abbas Mahmoud Ramadan"
+            },
+            {
+              "name": "Laurent Sommer"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Alpnach a",
+          "starters": [
+            {
+              "personId": 1091002,
+              "roleId": 1258947,
+              "number": 1,
+              "name": "Manuel Schleiss",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 709298,
+              "roleId": 781715,
+              "number": 18,
+              "name": "Nico Wallimann",
+              "captain": true,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 992867,
+              "roleId": 1136799,
+              "number": 3,
+              "name": "Fabio Küchler",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 867042,
+              "roleId": 981405,
+              "number": 14,
+              "name": "Joel Wallimann",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1041700,
+              "roleId": 1198465,
+              "number": 17,
+              "name": "Tim Oberholzer",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 952255,
+              "roleId": 1088411,
+              "number": 11,
+              "name": "Noah Zemp",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1312567,
+              "roleId": 1544468,
+              "number": 15,
+              "name": "Maksym Kolodiazhnyi",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 470517,
+              "roleId": 481796,
+              "number": 5,
+              "name": "Kevin Blättler",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1081791,
+              "roleId": 1248082,
+              "number": 7,
+              "name": "Felipe Pombinho Pereira",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 858939,
+              "roleId": 970850,
+              "number": 12,
+              "name": "Kevin Stadelmann",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 707232,
+              "roleId": 778685,
+              "number": 4,
+              "name": "Daniele Marras",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 930555,
+              "roleId": 1061028,
+              "number": 21,
+              "name": "Kevin Awuor",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 525076,
+              "roleId": 546629,
+              "number": 23,
+              "name": "Valentin Blättler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1002971,
+              "roleId": 1149709,
+              "number": 24,
+              "name": "Noah Abächerli",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1082210,
+              "roleId": 1248536,
+              "number": 10,
+              "name": "Jonah Kasper",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1266644,
+              "roleId": 1485638,
+              "number": 2,
+              "name": "Corsin Wallimann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 567289,
+              "name": "Sebastian Bosshard"
+            }
+          ],
+          "absent": []
+        }
+      }
+    },
+    "4328937": {
+      "telegramId": 4328937,
+      "matchNo": 117984,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 6",
+      "date": "2026-08-22",
+      "time": "18:00",
+      "venue": "Grenzhof, Luzern - 1 (Grenzhof)",
+      "home": {
+        "name": "FC Südstern II",
+        "teamId": 31150,
+        "clubId": 2526,
+        "logo": "https://blob.football.ch/logos/Verein/2526.gif"
+      },
+      "away": {
+        "name": "Luzerner SC II",
+        "teamId": 31126,
+        "clubId": 2524,
+        "logo": "https://blob.football.ch/logos/Verein/2524.gif"
+      },
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "halftime": {
+        "home": 0,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 3,
+          "roleId": 967649,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 35,
+          "stoppage": 0,
+          "minuteRaw": "35'",
+          "label": "Verwarnung Luis Velaj (Luzerner SC)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1157819,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 52,
+          "stoppage": 0,
+          "minuteRaw": "52'",
+          "label": "Verwarnung Silvano Dantas Gonçalves (Südstern)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 966632,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Verwarnung Nikola Dunjic (Luzerner SC)",
+          "detail": ""
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Südstern II",
+          "starters": [
+            {
+              "personId": 865651,
+              "roleId": 979553,
+              "number": 1,
+              "name": "Miralem Jusovic",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 787802,
+              "roleId": 882126,
+              "number": 2,
+              "name": "Lindon Raja",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1008926,
+              "roleId": 1157819,
+              "number": 4,
+              "name": "Silvano Dantas Gonçalves",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "52'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 796860,
+              "roleId": 893904,
+              "number": 5,
+              "name": "Gentrit Haxhnikaj",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1114742,
+              "roleId": 1287640,
+              "number": 12,
+              "name": "Semin Hodzic",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 849445,
+              "roleId": 959434,
+              "number": 6,
+              "name": "Thanh Long Heang",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 947679,
+              "roleId": 1081986,
+              "number": 10,
+              "name": "Leonard Dedaj",
+              "captain": false,
+              "position": "Mittelfeld rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 849477,
+              "roleId": 959468,
+              "number": 8,
+              "name": "Drago Suvalj",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 879232,
+              "roleId": 996829,
+              "number": 11,
+              "name": "Okan Taçi",
+              "captain": false,
+              "position": "Mittelfeld links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 754173,
+              "roleId": 838962,
+              "number": 9,
+              "name": "Gabriel Buzhala",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 871291,
+              "roleId": 986304,
+              "number": 7,
+              "name": "Ivan Paic",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1161250,
+              "roleId": 1345962,
+              "number": 97,
+              "name": "Emrah Kamberovic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1050531,
+              "roleId": 1209315,
+              "number": 14,
+              "name": "Kristian Djordjic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 883135,
+              "roleId": 1001601,
+              "number": 15,
+              "name": "Marcel Simoni",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 380863,
+              "name": "Felipe Montes"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "Luzerner SC II",
+          "starters": [
+            {
+              "personId": 1445498,
+              "roleId": 1710291,
+              "number": 1,
+              "name": "Bartosz Jakub Godawa",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1041258,
+              "roleId": 1197909,
+              "number": 2,
+              "name": "David Laskaj",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1222560,
+              "roleId": 1838088,
+              "number": 3,
+              "name": "Matthias Betzler",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1086185,
+              "roleId": 1252875,
+              "number": 5,
+              "name": "Aleem Hazma Krajinovic",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 988295,
+              "roleId": 1131303,
+              "number": 4,
+              "name": "Trimlind Baumann",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 856309,
+              "roleId": 967649,
+              "number": 8,
+              "name": "Luis Velaj",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "35'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 878874,
+              "roleId": 996304,
+              "number": 18,
+              "name": "Lovy Mananga",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1036076,
+              "roleId": 1191173,
+              "number": 17,
+              "name": "David Misljenovic",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 892091,
+              "roleId": 1012690,
+              "number": 10,
+              "name": "Kujtim Pnishi",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 879482,
+              "roleId": 997137,
+              "number": 11,
+              "name": "Stefan Dedic",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 656031,
+              "roleId": 707923,
+              "number": 7,
+              "name": "Fatos Haxhija",
+              "captain": true,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1108528,
+              "roleId": 1280484,
+              "number": 25,
+              "name": "Timon Isenring",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 758644,
+              "roleId": 844195,
+              "number": 15,
+              "name": "Gabriel Nrecaj",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 855444,
+              "roleId": 966632,
+              "number": 6,
+              "name": "Nikola Dunjic",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1543977,
+              "roleId": 1838091,
+              "number": 14,
+              "name": "Yanio De Jesus Concepcion Vicente",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 580620,
+              "roleId": 611535,
+              "number": 9,
+              "name": "Nikoll Prenqi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 851529,
+              "roleId": 961903,
+              "number": 12,
+              "name": "Windson Joao De Jesus",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1543981,
+              "roleId": 1838095,
+              "number": 16,
+              "name": "Paul Stekla",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 580620,
+              "name": "Nikoll Prenqi"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Jan Winter"
+            },
+            {
+              "name": "Besmir Krasniqi"
+            },
+            {
+              "name": "Leonard Velaj"
+            },
+            {
+              "name": "Redon Lushi"
+            },
+            {
+              "name": "Oleh Vakulko"
+            },
+            {
+              "name": "Dalibor Filipovic"
             }
           ]
         }

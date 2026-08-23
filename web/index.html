@@ -34,10 +34,12 @@
         </div>
 
         <div class="topbar__tools">
-          <label class="select">
-            <span class="select__label">Wettbewerb</span>
-            <select id="competition-select" aria-label="Wettbewerb wählen"></select>
-          </label>
+          <div class="picker" id="picker">
+            <button class="picker__button" id="picker-button" type="button" aria-haspopup="true" aria-expanded="false">
+              <span class="k">Wettbewerb</span>
+              <span class="v" id="picker-value">–</span>
+            </button>
+          </div>
           <button id="theme-toggle" class="icon-btn" type="button" aria-label="Farbschema wechseln">
             <span data-theme-icon></span>
           </button>
