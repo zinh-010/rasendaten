@@ -200,9 +200,15 @@
       .filter((tr) => tr.querySelector('.ranCteam'))
       .map((tr) => {
         const link = tr.querySelector('.ranCteam a');
+        // Zurueckgezogene Mannschaften stehen weiter in der Rangliste, in der
+        // Spalte "Sp" markiert der Verband sie mit einem fetten R.
+        const spCell = tr.querySelector('.ranCsp');
+        const withdrawn = !!spCell?.querySelector('b');
+
         return {
           rank: int(txt(tr.querySelector('.ranCrang'))),
           team: txt(tr.querySelector('.ranCteam')),
+          withdrawn,
           clubPageId: link ? int(qp(link.getAttribute('href'), 'v')) : null,
           played: int(txt(tr.querySelector('.ranCsp'))),
           wins: int(txt(tr.querySelector('.ranCs'))),

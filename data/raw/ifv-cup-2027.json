@@ -10,7 +10,7 @@
     "cupId": 5250
   },
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&cp=5250",
-  "collectedAt": "2026-08-23T06:16:02.311Z",
+  "collectedAt": "2026-08-23T09:11:14.606Z",
   "rounds": [
     {
       "round": "Runde 1 - Physio Sportiv IFV-Cup",
@@ -10398,8 +10398,124 @@
         "home": 2,
         "away": 3
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 1,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 892039,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 5,
+          "stoppage": 0,
+          "minuteRaw": "5'",
+          "label": "Tor Eich",
+          "detail": "1:0Torschütze Melvin Isler",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Melvin Isler"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1038781,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 20,
+          "stoppage": 0,
+          "minuteRaw": "20'",
+          "label": "Tor Buttisholz",
+          "detail": "1:1Torschütze Manuel Grüter",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Manuel Grüter"
+        },
+        {
+          "eventId": 3,
+          "roleId": 886828,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 25,
+          "stoppage": 0,
+          "minuteRaw": "25'",
+          "label": "Verwarnung Michael Erni (Buttisholz)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1013221,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 56,
+          "stoppage": 0,
+          "minuteRaw": "56'",
+          "label": "Tor Eich",
+          "detail": "2:1Torschütze Hannes Münkel",
+          "runningScore": {
+            "home": 2,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Hannes Münkel"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1063261,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 74,
+          "stoppage": 0,
+          "minuteRaw": "74'",
+          "label": "Verwarnung Quirin Felder (Buttisholz)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 975192,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Tor Buttisholz",
+          "detail": "2:2Torschütze Robin Wäfler",
+          "runningScore": {
+            "home": 2,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Robin Wäfler"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1323590,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 87,
+          "stoppage": 0,
+          "minuteRaw": "87'",
+          "label": "Tor Buttisholz",
+          "detail": "2:3Torschütze Jean Luc Blum",
+          "runningScore": {
+            "home": 2,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Jean Luc Blum"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "SC Eich",
@@ -10511,7 +10627,12 @@
               "name": "Melvin Isler",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "5'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -10583,7 +10704,12 @@
               "name": "Hannes Münkel",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "56'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -10622,7 +10748,12 @@
               "name": "Quirin Felder",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "74'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -10636,10 +10767,10 @@
               "appeared": true
             },
             {
-              "personId": 860351,
-              "roleId": 972586,
-              "number": 5,
-              "name": "Simon Ineichen",
+              "personId": 887613,
+              "roleId": 1007028,
+              "number": 6,
+              "name": "Albion Olomani",
               "captain": false,
               "position": "Innenverteidigung links",
               "marks": [],
@@ -10652,7 +10783,12 @@
               "name": "Michael Erni",
               "captain": false,
               "position": "Verteidigung linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "25'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -10662,7 +10798,12 @@
               "name": "Jean Luc Blum",
               "captain": false,
               "position": "Mittelfeld rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "87'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -10692,7 +10833,12 @@
               "name": "Robin Wäfler",
               "captain": false,
               "position": "Mittelfeld linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "78'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -10712,7 +10858,12 @@
               "name": "Manuel Grüter",
               "captain": false,
               "position": "Sturmspitze links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "20'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -10725,17 +10876,17 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
-              "personId": 887613,
-              "roleId": 1007028,
-              "number": 6,
-              "name": "Albion Olomani",
+              "personId": 860351,
+              "roleId": 972586,
+              "number": 5,
+              "name": "Simon Ineichen",
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 958194,
@@ -10745,7 +10896,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 958199,
@@ -10785,7 +10936,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             }
           ],
           "coaches": [

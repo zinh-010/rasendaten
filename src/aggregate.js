@@ -249,14 +249,30 @@ function rankTable(rows, penaltyByTeam = null) {
 
 function computeTeams(matches) {
   const index = new Map();
+
+  // Die Team-ID steht nur im Spielbericht. Eine angesetzte, aber noch nicht
+  // gespielte Partie kennt nur den Namen. Ohne Vorab-Aufloesung landet
+  // dieselbe Mannschaft zweimal in der Tabelle: einmal unter ihrer ID, einmal
+  // unter dem Namens-Slug. Waehrend einer laufenden Saison ist das der
+  // Normalfall - deshalb erst alle IDs einsammeln, dann zaehlen.
+  const idByName = new Map();
+  for (const m of matches) {
+    for (const side of [m.home, m.away]) {
+      if (side?.teamId && side.name && !idByName.has(side.name)) {
+        idByName.set(side.name, side.teamId);
+      }
+    }
+  }
+
   const get = (t) => {
-    const key = String(t.teamId ?? slug(t.name));
+    const teamId = t.teamId ?? idByName.get(t.name) ?? null;
+    const key = String(teamId ?? slug(t.name));
     if (!index.has(key)) {
       index.set(
         key,
         blankRow({
           key,
-          teamId: t.teamId,
+          teamId,
           clubId: t.clubId,
           name: t.name,
           logo: t.logo,
@@ -1029,6 +1045,45 @@ export function buildTarget(raw) {
     t.lineBelow = !!officialByRank.get(t.rank)?.lineBelow;
   }
 
+  // Sicherung: die Zahl der Mannschaften muss zur offiziellen Rangliste
+  // passen. Ein Auseinanderlaufen heisst, dass die Identitaetsaufloesung
+  // gescheitert ist - das faellt sonst erst jemandem in der Tabelle auf.
+  const warnings = [];
+  const notes = [];
+
+  // Dieselbe Mannschaft zweimal in der Tabelle waere immer ein Fehler.
+  const doppelt = Object.entries(
+    teams.reduce((acc, t) => ({ ...acc, [t.name]: (acc[t.name] ?? 0) + 1 }), {}),
+  ).filter(([, n]) => n > 1);
+  if (doppelt.length) {
+    warnings.push(`Mehrfach vorhanden: ${doppelt.map(([n, c]) => `${n} (${c}x)`).join(', ')}`);
+  }
+
+  // Eine Mannschaft, die der Verband fuehrt, wir aber nicht: entweder
+  // zurueckgezogen (dann hat sie keine Partien mehr im Spielplan und der
+  // Verband markiert sie mit R) oder ein echtes Zuordnungsproblem.
+  const eigene = new Set(teams.map((t) => t.name));
+  const nurOffiziell = official.filter((o) => !eigene.has(o.team));
+  const zurueckgezogen = nurOffiziell.filter((o) => o.withdrawn);
+  const ungeklaert = nurOffiziell.filter((o) => !o.withdrawn);
+
+  if (zurueckgezogen.length) {
+    notes.push(
+      `Zurückgezogen: ${zurueckgezogen.map((o) => o.team).join(', ')} – ` +
+        'steht weiter in der offiziellen Rangliste, hat aber keine Partien mehr im Spielplan.',
+    );
+  }
+  if (ungeklaert.length) {
+    warnings.push(
+      `In der offiziellen Rangliste, aber ohne Partien im Spielplan: ${ungeklaert.map((o) => o.team).join(', ')}`,
+    );
+  }
+  if (official.length && teams.length + nurOffiziell.length !== official.length) {
+    warnings.push(
+      `Mannschaftszahl weicht ab: ${teams.length} berechnet, ${official.length} offiziell.`,
+    );
+  }
+
   const teamKeys = teams.map((t) => t.key);
   const dossiers = buildDossiers(raw, teamIndex);
 
@@ -1087,6 +1142,9 @@ export function buildTarget(raw) {
       collectedAt: raw.collectedAt,
       builtAt: new Date().toISOString(),
       ids: raw.ids,
+      warnings,
+      notes,
+      withdrawn: zurueckgezogen.map((o) => ({ team: o.team, rank: o.rank })),
     },
     league: leagueStats(matches, teams),
     verification,
@@ -1309,6 +1367,7 @@ export function buildAll() {
       `gebaut: ${built.meta.label} - ${built.teams.length} Teams, ` +
         `${built.league.matchesPlayed} Spiele, ${built.players.length} Spieler`,
     );
+    for (const w of built.meta.warnings ?? []) console.warn(`   ACHTUNG ${built.meta.key}: ${w}`);
   }
   // Zwei Durchgaenge: erst die Wettbewerbe selbst, dann die Zusatzberichte -
   // so gewinnt bei Doppelnennung immer der richtige Wettbewerb.

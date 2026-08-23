@@ -155,6 +155,18 @@ function chartBox(height = 200) {
   return h('div', { style: `min-height:${height}px` });
 }
 
+/** Anmerkungen des Datensatzes, z. B. zurueckgezogene Mannschaften. */
+const metaNotes = () => {
+  const m = state.data?.meta ?? {};
+  const alle = [...(m.warnings ?? []), ...(m.notes ?? [])];
+  if (!alle.length) return null;
+  return h(
+    'p',
+    { class: 'card__note' },
+    alle.map((n) => h('span', { style: 'display:block' }, n)),
+  );
+};
+
 const statRow = (items) =>
   h(
     'div',
@@ -427,6 +439,7 @@ function viewVorschau() {
         [...d.teams].sort((a, b) => a.name.localeCompare(b.name)),
         { onRow: (t) => showTeam(t.key) },
       ),
+      metaNotes(),
     ),
   );
 }
@@ -1574,6 +1587,7 @@ function viewTabelle() {
         rows,
         { onRow: (t) => showTeam(t.key), lineBelow: (t) => mode === 'total' && t.lineBelow },
       ),
+      metaNotes(),
       mode === 'total' && d.officialNote
         ? h('p', { class: 'card__note' }, `Rangfolge bei Punktgleichheit: ${d.officialNote}`)
         : null,
@@ -2020,6 +2034,7 @@ function viewDaten() {
       tile('Tabellen-Abgleich', `${ok}/${v.length}`, 'Teams mit identischen Punkten und Toren'),
       tile('Stand der Daten', formatDate((d.meta.collectedAt ?? '').slice(0, 10), false), new Date(d.meta.collectedAt).toLocaleTimeString('de-CH', { hour: '2-digit', minute: '2-digit' })),
     ),
+    metaNotes(),
     card(
       'Abgleich mit der offiziellen Rangliste',
       'Eigene Berechnung gegen matchcenter-Rangliste',

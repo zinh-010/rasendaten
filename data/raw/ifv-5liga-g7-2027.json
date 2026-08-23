@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70474&a=mrr",
-  "collectedAt": "2026-08-23T06:15:53.498Z",
+  "collectedAt": "2026-08-23T09:11:14.124Z",
   "matches": [
     {
       "telegramId": 4329008,
@@ -912,6 +912,7 @@
     {
       "rank": 1,
       "team": "FC Dietwil",
+      "withdrawn": false,
       "clubPageId": 400,
       "played": 3,
       "wins": 1,
@@ -990,6 +991,7 @@
     {
       "rank": 2,
       "team": "FC Luzern I",
+      "withdrawn": false,
       "clubPageId": 363,
       "played": 2,
       "wins": 0,
@@ -1032,6 +1034,7 @@
     {
       "rank": null,
       "team": "FC Hünenberg III",
+      "withdrawn": false,
       "clubPageId": 614975,
       "played": 2,
       "wins": 0,
@@ -1140,6 +1143,7 @@
     {
       "rank": null,
       "team": "FC Adligenswil lll",
+      "withdrawn": false,
       "clubPageId": 346,
       "played": 2,
       "wins": 0,
@@ -1308,6 +1312,7 @@
     {
       "rank": null,
       "team": "FC Sins b",
+      "withdrawn": false,
       "clubPageId": 378,
       "played": 2,
       "wins": 0,
@@ -1470,6 +1475,7 @@
     {
       "rank": null,
       "team": "FC Meggen II",
+      "withdrawn": false,
       "clubPageId": 368,
       "played": 2,
       "wins": 0,
@@ -1656,6 +1662,7 @@
     {
       "rank": null,
       "team": "SK Root II",
+      "withdrawn": false,
       "clubPageId": 372,
       "played": 2,
       "wins": 0,
@@ -1806,6 +1813,7 @@
     {
       "rank": 8,
       "team": "FC Baar III",
+      "withdrawn": false,
       "clubPageId": 394,
       "played": 3,
       "wins": 0,
@@ -2058,6 +2066,7 @@
     {
       "rank": 9,
       "team": "FC Emmenbrücke IV",
+      "withdrawn": true,
       "clubPageId": 350,
       "played": 16,
       "wins": 0,

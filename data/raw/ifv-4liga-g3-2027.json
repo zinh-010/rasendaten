@@ -58,7 +58,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13030&ls=25896&sg=70464&a=mrr",
-  "collectedAt": "2026-08-23T06:10:37.735Z",
+  "collectedAt": "2026-08-23T09:11:03.081Z",
   "matches": [
     {
       "telegramId": 4328144,
@@ -1145,6 +1145,7 @@
     {
       "rank": 1,
       "team": "FC Rothenburg II",
+      "withdrawn": false,
       "clubPageId": 373,
       "played": 2,
       "wins": 0,
@@ -1403,6 +1404,7 @@
     {
       "rank": null,
       "team": "FC Perlen-Buchrain III",
+      "withdrawn": false,
       "clubPageId": 370,
       "played": 2,
       "wins": 0,
@@ -1559,6 +1561,7 @@
     {
       "rank": null,
       "team": "FC Malters",
+      "withdrawn": false,
       "clubPageId": 367,
       "played": 2,
       "wins": 0,
@@ -1757,6 +1760,7 @@
     {
       "rank": null,
       "team": "FC Kickers Luzern ll",
+      "withdrawn": false,
       "clubPageId": 362,
       "played": 2,
       "wins": 0,
@@ -1973,6 +1977,7 @@
     {
       "rank": null,
       "team": "FC Littau II",
+      "withdrawn": false,
       "clubPageId": 361,
       "played": 2,
       "wins": 0,
@@ -2141,6 +2146,7 @@
     {
       "rank": null,
       "team": "FC Hitzkirch",
+      "withdrawn": false,
       "clubPageId": 354,
       "played": 2,
       "wins": 0,
@@ -2267,6 +2273,7 @@
     {
       "rank": null,
       "team": "FC Sempach III",
+      "withdrawn": false,
       "clubPageId": 379,
       "played": 2,
       "wins": 0,
@@ -2483,6 +2490,7 @@
     {
       "rank": null,
       "team": "FC Ebikon II",
+      "withdrawn": false,
       "clubPageId": 348,
       "played": 2,
       "wins": 0,
@@ -2723,6 +2731,7 @@
     {
       "rank": null,
       "team": "FC Adligenswil I",
+      "withdrawn": false,
       "clubPageId": 346,
       "played": 2,
       "wins": 0,
@@ -2891,6 +2900,7 @@
     {
       "rank": 10,
       "team": "FC Hergiswil III",
+      "withdrawn": true,
       "clubPageId": 344,
       "played": 18,
       "wins": 0,
