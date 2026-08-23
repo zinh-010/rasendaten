@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <title>Rasendaten — Amateurfussball-Statistik</title>
     <meta name="description" content="Erweiterte Statistiken zum Schweizer Amateurfussball." />
-    <link rel="stylesheet" href="styles.css" />
+    <link rel="stylesheet" href="styles.css?v=202608230651" />
     <link
       rel="icon"
       href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><text y='26' font-size='26'>⚽</text></svg>"
@@ -37,7 +37,7 @@
           <div class="picker" id="picker">
             <button class="picker__button" id="picker-button" type="button" aria-haspopup="true" aria-expanded="false">
               <span class="k">Wettbewerb</span>
-              <span class="v" id="picker-value">–</span>
+              <span class="v"><span id="picker-value">–</span><span class="picker__chev" aria-hidden="true">▾</span></span>
             </button>
           </div>
           <button id="theme-toggle" class="icon-btn" type="button" aria-label="Farbschema wechseln">
@@ -64,6 +64,6 @@
     <div id="tooltip" class="tooltip" role="status" aria-live="polite"></div>
     <dialog id="drawer" class="drawer"><div class="drawer__body" id="drawer-body"></div></dialog>
 
-    <script type="module" src="app.js"></script>
+    <script type="module" src="app.js?v=202608230651"></script>
   </body>
 </html>

@@ -1,3 +1,4 @@
+import fs from 'node:fs';
 import path from 'node:path';
 import { ROOT, readJson, writeJson, listJson } from './lib/io.js';
 import { buildRegistries } from './registry.js';
@@ -1256,6 +1257,23 @@ function indexTeamMatches(built, index, { extrasOnly = false } = {}) {
   }
 }
 
+/**
+ * Versionsstempel an die Asset-Links in index.html haengen.
+ *
+ * GitHub Pages liefert app.js und styles.css mit Caching aus. Ohne einen
+ * wechselnden Query-Parameter sieht ein Besucher nach einem Deploy weiter die
+ * alte Oberflaeche - neue Daten, alter Code.
+ */
+function stampAssets(version) {
+  const file = path.join(ROOT, 'web', 'index.html');
+  if (!fs.existsSync(file)) return;
+  const before = fs.readFileSync(file, 'utf8');
+  const after = before
+    .replace(/href="styles\.css(?:\?v=[^"]*)?"/, `href="styles.css?v=${version}"`)
+    .replace(/src="app\.js(?:\?v=[^"]*)?"/, `src="app.js?v=${version}"`);
+  if (after !== before) fs.writeFileSync(file, after, 'utf8');
+}
+
 export function buildAll() {
   const files = listJson(RAW_DIR);
   if (!files.length) {
@@ -1311,6 +1329,8 @@ export function buildAll() {
 
   // Vollste Datensaetze zuerst - danach greift die Oberflaeche automatisch.
   index.sort((a, b) => b.matches - a.matches || String(a.key).localeCompare(String(b.key)));
-  writeJson(path.join(OUT_DIR, 'index.json'), { competitions: index, builtAt: new Date().toISOString() });
+  const builtAt = new Date().toISOString();
+  writeJson(path.join(OUT_DIR, 'index.json'), { competitions: index, builtAt });
+  stampAssets(builtAt.replace(/[^0-9]/g, '').slice(0, 12));
   return index;
 }

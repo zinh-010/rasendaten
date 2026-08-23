@@ -607,20 +607,35 @@ function openPicker() {
   draw();
 }
 
+let pickerReady = false;
+
 function initPicker() {
   const btn = document.getElementById('picker-button');
   if (!btn) return;
+  updatePickerLabel();
+  if (pickerReady) return; // nie zweimal verdrahten - sonst schaltet ein Klick zweimal um
+  pickerReady = true;
+
   btn.addEventListener('click', (e) => {
     e.stopPropagation();
     openPicker();
   });
-  document.addEventListener('click', (e) => {
-    if (!document.getElementById('picker')?.contains(e.target)) closePicker();
-  });
+
+  // In der Capture-Phase, nicht beim Bubbling: die Auswahl ersetzt beim Klick
+  // ihren eigenen Knoten. Beim Bubbling waere er dann nicht mehr im Dokument
+  // und der Klick wuerde faelschlich als "daneben" gewertet - das Panel ginge
+  // sofort wieder zu.
+  document.addEventListener(
+    'click',
+    (e) => {
+      if (!e.target?.closest?.('#picker')) closePicker();
+    },
+    true,
+  );
+
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') closePicker();
   });
-  updatePickerLabel();
 }
 
 /* --------------------------------------------------------------- Suche --- */
@@ -802,11 +817,15 @@ function initSearch() {
       e.preventDefault();
     }
   });
-  document.addEventListener('click', (e) => {
-    if (!document.getElementById('search')?.contains(e.target)) {
-      document.querySelector('#search .search__panel')?.remove();
-    }
-  });
+  document.addEventListener(
+    'click',
+    (e) => {
+      if (!e.target?.closest?.('#search')) {
+        document.querySelector('#search .search__panel')?.remove();
+      }
+    },
+    true,
+  );
 }
 
 /* -------------------------------------------------------------- Verein --- */

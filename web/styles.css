@@ -1421,3 +1421,13 @@ table.data tr.line-below td {
     max-height: 30vh;
   }
 }
+
+.picker__chev {
+  color: var(--ink-3);
+  margin-left: 8px;
+  font-size: 11px;
+}
+
+.picker__button[aria-expanded="true"] {
+  border-color: var(--series-1);
+}
