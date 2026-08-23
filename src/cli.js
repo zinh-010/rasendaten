@@ -37,7 +37,20 @@ async function serve(port) {
     });
     fs.createReadStream(file).pipe(res);
   });
-  server.listen(port, () => console.log(`Dashboard: http://localhost:${port}`));
+  // Laeuft schon ein Server auf dem Port - etwa aus einer frueheren Sitzung -,
+  // dann den naechsten freien nehmen statt abzustuerzen. Ein belegter Port ist
+  // kein Fehler, sondern der Normalfall, wenn man zweimal startet.
+  const maxVersuche = 10;
+  let versuch = 0;
+  server.on('error', (err) => {
+    if (err.code !== 'EADDRINUSE' || versuch >= maxVersuche) throw err;
+    versuch++;
+    console.log(`Port ${port + versuch - 1} ist belegt, versuche ${port + versuch} ...`);
+    server.listen(port + versuch);
+  });
+  server.listen(port, () =>
+    console.log(`Dashboard: http://localhost:${server.address().port}`),
+  );
 }
 
 switch (cmd) {
