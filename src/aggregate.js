@@ -33,6 +33,39 @@ const seasonName = (s) => `${s - 1}/${String(s).slice(2)}`;
 
 // ---------------------------------------------------------------- merge ---
 
+/**
+ * Ein K.-o.-Spiel, das im Penaltyschiessen entschieden wurde, steht im
+ * Spielplan mit dem Gesamtstand: aus 2:2 wird 5:7. Fuer jede Torstatistik
+ * waeren das acht Tore zu viel - und die Torschuetzenliste saehe unvollstaendig
+ * aus, obwohl sie es nicht ist.
+ *
+ * Erkennbar ist der Fall daran, dass die Torereignisse auf ein Remis
+ * hinauslaufen, im Resultat aber ein Sieger steht und ueber die regulaere
+ * Spielzeit hinaus gespielt wurde. Die Bedingungen sind bewusst eng: ein bloss
+ * unvollstaendig ausgefuellter Spielbericht darf nicht als Penaltyschiessen
+ * durchgehen.
+ */
+function splitShootout(score, events) {
+  if (!score) return { score, shootout: null };
+  const tore = events.filter((e) => e.type === 'goal' && e.runningScore);
+  if (!tore.length) return { score, shootout: null };
+  const stand = tore.reduce(
+    (hoechster, e) =>
+      e.runningScore.home + e.runningScore.away > hoechster.home + hoechster.away
+        ? e.runningScore
+        : hoechster,
+    { home: 0, away: 0 },
+  );
+  if (!stand || stand.home !== stand.away) return { score, shootout: null };
+  if (score.home === score.away) return { score, shootout: null };
+  if (score.home < stand.home || score.away < stand.away) return { score, shootout: null };
+  if (Math.max(...events.map((e) => e.minute ?? 0)) <= 90) return { score, shootout: null };
+  return {
+    score: { home: stand.home, away: stand.away },
+    shootout: { home: score.home - stand.home, away: score.away - stand.away },
+  };
+}
+
 /** Join the fixture list with the match reports into one canonical model. */
 function buildMatches(raw) {
   const byId = raw.telegrams ?? {};
@@ -51,9 +84,11 @@ function buildMatches(raw) {
         clubId: tg?.away?.clubId ?? null,
         logo: tg?.away?.logo ?? null,
       };
-      const score = m.played
+      const gemeldet = m.played
         ? { home: m.homeGoals, away: m.awayGoals }
         : (tg?.score ?? null);
+      const events = normaliseEvents(tg);
+      const { score, shootout } = splitShootout(gemeldet, events);
 
       return {
         id: m.telegramId ?? m.matchNo,
@@ -67,10 +102,12 @@ function buildMatches(raw) {
         home,
         away,
         score,
+        shootout,
+        finalScore: shootout ? gemeldet : null,
         halftime: tg?.halftime ?? null,
         played: !!score,
         hasReport: !!tg,
-        events: normaliseEvents(tg),
+        events,
         lineups: tg?.lineups ?? null,
       };
     })
@@ -107,8 +144,27 @@ function normaliseEvents(tg) {
     return null;
   };
 
+  // Ereignisse derselben Minute listet das Telegramm in umgekehrter Folge:
+  // "3:3", "2:3", "1:3". Wer die Torseite aus der Listenreihenfolge ableitet,
+  // schreibt zwei der drei Tore der falschen Mannschaft gut. Massgebend ist
+  // deshalb der laufende Spielstand - er waechst mit jedem Tor um genau eins.
+  const torfolge = tg.events
+    .map((ev, i) => ({ ev, i }))
+    .filter(({ ev }) => ev.type === 'goal' && ev.runningScore)
+    .sort(
+      (a, b) =>
+        a.ev.runningScore.home +
+        a.ev.runningScore.away -
+        (b.ev.runningScore.home + b.ev.runningScore.away),
+    );
+  const seiteJeIndex = new Map();
   let prev = { home: 0, away: 0 };
-  return tg.events.map((ev) => {
+  for (const { ev, i } of torfolge) {
+    seiteJeIndex.set(i, ev.runningScore.home > prev.home ? 'home' : 'away');
+    prev = ev.runningScore;
+  }
+
+  const events = tg.events.map((ev, index) => {
     const actor = ev.roleId ? roleIndex.get(ev.roleId) : null;
     const out = {
       ...ev,
@@ -117,12 +173,25 @@ function normaliseEvents(tg) {
       side: actor?.side ?? sideFromLabel(ev.label),
     };
 
-    if (ev.type === 'goal') {
-      let side = null;
-      if (ev.runningScore) {
-        side = ev.runningScore.home > prev.home ? 'home' : 'away';
-        prev = ev.runningScore;
+    // Das Elfmeterschiessen steht im Telegramm als eigener Block: die Schuetzen
+    // als Tore ohne Minute und ohne laufenden Spielstand, die Fehlschuesse als
+    // "Kein Tor". Beides darf nicht in die Torschuetzenliste - ein Penalty
+    // nach Spielschluss ist kein Torerfolg im Spiel.
+    if (ev.minute == null) {
+      if (ev.type === 'goal' && !ev.runningScore) {
+        out.type = 'shootoutGoal';
+        out.player = out.player ?? ((ev.detail ?? '').replace(/^\s*\d+:\d+\s*/, '').trim() || null);
+        return out;
       }
+      if (/kein tor/i.test(ev.detail ?? '')) {
+        out.type = 'shootoutMiss';
+        out.player = out.player ?? ((ev.detail ?? '').replace(/,\s*kein tor\s*$/i, '').trim() || null);
+        return out;
+      }
+    }
+
+    if (ev.type === 'goal') {
+      const side = seiteJeIndex.get(index) ?? null;
       out.scoringSide = side ?? actor?.side ?? null;
       // Scorer registered on the other team -> own goal.
       out.ownGoal = ev.ownGoal || (!!actor && !!side && actor.side !== side);
@@ -133,6 +202,22 @@ function normaliseEvents(tg) {
     }
     return out;
   });
+
+  // Chronologisch ausgeben. Das Elfmeterschiessen hat keine Minute, gehoert
+  // ans Ende - und steht in der Quelle in umgekehrter Reihenfolge, weshalb es
+  // ueber den absteigenden Ursprungsindex wieder in die richtige Folge kommt.
+  const rang = (e, i) =>
+    e.minute == null
+      ? [Number.MAX_SAFE_INTEGER, -i]
+      : [e.minute * 10 + (e.stoppage ?? 0), e.runningScore ? e.runningScore.home + e.runningScore.away : 0];
+  return events
+    .map((e, i) => ({ e, i }))
+    .sort((a, b) => {
+      const [am, ag] = rang(a.e, a.i);
+      const [bm, bg] = rang(b.e, b.i);
+      return am - bm || ag - bg;
+    })
+    .map(({ e }) => e);
 }
 
 /** Assign match days: matches are numbered per round, so a greedy fill works. */
@@ -589,6 +674,8 @@ function computePlayers(matches, teamsByKey) {
   return [...players.values()].map((p) => {
     const positions = Object.entries(p.positions).sort((a, b) => b[1] - a[1]);
     const team = teamsByKey.get(p.teamKey);
+    const minuteLogs = p.matchLog.filter((l) => l.minutes != null);
+    const goalsInMinuteLogs = minuteLogs.reduce((n, l) => n + l.goals, 0);
     return {
       ...p,
       teams: undefined,
@@ -599,7 +686,15 @@ function computePlayers(matches, teamsByKey) {
       mainPosition: positions[0]?.[0] ?? null,
       positionGroup: dominantGroup(p.positions),
       goalsPerApp: p.apps ? round(p.goals / p.apps) : 0,
-      minutesPerGoal: p.goals && p.minutes ? Math.round(p.minutes / p.goals) : null,
+      // Minuten kennen wir nur aus Spielen, in denen der Verband die
+      // Auswechslungen mit Minute erfasst hat - das ist die Minderheit. Die
+      // Tore zaehlen dagegen aus allen Spielen. Beides zu teilen ergibt Unsinn
+      // (17 Tore / 90 Minuten = "5 Minuten pro Tor"), deshalb wird die Quote
+      // nur aus den Spielen gebildet, fuer die beides bekannt ist.
+      minutesSample: minuteLogs.length,
+      goalsWithMinutes: goalsInMinuteLogs,
+      minutesPerGoal: goalsInMinuteLogs ? Math.round(p.minutes / goalsInMinuteLogs) : null,
+      goalsPer90: p.minutes ? round((goalsInMinuteLogs / p.minutes) * 90, 2) : null,
       squadShare: null, // filled in later, needs the team's match count
       cardPoints: p.yellow + p.secondYellow * 3 + p.red * 5,
     };
@@ -659,6 +754,16 @@ function leagueStats(matches, teams) {
   const withReport = played.filter((m) => m.hasReport).length;
   const withLineups = played.filter((m) => m.lineups).length;
 
+  // Wie viele der tatsaechlich gefallenen Tore haben einen publizierten
+  // Torschuetzen? Im Amateurbereich traegt laengst nicht jede Partie die
+  // Torschuetzen nach - ohne diese Zahl sieht eine lueckenhafte Liste aus wie
+  // ein Rechenfehler.
+  const torspiele = played.filter((m) => m.score.home + m.score.away > 0);
+  const ohneTorschuetzen = torspiele.filter(
+    (m) => !m.events.some((e) => e.type === 'goal'),
+  );
+  const gesamtTore = sum(goals);
+
   return {
     matchesTotal: matches.length,
     matchesPlayed: played.length,
@@ -679,6 +784,14 @@ function leagueStats(matches, teams) {
       lineups: withLineups,
       reportPct: share(withReport),
       lineupPct: share(withLineups),
+    },
+    scorerCoverage: {
+      goals: gesamtTore,
+      named: goalEvents,
+      pct: gesamtTore ? round((goalEvents / gesamtTore) * 100, 1) : null,
+      matchesWithGoals: torspiele.length,
+      matchesWithoutScorers: ohneTorschuetzen.length,
+      missing: ohneTorschuetzen.map(matchBrief),
     },
     biggestWins: [...played]
       .sort(
@@ -842,6 +955,8 @@ function classifyMatch(competition, match, ownFixtureIds) {
 
 /** Ein Telegramm ausserhalb des eigenen Spielplans in Match-Form bringen. */
 function matchFromTelegram(tg) {
+  const events = normaliseEvents(tg);
+  const { score, shootout } = splitShootout(tg.score, events);
   return {
     id: tg.telegramId,
     telegramId: tg.telegramId,
@@ -852,11 +967,13 @@ function matchFromTelegram(tg) {
     competition: tg.competition,
     home: { name: tg.home?.name, teamId: tg.home?.teamId, clubId: tg.home?.clubId },
     away: { name: tg.away?.name, teamId: tg.away?.teamId, clubId: tg.away?.clubId },
-    score: tg.score,
+    score,
+    shootout,
+    finalScore: shootout ? tg.score : null,
     halftime: tg.halftime,
     played: !!tg.score,
     hasReport: true,
-    events: normaliseEvents(tg),
+    events,
     lineups: tg.lineups ?? null,
   };
 }
@@ -989,9 +1106,19 @@ export function buildTarget(raw) {
   ranked.forEach((t, i) => (t.rank = i + 1));
 
   const players = computePlayers(matches, teamIndex);
+  // Anteil an den Toren der eigenen Mannschaft. Bezugsgroesse sind die Tore
+  // mit bekanntem Schuetzen, nicht alle Tore - sonst wuerde eine Mannschaft
+  // mit lueckenhaften Spielberichten ihre Torjaeger kleinrechnen.
+  const teamGoals = new Map();
+  for (const p of players) {
+    if (!p.teamKey) continue;
+    teamGoals.set(p.teamKey, (teamGoals.get(p.teamKey) ?? 0) + p.goals);
+  }
   for (const p of players) {
     const team = teamIndex.get(p.teamKey);
     p.squadShare = team?.played ? round(p.apps / team.played, 2) : null;
+    const tore = teamGoals.get(p.teamKey) ?? 0;
+    p.teamGoalShare = tore ? round(p.goals / tore, 3) : null;
   }
 
   const teams = ranked.map((t) => {
@@ -1173,6 +1300,9 @@ export function buildTarget(raw) {
         on: e.on ?? null,
         off: e.off ?? null,
         runningScore: e.runningScore ?? null,
+        // Nur Hinweiszeilen ohne Spieler brauchen ihren Originaltext,
+        // etwa die Ueberschrift "Elfmeterschiessen".
+        detail: e.type === 'other' ? (e.detail ?? null) : undefined,
       })),
     })),
     rounds,

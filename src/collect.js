@@ -8,14 +8,29 @@ import { ROOT, readJson, writeJson } from './lib/io.js';
 const RAW_DIR = path.join(ROOT, 'data', 'raw');
 const CACHE_DIR = path.join(ROOT, 'data', 'cache');
 
+/** Wie lange nach dem Anpfiff ein unvollstaendiger Bericht neu gelesen wird. */
+const NACHTRAGSFENSTER_TAGE = 45;
+
 /**
  * Decide which match reports need to be (re-)read.
  * A telegram is re-read when the fixture list shows a result we have not
  * stored yet, when the stored report disagrees with the fixture list, or when
  * the report was collected before the line-ups had been entered.
+ *
+ * Dazu kommt der haeufigste Fall im Amateurbereich: Das Resultat steht
+ * unmittelbar nach dem Spiel online, die Torschuetzen traegt der Verein erst
+ * Tage spaeter nach. Wer nur einmal liest, bekommt diese Tore nie. Solche
+ * Partien werden deshalb im Nachtragsfenster erneut gelesen - danach nicht
+ * mehr, sonst wuerde jede abgeschlossene Saison bei jedem Lauf komplett neu
+ * geholt.
  */
 function telegramsToFetch(matches, previous, { force = false } = {}) {
   const have = previous?.telegrams ?? {};
+  const frisch = (datum) => {
+    if (!datum) return false;
+    const alter = (Date.now() - Date.parse(datum)) / 86400000;
+    return alter >= 0 && alter <= NACHTRAGSFENSTER_TAGE;
+  };
   const todo = [];
   for (const m of matches) {
     if (!m.telegramId || !m.played) continue;
@@ -26,8 +41,13 @@ function telegramsToFetch(matches, previous, { force = false } = {}) {
     }
     const scoreChanged =
       !old.score || old.score.home !== m.homeGoals || old.score.away !== m.awayGoals;
+    const toreGefallen = (m.homeGoals ?? 0) + (m.awayGoals ?? 0) > 0;
+    const ohneTorschuetzen = !(old.events ?? []).some((e) => e.type === 'goal');
     if (scoreChanged) todo.push({ match: m, reason: 'Resultat geaendert' });
     else if (!old.lineups) todo.push({ match: m, reason: 'Aufstellung fehlte' });
+    else if (toreGefallen && ohneTorschuetzen && frisch(m.date)) {
+      todo.push({ match: m, reason: 'Torschuetzen fehlten' });
+    }
   }
   return todo;
 }

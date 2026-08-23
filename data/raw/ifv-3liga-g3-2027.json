@@ -37,7 +37,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13029&ls=25895&sg=70461&a=mrr",
-  "collectedAt": "2026-08-23T09:10:59.427Z",
+  "collectedAt": "2026-08-23T09:53:27.019Z",
   "matches": [
     {
       "telegramId": 4327831,
@@ -3387,6 +3387,11 @@
   "rankingNote": null,
   "officialScorers": [
     {
+      "goals": 2,
+      "name": "Nikmengjaj Eduard",
+      "club": "FC Wauwil-Egolzwil"
+    },
+    {
       "goals": 1,
       "name": "Boog Janis",
       "club": "FC Sempach"
@@ -3413,13 +3418,43 @@
     },
     {
       "goals": 1,
+      "name": "Isler Melvin",
+      "club": "SC Eich"
+    },
+    {
+      "goals": 1,
+      "name": "Luternauer Noel Luca",
+      "club": "FC Grosswangen-Ettiswil"
+    },
+    {
+      "goals": 1,
       "name": "Lütolf Mike",
       "club": "FC Nottwil"
     },
     {
       "goals": 1,
+      "name": "Mahler Pascal",
+      "club": "FC Entlebuch"
+    },
+    {
+      "goals": 1,
+      "name": "Mitrovic Milos",
+      "club": "FC Wauwil-Egolzwil"
+    },
+    {
+      "goals": 1,
+      "name": "Müller Tobias",
+      "club": "FC Grosswangen-Ettiswil"
+    },
+    {
+      "goals": 1,
       "name": "Peter Michael",
       "club": "FC Nottwil"
+    },
+    {
+      "goals": 1,
+      "name": "Schmid Micha",
+      "club": "FC Entlebuch"
     }
   ],
   "dossiers": [
@@ -4546,7 +4581,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327833,
           "matchNo": 116881,
           "status": null,
           "date": "2026-08-22",
@@ -5321,7 +5356,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327831,
           "matchNo": 116879,
           "status": null,
           "date": "2026-08-22",
@@ -10956,7 +10991,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327833,
           "matchNo": 116881,
           "status": null,
           "date": "2026-08-22",
@@ -11743,7 +11778,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327831,
           "matchNo": 116879,
           "status": null,
           "date": "2026-08-22",
@@ -47076,8 +47111,179 @@
         "home": 1,
         "away": 2
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 1,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1000244,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 26,
+          "stoppage": 0,
+          "minuteRaw": "26'",
+          "label": "Tor Entlebuch",
+          "detail": "0:1Torschütze Micha Schmid",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Micha Schmid"
+        },
+        {
+          "eventId": 2,
+          "roleId": 823891,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 35,
+          "stoppage": 0,
+          "minuteRaw": "35'",
+          "label": "Aus-/Einwechslung Eich",
+          "detail": "Andreas Mühlebach ersetzt durch Eric Suter",
+          "off": "Andreas Mühlebach",
+          "on": "Eric Suter"
+        },
+        {
+          "eventId": 1,
+          "roleId": 892039,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 42,
+          "stoppage": 0,
+          "minuteRaw": "42'",
+          "label": "Tor Eich",
+          "detail": "1:1Torschütze Melvin Isler",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Melvin Isler"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1098862,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 49,
+          "stoppage": 0,
+          "minuteRaw": "49'",
+          "label": "Tor Entlebuch",
+          "detail": "1:2Torschütze Pascal Mahler",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Pascal Mahler"
+        },
+        {
+          "eventId": 2,
+          "roleId": 622466,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 53,
+          "stoppage": 0,
+          "minuteRaw": "53'",
+          "label": "Aus-/Einwechslung Entlebuch",
+          "detail": "Luis Bachmann ersetzt durch Ivo Thalmann",
+          "off": "Luis Bachmann",
+          "on": "Ivo Thalmann"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1206784,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 63,
+          "stoppage": 0,
+          "minuteRaw": "63'",
+          "label": "Verwarnung Essolizame Toni Malou (Entlebuch)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1263337,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 68,
+          "stoppage": 0,
+          "minuteRaw": "68'",
+          "label": "Aus-/Einwechslung Eich",
+          "detail": "Noel Elmiger ersetzt durch Nicola Friedli",
+          "off": "Noel Elmiger",
+          "on": "Nicola Friedli"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1158147,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Aus-/Einwechslung Entlebuch",
+          "detail": "Essolizame Toni Malou ersetzt durch Ashti Amir",
+          "off": "Essolizame Toni Malou",
+          "on": "Ashti Amir"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1006126,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Aus-/Einwechslung Eich",
+          "detail": "Mattias Huber ersetzt durch Nicola Christen",
+          "off": "Mattias Huber",
+          "on": "Nicola Christen"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1282075,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 73,
+          "stoppage": 0,
+          "minuteRaw": "73'",
+          "label": "Aus-/Einwechslung Eich",
+          "detail": "Hannes Münkel ersetzt durch Lenny Kramis",
+          "off": "Hannes Münkel",
+          "on": "Lenny Kramis"
+        },
+        {
+          "eventId": 2,
+          "roleId": 826106,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 77,
+          "stoppage": 0,
+          "minuteRaw": "77'",
+          "label": "Aus-/Einwechslung Entlebuch",
+          "detail": "Silvan Roth ersetzt durch Ueli Renggli",
+          "off": "Silvan Roth",
+          "on": "Ueli Renggli"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1182180,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 85,
+          "stoppage": 0,
+          "minuteRaw": "85'",
+          "label": "Verwarnung Nico Meier (Eich)",
+          "detail": ""
+        }
+      ],
       "lineups": {
         "home": {
           "team": "SC Eich",
@@ -47089,7 +47295,12 @@
               "name": "Nico Meier",
               "captain": false,
               "position": "Tor",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "85'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47099,7 +47310,12 @@
               "name": "Melvin Isler",
               "captain": false,
               "position": "Libero",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "42'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47109,7 +47325,12 @@
               "name": "Mattias Huber",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "70'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47119,7 +47340,12 @@
               "name": "Andreas Mühlebach",
               "captain": false,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "35'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47179,7 +47405,12 @@
               "name": "Noel Elmiger",
               "captain": false,
               "position": "Hängende Spitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "68'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47189,7 +47420,12 @@
               "name": "Hannes Münkel",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "73'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -47202,7 +47438,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 996634,
@@ -47212,7 +47448,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 742489,
@@ -47221,7 +47457,12 @@
               "name": "Eric Suter",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "35'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47241,7 +47482,12 @@
               "name": "Nicola Christen",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "70'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47251,7 +47497,12 @@
               "name": "Lenny Kramis",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "73'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47261,7 +47512,12 @@
               "name": "Nicola Friedli",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "68'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -47333,7 +47589,12 @@
               "name": "Silvan Roth",
               "captain": false,
               "position": "Mittelfeld defensiv",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "77'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47343,7 +47604,12 @@
               "name": "Luis Bachmann",
               "captain": false,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "53'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47353,7 +47619,16 @@
               "name": "Essolizame Toni Malou",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "70'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "63'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47373,7 +47648,12 @@
               "name": "Pascal Mahler",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "49'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47383,7 +47663,12 @@
               "name": "Micha Schmid",
               "captain": false,
               "position": "Mittelsturm",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "26'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -47396,7 +47681,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 589743,
@@ -47405,7 +47690,12 @@
               "name": "Ivo Thalmann",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "53'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47415,7 +47705,12 @@
               "name": "Ueli Renggli",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "77'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47425,7 +47720,12 @@
               "name": "Ashti Amir",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "70'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -47467,7 +47767,186 @@
         "away": 2
       },
       "halftime": null,
-      "events": [],
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 884207,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 12,
+          "stoppage": 0,
+          "minuteRaw": "12'",
+          "label": "Tor Grosswangen-Ettiswil",
+          "detail": "0:1Torschütze Tobias Müller",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Tobias Müller"
+        },
+        {
+          "eventId": 3,
+          "roleId": 585950,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 20,
+          "stoppage": 0,
+          "minuteRaw": "20'",
+          "label": "Verwarnung Patrick Bösch (Grosswangen-Ettiswil)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1022609,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 25,
+          "stoppage": 0,
+          "minuteRaw": "25'",
+          "label": "Tor Wauwil",
+          "detail": "1:1Torschütze Milos Mitrovic",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Milos Mitrovic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1056690,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 32,
+          "stoppage": 0,
+          "minuteRaw": "32'",
+          "label": "Tor Grosswangen-Ettiswil",
+          "detail": "1:2Torschütze Noel Luca Luternauer",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Noel Luca Luternauer"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1052863,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 60,
+          "stoppage": 0,
+          "minuteRaw": "60'",
+          "label": "Verwarnung Bogdan Kocev (Wauwil)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1143406,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 63,
+          "stoppage": 0,
+          "minuteRaw": "63'",
+          "label": "Verwarnung Livio Egli (Grosswangen-Ettiswil)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1612626,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 65,
+          "stoppage": 0,
+          "minuteRaw": "65'",
+          "label": "Verwarnung Miloje Radovanovic (Wauwil)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 595245,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 79,
+          "stoppage": 0,
+          "minuteRaw": "79'",
+          "label": "Tor Wauwil",
+          "detail": "2:2Torschütze Eduard Nikmengjaj",
+          "runningScore": {
+            "home": 2,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Eduard Nikmengjaj"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1371288,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 87,
+          "stoppage": 0,
+          "minuteRaw": "87'",
+          "label": "Verwarnung Eron Osmonaj (Wauwil)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1274645,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 2,
+          "minuteRaw": "90'+2'",
+          "label": "Verwarnung Basil Christen (Wauwil)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1140525,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 6,
+          "minuteRaw": "90'+6'",
+          "label": "Verwarnung Mateja Ignjatovic (Wauwil)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 884207,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 7,
+          "minuteRaw": "90'+7'",
+          "label": "Verwarnung Tobias Müller (Grosswangen-Ettiswil)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 595245,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 8,
+          "minuteRaw": "90'+8'",
+          "label": "Tor Wauwil",
+          "detail": "3:2Torschütze Eduard Nikmengjaj",
+          "runningScore": {
+            "home": 3,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Eduard Nikmengjaj"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Wauwil-Egolzwil",
@@ -47499,7 +47978,12 @@
               "name": "Miloje Radovanovic",
               "captain": false,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "65'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47529,7 +48013,16 @@
               "name": "Eduard Nikmengjaj",
               "captain": true,
               "position": "Mittelfeld defensiv rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'+8'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "79'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47549,7 +48042,12 @@
               "name": "Milos Mitrovic",
               "captain": false,
               "position": "Mittelfeld defensiv links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "25'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47569,7 +48067,12 @@
               "name": "Bogdan Kocev",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "60'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47579,7 +48082,12 @@
               "name": "Basil Christen",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+2'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -47592,7 +48100,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1179880,
@@ -47601,7 +48109,12 @@
               "name": "Eron Osmonaj",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "87'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47612,7 +48125,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 742487,
@@ -47622,7 +48135,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 995968,
@@ -47631,7 +48144,12 @@
               "name": "Mateja Ignjatovic",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+6'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47642,7 +48160,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1140161,
@@ -47652,7 +48170,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             }
           ],
           "coaches": [
@@ -47717,7 +48235,12 @@
               "name": "Livio Egli",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "63'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47747,7 +48270,12 @@
               "name": "Patrick Bösch",
               "captain": false,
               "position": "Verteidigung linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "20'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47787,7 +48315,16 @@
               "name": "Tobias Müller",
               "captain": false,
               "position": "Hängende Spitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+7'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "12'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47807,7 +48344,12 @@
               "name": "Noel Luca Luternauer",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "32'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -47860,7 +48402,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 923651,
@@ -47870,7 +48412,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             }
           ],
           "coaches": [

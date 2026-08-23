@@ -23,7 +23,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13010&ls=25894&sg=70458&a=mrr",
-  "collectedAt": "2026-08-23T09:10:56.208Z",
+  "collectedAt": "2026-08-23T09:51:51.442Z",
   "matches": [
     {
       "telegramId": 4327385,
@@ -5397,8 +5397,18 @@
     },
     {
       "goals": 2,
+      "name": "Linares Antonio",
+      "club": "FC Küssnacht a/R"
+    },
+    {
+      "goals": 2,
       "name": "Mazreku Ideal",
       "club": "FC Perlen-Buchrain"
+    },
+    {
+      "goals": 2,
+      "name": "Qupi Eduard",
+      "club": "FC Küssnacht a/R"
     },
     {
       "goals": 2,
@@ -7714,7 +7724,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327398,
           "matchNo": 116446,
           "status": null,
           "date": "2026-08-22",
@@ -16135,7 +16145,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327398,
           "matchNo": 116446,
           "status": null,
           "date": "2026-08-22",
@@ -60439,7 +60449,10 @@
         "home": 4,
         "away": 0
       },
-      "halftime": null,
+      "halftime": {
+        "home": 2,
+        "away": 0
+      },
       "events": [],
       "lineups": {
         "home": {
@@ -61275,7 +61288,7 @@
             {
               "personId": 924561,
               "roleId": 1053247,
-              "number": 19,
+              "number": 24,
               "name": "Ruben Macheras",
               "captain": false,
               "position": null,

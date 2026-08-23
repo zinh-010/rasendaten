@@ -84,6 +84,14 @@ mehr Daten, als die Oberfläche aggregiert zeigt.
 Der Verband selbst publiziert davon aggregiert nur die Torschützenliste — und
 auch die nicht in jeder Liga.
 
+**Wichtig: Nicht jede Partie nennt ihre Torschützen.** Resultat und Aufstellung
+stehen unmittelbar nach dem Spiel online, die Torfolge trägt der Verein oft erst
+Tage später nach — in den unteren Ligen manchmal gar nicht. Wo das fehlt, hat
+auch die offizielle Torschützenliste des Verbands dieselbe Lücke; sie lässt sich
+aus keiner Quelle schliessen. Der Anteil steht deshalb in jeder Ansicht
+(`league.scorerCoverage`), und `update` liest unvollständige Berichte innerhalb
+von 45 Tagen erneut, damit Nachträge automatisch ankommen.
+
 ### Der Team-Spielplan (`a=pt`)
 
 Die zweite wichtige Ansicht. Sie listet **alle** Partien einer Mannschaft der
@@ -190,9 +198,12 @@ jeweiligen Saison, z. B. auf
 
 `update` ist inkrementell: Es liest immer Spielplan, Rangliste und
 Torschützenliste neu und holt ein Telegramm nur dann, wenn das Spiel neu
-angesetzt/gespielt wurde, wenn sich das Resultat geändert hat oder wenn beim
-letzten Mal noch keine Aufstellung erfasst war. Ein Update-Lauf nach einem
-Spielwochenende sind typischerweise 10–20 Seitenaufrufe.
+angesetzt/gespielt wurde, wenn sich das Resultat geändert hat, wenn beim
+letzten Mal noch keine Aufstellung erfasst war — oder wenn Tore gefallen sind,
+der Bericht aber noch keine Torschützen nennt und das Spiel höchstens 45 Tage
+zurückliegt. Der letzte Fall ist im Amateurbereich der häufigste: Das Resultat
+steht sofort online, die Torfolge kommt später. Ein Update-Lauf nach einem
+Spielwochenende sind typischerweise 10–40 Seitenaufrufe.
 
 Drei Wege, je nach Anlass:
 
@@ -258,16 +269,23 @@ Verbandsaggregaten.
 - Tore erzielt/kassiert je 15-Minuten-Fenster
 - Zu-Null-Spiele, Spiele ohne eigenes Tor, längste Serien
 - Kaderbreite, eingesetzte Spieler, Abhängigkeit vom besten Torschützen
+- Im K.-o.-Wettbewerb wird das Elfmeterschiessen vom Resultat getrennt: die
+  Tabelle zeigt den Stand nach regulärer Spielzeit, der Sieger ergibt sich aus
+  dem Schiessen. Penaltys nach Spielschluss zählen nicht als Tore.
 
 **Spieler**
 - Einsätze, davon Startelf und Einwechslungen, Bankzeit ohne Einsatz
 - Tore, davon Elfmeter; Eigentore separat; Tore pro Einsatz; Torminuten
+- Torschützenliste je Wettbewerb mit Anteil an den Toren der eigenen
+  Mannschaft und Verteilung über die Spielminuten; Rang wie beim Verband
+  (gleiche Torzahl, gleicher Rang)
 - Gelb, Gelb-Rot, Rot
 - Hauptposition und Mannschaftsteil aus den erfassten Positionen
 - Einsatzquote am Teamspielplan, Einsatzraster Spieler × Runde
 - Spielzeit in Minuten, wo die Liga Wechsel erfasst (hier 187 Wechsel in
   132 Spielen — deshalb im Dashboard bewusst nur im Spielerprofil und mit
-  Angabe der Datenbasis)
+  Angabe der Datenbasis). Minuten pro Tor zählt nur die Tore aus genau diesen
+  Partien, nicht alle.
 
 **Cup**
 - Turnierbaum: Runden als Spalten, Verbindungslinien folgen den Siegern.
@@ -452,9 +470,15 @@ der Cron-Job erneuert dann nur die JSON-Dateien unter `web/data/`.
 
 ## 8. Bekannte Grenzen
 
+- **Torschützen fehlen in einem Teil der Partien.** Siehe Abschnitt 2. Über
+  alle erfassten Wettbewerbe sind rund 90 % der Tore einem Spieler zugeordnet,
+  in einzelnen Gruppen der laufenden Runde auch mal 0 %. Die Torschützenliste
+  weist das offen aus, statt kurz auszusehen.
 - **Wechsel werden nicht in jeder Partie erfasst.** In der 3. Liga sind es rund
-  40 % der Spiele. Echte Einsatzminuten gibt es deshalb nur dort; überall sonst
-  zählt der Prototyp Einsätze statt Minuten.
+  16 % der Spiele. Echte Einsatzminuten gibt es deshalb nur dort; überall sonst
+  zählt der Prototyp Einsätze statt Minuten. Kennzahlen, die Minuten brauchen
+  (Minuten pro Tor), werden ausschliesslich aus diesen Partien gebildet — sonst
+  entstünden Fantasiewerte.
 - **Strafpunkte werden vom Verband übernommen**, nicht selbst gerechnet: Sie
   enthalten auch nachträgliche Sanktionen, die im Telegramm nicht auftauchen
   (im Referenzdatensatz 12–20 Punkte je Team mehr als die reine Kartenbilanz).

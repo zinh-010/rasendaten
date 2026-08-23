@@ -68,6 +68,7 @@ const state = {
 const TABS_LEAGUE = [
   ['uebersicht', 'Übersicht'],
   ['tabelle', 'Tabelle & Form'],
+  ['torschuetzen', 'Torschützen'],
   ['spieler', 'Spieler'],
   ['teams', 'Teams'],
   ['spiele', 'Spiele'],
@@ -79,6 +80,7 @@ const TABS_CUP = [
   ['uebersicht', 'Übersicht'],
   ['turnierbaum', 'Turnierbaum'],
   ['runden', 'Runden'],
+  ['torschuetzen', 'Torschützen'],
   ['spieler', 'Spieler'],
   ['spiele', 'Spiele'],
   ['daten', 'Daten & Qualität'],
@@ -153,6 +155,42 @@ const legend = (items, kind = 'swatch') =>
 
 function chartBox(height = 200) {
   return h('div', { style: `min-height:${height}px` });
+}
+
+/**
+ * Sechs Balken zu 15 Minuten - wann ein Spieler getroffen hat.
+ * Skaliert auf sein eigenes Maximum, es geht um die Form, nicht um Vergleich.
+ */
+function distRun(buckets) {
+  const werte = Object.entries(buckets ?? {});
+  const max = Math.max(1, ...werte.map(([, v]) => v));
+  if (!werte.length) return h('span', { class: 'muted' }, '–');
+  return h(
+    'span',
+    { class: 'dist', title: werte.map(([k, v]) => `${k}: ${v}`).join(' · ') },
+    werte.map(([, v]) =>
+      h('span', {
+        class: `dist__bar${v ? '' : ' dist__bar--empty'}`,
+        style: v ? `height:${Math.round((v / max) * 20)}px` : null,
+      }),
+    ),
+  );
+}
+
+/**
+ * Der Verband traegt die Torschuetzen nicht in jeder Partie nach. Wo das
+ * fehlt, sieht eine kurze Liste wie ein Rechenfehler aus - deshalb steht die
+ * Abdeckung ueberall dort, wo Torschuetzen gezeigt werden.
+ */
+const scorerCoverage = () => state.data?.league?.scorerCoverage ?? null;
+
+function coverageSentence() {
+  const c = scorerCoverage();
+  if (!c || !c.goals) return null;
+  if (c.named >= c.goals) return `Alle ${c.goals} Tore mit Torschütze erfasst.`;
+  return `${c.named} von ${c.goals} Toren mit Torschütze – ${c.matchesWithoutScorers} ${
+    c.matchesWithoutScorers === 1 ? 'Partie wurde' : 'Partien wurden'
+  } ohne Torschützen publiziert.`;
 }
 
 /** Anmerkungen des Datensatzes, z. B. zurueckgezogene Mannschaften. */
@@ -335,16 +373,31 @@ function viewUebersicht() {
         { class: 'stack' },
         card(
           'Torschützen',
-          'Aus den Spieltelegrammen berechnet',
-          dataTable(
-            [
-              { label: 'Tore', strong: true, cell: (p) => p.goals },
-              { label: 'Spieler', left: true, cell: (p) => p.name },
-              { label: 'Team', left: true, cell: (p) => h('span', { class: 'muted' }, shortName(p.team ?? '')) },
-              { label: 'Sp', cell: (p) => p.apps },
-            ],
-            scorers,
-            { onRow: (p) => showPlayer(p.key) },
+          coverageSentence() ?? 'Aus den Spieltelegrammen berechnet',
+          scorers.length
+            ? dataTable(
+                [
+                  { label: 'Tore', strong: true, cell: (p) => p.goals },
+                  { label: 'Spieler', left: true, cell: (p) => p.name },
+                  { label: 'Team', left: true, cell: (p) => h('span', { class: 'muted' }, shortName(p.team ?? '')) },
+                  { label: 'Sp', cell: (p) => p.apps },
+                ],
+                scorers,
+                { onRow: (p) => showPlayer(p.key) },
+              )
+            : h(
+                'p',
+                { class: 'muted', style: 'margin:0' },
+                'Für keines der bisherigen Tore hat der Verband einen Torschützen publiziert.',
+              ),
+          h(
+            'p',
+            { class: 'card__note' },
+            h(
+              'button',
+              { class: 'linklike', onclick: () => (location.hash = '#/torschuetzen') },
+              'Ganze Torschützenliste',
+            ),
           ),
         ),
       ),
@@ -353,7 +406,7 @@ function viewUebersicht() {
     h(
       'div',
       { class: 'grid grid--2' },
-      card('Tore nach Spielminute', 'Alle Tore der Gruppe, 15-Minuten-Fenster', goalBuckets),
+      card('Tore nach Spielminute', 'Erfasste Tore der Gruppe, 15-Minuten-Fenster', goalBuckets),
       card(
         'Höchste Siege',
         'Grösste Tordifferenzen der Saison',
@@ -362,7 +415,7 @@ function viewUebersicht() {
             { label: 'Runde', cell: (m) => m.round },
             { label: 'Datum', left: true, cell: (m) => formatDate(m.date, false) },
             { label: 'Begegnung', left: true, cell: (m) => `${shortName(m.home)} – ${shortName(m.away)}` },
-            { label: 'Resultat', strong: true, cell: (m) => `${m.score.home}:${m.score.away}` },
+            { label: 'Resultat', strong: true, cell: (m) => scoreText(m) },
           ],
           L.biggestWins,
           { onRow: (m) => showMatch(m.id) },
@@ -1234,11 +1287,7 @@ function viewCupUebersicht() {
     lastStage && lastStage.matches.length === 1 && /final/i.test(lastStage.name ?? '')
       ? lastStage.matches.find((m) => m.played)
       : null;
-  const winner = final
-    ? final.score.home > final.score.away
-      ? final.home.name
-      : final.away.name
-    : null;
+  const winner = final ? winnerOf(final) : null;
   const scorers = d.players.filter((p) => p.goals > 0).slice(0, 10);
 
   return h(
@@ -1261,7 +1310,7 @@ function viewCupUebersicht() {
             h(
               'p',
               {},
-              `Final ${formatDate(final.date, false)}: ${final.home.name} ${final.score.home}:${final.score.away} ${final.away.name}` +
+              `Final ${formatDate(final.date, false)}: ${final.home.name} ${scoreText(final)} ${final.away.name}` +
                 (final.venue ? ` · ${final.venue}` : ''),
             ),
           ),
@@ -1291,7 +1340,7 @@ function viewCupUebersicht() {
           [
             { label: 'Datum', left: true, cell: (m) => formatDate(m.date, false) },
             { label: 'Begegnung', left: true, cell: (m) => `${shortName(m.home)} – ${shortName(m.away)}` },
-            { label: 'Resultat', strong: true, cell: (m) => `${m.score.home}:${m.score.away}` },
+            { label: 'Resultat', strong: true, cell: (m) => scoreText(m) },
           ],
           L.highestScoring,
           { onRow: (m) => showMatch(m.id) },
@@ -1299,29 +1348,53 @@ function viewCupUebersicht() {
       ),
       card(
         'Torschützen',
-        'Aus den Spieltelegrammen berechnet',
-        dataTable(
-          [
-            { label: 'Tore', strong: true, cell: (p) => p.goals },
-            { label: 'Spieler', left: true, cell: (p) => p.name },
-            { label: 'Team', left: true, cell: (p) => h('span', { class: 'muted' }, shortName(p.team ?? '')) },
-          ],
-          scorers,
-          { onRow: (p) => showPlayer(p.key) },
+        coverageSentence() ?? 'Aus den Spieltelegrammen berechnet',
+        scorers.length
+          ? dataTable(
+              [
+                { label: 'Tore', strong: true, cell: (p) => p.goals },
+                { label: 'Spieler', left: true, cell: (p) => p.name },
+                { label: 'Team', left: true, cell: (p) => h('span', { class: 'muted' }, shortName(p.team ?? '')) },
+              ],
+              scorers,
+              { onRow: (p) => showPlayer(p.key) },
+            )
+          : h('p', { class: 'muted', style: 'margin:0' }, 'Noch kein Tor einem Spieler zugeordnet.'),
+        h(
+          'p',
+          { class: 'card__note' },
+          h(
+            'button',
+            { class: 'linklike', onclick: () => (location.hash = '#/torschuetzen') },
+            'Ganze Torschützenliste',
+          ),
         ),
       ),
     ),
   );
 }
 
-const winnerOf = (m) =>
-  !m.played || !m.score
-    ? null
-    : m.score.home > m.score.away
-      ? m.home.name
-      : m.score.away > m.score.home
-        ? m.away.name
-        : null;
+/**
+ * Sieger einer K.-o.-Partie. Das gespeicherte Resultat ist der Stand nach
+ * regulaerer Spielzeit; wurde die Partie im Elfmeterschiessen entschieden,
+ * steht der Sieger in `shootout`.
+ */
+const winnerOf = (m) => {
+  if (!m.played || !m.score) return null;
+  const heim = m.score.home + (m.shootout?.home ?? 0);
+  const gast = m.score.away + (m.shootout?.away ?? 0);
+  if (heim > gast) return m.home.name;
+  if (gast > heim) return m.away.name;
+  return null;
+};
+
+/** Resultat als Text - mit Elfmeterschiessen, wenn es eines gab. */
+const scoreText = (m) => {
+  // Auch Kurzfassungen einer Partie (ohne `played`) sollen hier durchgehen.
+  if (m?.score?.home == null) return '–:–';
+  const s = `${m.score.home}:${m.score.away}`;
+  return m.shootout ? `${s} n. P. ${m.finalScore.home}:${m.finalScore.away}` : s;
+};
 
 /**
  * Runden in Baumform bringen: Jedes Spiel bekommt das Spiel der Folgerunde
@@ -1375,8 +1448,8 @@ function bracketMatch(m) {
       h('span', {}, m.date ? formatDate(m.date, false) : 'noch offen'),
       m.venue ? h('span', { style: 'overflow:hidden;text-overflow:ellipsis;white-space:nowrap;max-width:110px' }, m.venue.split(',')[0]) : null,
     ),
-    side(m.home.name, m.played ? m.score.home : null),
-    side(m.away.name, m.played ? m.score.away : null),
+    side(m.home.name, m.played ? m.score.home + (m.shootout?.home ?? 0) : null),
+    side(m.away.name, m.played ? m.score.away + (m.shootout?.away ?? 0) : null),
   );
 }
 
@@ -1474,7 +1547,7 @@ function viewRunden() {
           [
             { label: 'Datum', left: true, cell: (m) => formatDate(m.date) },
             { label: 'Heim', left: true, cell: (m) => teamCell(m.home.name) },
-            { label: 'Resultat', strong: true, cell: (m) => (m.played ? `${m.score.home}:${m.score.away}` : '–:–') },
+            { label: 'Resultat', strong: true, cell: (m) => scoreText(m) },
             { label: 'Gast', left: true, cell: (m) => teamCell(m.away.name) },
             { label: 'Ort', left: true, cell: (m) => h('span', { class: 'muted' }, m.venue ?? '–') },
           ],
@@ -1629,6 +1702,146 @@ function viewTabelle() {
         h('p', { class: 'card__note' }, 'Rang 1 oben. Die Werte stehen ebenso in der Rangliste-Tabelle oben.'),
       ),
     ),
+  );
+}
+
+/**
+ * Torschuetzenliste. Der Verband fuehrt zwar selbst eine, publiziert sie aber
+ * nur fuer einen Teil der Ligen und nur so vollstaendig, wie die Spielberichte
+ * ausgefuellt sind. Diese Liste wird stattdessen aus den einzelnen
+ * Spieltelegrammen gerechnet - gleiches Ergebnis, aber mit Herkunftsangabe
+ * und ueber alle Wettbewerbe hinweg vergleichbar.
+ */
+function viewTorschuetzen() {
+  const d = state.data;
+  const c = d.league.scorerCoverage ?? { goals: 0, named: 0, pct: null, missing: [], matchesWithoutScorers: 0 };
+  const liste = d.players
+    .filter((p) => p.goals > 0)
+    .sort((a, b) => b.goals - a.goals || a.apps - b.apps || a.name.localeCompare(b.name, 'de'));
+
+  // Gleiche Torzahl, gleicher Rang - wie in der offiziellen Liste.
+  const rang = new Map();
+  let aktuell = 0;
+  let letzte = null;
+  liste.forEach((p, i) => {
+    if (p.goals !== letzte) {
+      aktuell = i + 1;
+      letzte = p.goals;
+    }
+    rang.set(p.key, aktuell);
+  });
+
+  const elfmeter = liste.reduce((n, p) => n + p.penaltyGoals, 0);
+  const eigentore = d.players.reduce((n, p) => n + p.ownGoals, 0);
+  const mehrfach = liste.filter((p) => p.goals > 1).length;
+
+  const minuten = h('div', {});
+  columnChart(minuten, {
+    data: Object.entries(d.league.goalsByBucket).map(([label, v]) => ({ label, values: [v] })),
+    series: [{ name: 'Tore', color: 'var(--series-1)' }],
+    height: 190,
+    labelValues: true,
+  });
+
+  const luecke =
+    c.goals > c.named
+      ? h(
+          'div',
+          { class: 'hint' },
+          h(
+            'p',
+            {},
+            h('strong', {}, `${c.named} von ${c.goals} Toren haben einen Torschützen.`),
+            ' Die fehlenden ',
+            String(c.goals - c.named),
+            ' Tore stammen aus Partien, für die der Verband nur das Resultat publiziert hat – im Spieltelegramm steht die Aufstellung, aber kein Torschütze.',
+          ),
+          h(
+            'p',
+            {},
+            'Die offizielle Torschützenliste des Verbands hat genau dieselbe Lücke. Sobald ein Spielbericht nachgetragen wird, erscheinen die Tore beim nächsten Update automatisch.',
+          ),
+          c.missing?.length
+            ? h(
+                'div',
+                { style: 'margin-top:10px' },
+                dataTable(
+                  [
+                    { label: 'Datum', left: true, cell: (m) => formatDate(m.date, false) },
+                    { label: 'Heim', left: true, cell: (m) => m.home },
+                    { label: 'Resultat', strong: true, cell: (m) => scoreText(m) },
+                    { label: 'Gast', left: true, cell: (m) => m.away },
+                  ],
+                  c.missing,
+                  { onRow: (m) => showMatch(m.id) },
+                ),
+              )
+            : null,
+        )
+      : null;
+
+  const tabelle = liste.length
+    ? dataTable(
+        [
+          { label: '#', cell: (p) => h('span', { class: 'rank' }, rang.get(p.key)) },
+          { label: 'Spieler', left: true, cell: (p) => p.name },
+          { label: 'Team', left: true, cell: (p) => h('span', { class: 'muted' }, shortName(p.team ?? '')) },
+          { label: 'Position', left: true, cell: (p) => h('span', { class: 'muted' }, p.positionGroup) },
+          { label: 'Tore', strong: true, cell: (p) => p.goals },
+          { label: '11m', title: 'davon per Elfmeter', cell: (p) => p.penaltyGoals || '' },
+          { label: 'Sp', title: 'Einsätze', cell: (p) => p.apps },
+          { label: 'Start', title: 'davon von Beginn an', cell: (p) => p.starts },
+          { label: 'T/Sp', title: 'Tore pro Einsatz', cell: (p) => num(p.goalsPerApp, 2) },
+          {
+            label: 'Anteil',
+            title: 'Anteil an den erfassten Toren der eigenen Mannschaft',
+            cell: (p) => (p.teamGoalShare != null ? pct(p.teamGoalShare * 100, 0) : '–'),
+          },
+          { label: 'Verteilung', left: true, title: 'Tore nach Spielminute, sechs Fenster zu 15 Minuten', cell: (p) => distRun(p.goalsByBucket) },
+        ],
+        liste,
+        { onRow: (p) => showPlayer(p.key) },
+      )
+    : h(
+        'p',
+        { class: 'muted', style: 'margin:0' },
+        c.goals
+          ? 'Für diesen Wettbewerb ist bisher kein einziges Tor einem Spieler zugeordnet – siehe Hinweis oben.'
+          : 'Noch keine Tore gefallen.',
+      );
+
+  return h(
+    'div',
+    { class: 'stack' },
+    pageHead(
+      `${d.meta.association} · ${d.meta.group ?? d.meta.label} · Saison ${d.meta.seasonLabel}`,
+      'Torschützen',
+      coverageSentence() ?? 'Aus den Spieltelegrammen gerechnet.',
+    ),
+
+    luecke,
+
+    h(
+      'div',
+      { class: 'grid grid--tiles' },
+      tile('Tore insgesamt', fmt.format(c.goals), `${fmt.format(d.league.matchesPlayed)} Spiele`),
+      tile('Mit Torschütze', fmt.format(c.named), c.pct != null ? `${pct(c.pct, Number.isInteger(c.pct) ? 0 : 1)} der Tore` : null),
+      tile('Torschützen', fmt.format(liste.length), `${mehrfach} mit mehr als einem Tor`),
+      tile('Elfmetertore', fmt.format(elfmeter), `${fmt.format(eigentore)} ${eigentore === 1 ? 'Eigentor' : 'Eigentore'}`),
+    ),
+
+    card(
+      liste.length ? `${liste.length} Torschützen` : 'Torschützen',
+      'Zeile öffnet das Spielerprofil',
+      tabelle,
+      h(
+        'p',
+        { class: 'card__note' },
+        'Aus den Spieltelegrammen gerechnet. Eigentore zählen nicht als Tor des Schützen und stehen im Spielerprofil.',
+      ),
+    ),
+
+    c.named ? card('Tore nach Spielminute', 'Alle Tore mit bekanntem Torschützen, 15-Minuten-Fenster', minuten) : null,
   );
 }
 
@@ -1867,7 +2080,7 @@ function viewSpiele() {
           { label: 'Datum', left: true, cell: (m) => formatDate(m.date) },
           { label: 'Zeit', cell: (m) => m.time ?? '–' },
           { label: 'Heim', left: true, cell: (m) => m.home.name },
-          { label: 'Resultat', strong: true, cell: (m) => (m.played ? `${m.score.home}:${m.score.away}` : '–:–') },
+          { label: 'Resultat', strong: true, cell: (m) => scoreText(m) },
           { label: 'Gast', left: true, cell: (m) => m.away.name },
           { label: 'Halbzeit', cell: (m) => (m.halftime ? `${m.halftime.home}:${m.halftime.away}` : '–') },
           { label: 'Bericht', cell: (m) => (m.lineups ? 'Aufstellung' : m.hasReport ? 'Torfolge' : '–') },
@@ -2031,10 +2244,37 @@ function viewDaten() {
       { class: 'grid grid--tiles' },
       tile('Spiele mit Bericht', `${d.league.coverage.reports}/${d.league.matchesPlayed}`, pct(d.league.coverage.reportPct)),
       tile('Spiele mit Aufstellung', `${d.league.coverage.lineups}/${d.league.matchesPlayed}`, pct(d.league.coverage.lineupPct)),
+      tile(
+        'Tore mit Torschütze',
+        `${d.league.scorerCoverage?.named ?? 0}/${d.league.scorerCoverage?.goals ?? 0}`,
+        d.league.scorerCoverage?.pct != null ? pct(d.league.scorerCoverage.pct) : null,
+      ),
       tile('Tabellen-Abgleich', `${ok}/${v.length}`, 'Teams mit identischen Punkten und Toren'),
       tile('Stand der Daten', formatDate((d.meta.collectedAt ?? '').slice(0, 10), false), new Date(d.meta.collectedAt).toLocaleTimeString('de-CH', { hour: '2-digit', minute: '2-digit' })),
     ),
     metaNotes(),
+    (d.league.scorerCoverage?.missing ?? []).length
+      ? card(
+          'Partien ohne Torschützen',
+          'Resultat publiziert, Torschützen fehlen im Spielbericht',
+          dataTable(
+            [
+              { label: 'Datum', left: true, cell: (m) => formatDate(m.date, false) },
+              { label: 'Rd', cell: (m) => m.round ?? '–' },
+              { label: 'Heim', left: true, cell: (m) => m.home },
+              { label: 'Resultat', cell: (m) => scoreText(m) },
+              { label: 'Gast', left: true, cell: (m) => m.away },
+            ],
+            d.league.scorerCoverage.missing,
+            { onRow: (m) => showMatch(m.id) },
+          ),
+          h(
+            'p',
+            { class: 'card__note' },
+            'Die Aufstellung steht im Telegramm, die Tore sind aber keinem Spieler zugeordnet. Die offizielle Torschützenliste des Verbands hat dieselbe Lücke; sie schliesst sich, sobald der Spielbericht nachgetragen wird.',
+          ),
+        )
+      : null,
     card(
       'Abgleich mit der offiziellen Rangliste',
       'Eigene Berechnung gegen matchcenter-Rangliste',
@@ -2422,8 +2662,17 @@ function showPlayer(key) {
         tile('Bank ohne Einsatz', p.benchUnused),
         tile('Karten', `${p.yellow}/${p.secondYellow}/${p.red}`, 'gelb / gelb-rot / rot'),
         tile('Einsatzquote', pct((p.squadShare ?? 0) * 100, 0), 'Anteil der Teamspiele'),
+        p.goals > 0 && p.teamGoalShare != null
+          ? tile('Anteil an den Teamtoren', pct(p.teamGoalShare * 100, 0), 'gemessen an den Toren mit bekanntem Schützen')
+          : null,
         p.minutesKnown > 0
           ? tile('Erfasste Spielzeit', `${fmt.format(p.minutes)}′`, `aus ${p.minutesKnown} Spielen mit Wechseldaten`)
+          : null,
+        // Minuten kennen wir nur aus Partien mit erfassten Wechseln. Die Quote
+        // darf deshalb nur die Tore aus genau diesen Partien verwenden - sonst
+        // entstehen Fantasiewerte wie "5 Minuten pro Tor".
+        p.minutesPerGoal != null && p.goalsWithMinutes >= 2
+          ? tile('Minuten pro Tor', `${fmt.format(p.minutesPerGoal)}′`, `aus ${p.minutesSample} Spielen mit Wechseldaten`)
           : null,
       ),
       p.goals > 0 && card('Tore nach Spielminute', null, box),
@@ -2463,6 +2712,9 @@ function showMatch(id) {
     secondYellow: 'Gelb-Rot',
     red: 'Rot',
     substitution: 'Wechsel',
+    shootoutGoal: 'Penalty',
+    shootoutMiss: 'verschossen',
+    other: 'Hinweis',
   };
 
   const timeline = h(
@@ -2482,7 +2734,9 @@ function showMatch(id) {
             {},
             e.type === 'substitution'
               ? `${e.off ?? '?'} → ${e.on ?? '?'}`
-              : `${e.player ?? '–'}${e.penalty ? ' (Elfmeter)' : ''}${e.ownGoal ? ' (Eigentor)' : ''}`,
+              : e.type === 'other'
+                ? (e.detail || e.label || '–')
+                : `${e.player ?? '–'}${e.penalty ? ' (Elfmeter)' : ''}${e.ownGoal ? ' (Eigentor)' : ''}`,
             e.runningScore ? h('span', { class: 'muted' }, ` · ${e.runningScore.home}:${e.runningScore.away}`) : null,
           ),
         ),
@@ -2537,6 +2791,13 @@ function showMatch(id) {
         'div',
         { class: 'hero', style: 'justify-content:center;text-align:center' },
         h('div', { class: 'hero__figure' }, m.played ? `${m.score.home} : ${m.score.away}` : '–:–'),
+        m.shootout
+          ? h(
+              'div',
+              { class: 'muted' },
+              `nach Elfmeterschiessen ${m.finalScore.home}:${m.finalScore.away}`,
+            )
+          : null,
         m.halftime && h('div', { class: 'muted' }, `Halbzeit ${m.halftime.home}:${m.halftime.away}`),
       ),
       m.events.length ? card('Torfolge und Karten', null, timeline) : null,
@@ -2550,6 +2811,7 @@ function showMatch(id) {
 const VIEWS = {
   suche: viewSuche,
   uebersicht: viewUebersicht,
+  torschuetzen: viewTorschuetzen,
   gegner: viewGegner,
   turnierbaum: viewTurnierbaum,
   runden: viewRunden,

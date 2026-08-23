@@ -37,7 +37,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13029&ls=25895&sg=70460&a=mrr",
-  "collectedAt": "2026-08-23T09:10:58.430Z",
+  "collectedAt": "2026-08-23T09:52:54.692Z",
   "matches": [
     {
       "telegramId": 4327702,
@@ -6121,30 +6121,6 @@
           "played": true
         },
         {
-          "telegramId": 4309363,
-          "matchNo": 702058,
-          "status": null,
-          "date": "2026-08-08",
-          "time": "18:00",
-          "home": {
-            "name": "FC Kerns",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 340,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Buochs II",
-            "tier": 3,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 0,
-          "awayGoals": 6,
-          "played": true
-        },
-        {
           "telegramId": null,
           "matchNo": 700660,
           "status": "Spiel findet nicht statt (keine Neuansetzung)",
@@ -6167,6 +6143,30 @@
           "homeGoals": null,
           "awayGoals": null,
           "played": false
+        },
+        {
+          "telegramId": 4309363,
+          "matchNo": 702058,
+          "status": null,
+          "date": "2026-08-08",
+          "time": "18:00",
+          "home": {
+            "name": "FC Kerns",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 340,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Buochs II",
+            "tier": 3,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 6,
+          "played": true
         },
         {
           "telegramId": 4306182,

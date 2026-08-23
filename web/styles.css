@@ -832,6 +832,13 @@ table.data tr.line-below td {
   color: #fff;
 }
 
+/* Penalty aus dem Elfmeterschiessen - ein Tor, aber keines im Spiel. */
+.badge--shootoutGoal {
+  background: transparent;
+  border-color: var(--series-1);
+  color: var(--series-1);
+}
+
 .badge--yellow {
   background: var(--warn);
   border-color: var(--warn);
@@ -1430,4 +1437,71 @@ table.data tr.line-below td {
 
 .picker__button[aria-expanded="true"] {
   border-color: var(--series-1);
+}
+
+/* ------------------------------------------------- Torschuetzen-Verteilung */
+
+/* Balkenzeile in der Tabelle: wann ein Spieler getroffen hat, in sechs
+   Fenstern zu 15 Minuten. Rein dekorativ ohne Achse - die Zahlen stehen im
+   title-Attribut. */
+.dist {
+  display: inline-flex;
+  align-items: flex-end;
+  gap: 2px;
+  height: 20px;
+}
+
+.dist__bar {
+  width: 7px;
+  min-height: 2px;
+  border-radius: 2px 2px 0 0;
+  background: var(--seq-450);
+}
+
+.dist__bar--empty {
+  background: var(--line);
+  height: 2px;
+}
+
+/* --------------------------------------------------------------- Hinweis */
+
+/* Erklaert eine Luecke in den Quelldaten. Bewusst ruhig gehalten: es ist
+   kein Fehler, sondern eine Eigenschaft der Amateurdaten. */
+.hint {
+  border: 1px solid var(--line);
+  border-left: 3px solid var(--warn);
+  background: var(--surface);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  color: var(--ink-2);
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.hint strong {
+  color: var(--ink);
+}
+
+.hint p {
+  margin: 0;
+}
+
+.hint p + p {
+  margin-top: 6px;
+}
+
+/* Textknopf, der wie ein Verweis aussieht - fuer Sprunge zwischen Ansichten. */
+.linklike {
+  background: none;
+  border: 0;
+  padding: 0;
+  font: inherit;
+  color: var(--series-1);
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.linklike:hover {
+  color: var(--seq-550);
 }
