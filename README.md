@@ -194,15 +194,45 @@ angesetzt/gespielt wurde, wenn sich das Resultat geändert hat oder wenn beim
 letzten Mal noch keine Aufstellung erfasst war. Ein Update-Lauf nach einem
 Spielwochenende sind typischerweise 10–20 Seitenaufrufe.
 
-Windows-Aufgabenplanung (stündlich, 5 Minuten nach der vollen Stunde):
+Drei Wege, je nach Anlass:
+
+**Auf Zuruf, mit Claude.** Der Skill `rasendaten-update` in `.claude/skills/`
+beschreibt den ganzen Ablauf inklusive Kontrolle und Veröffentlichung —
+aufrufen mit `/rasendaten-update`.
+
+**Auf Zuruf, ohne Claude.**
+
+```bash
+npm run publish
+```
+
+Führt `scripts/update.ps1` aus: holen, bauen, committen, pushen, protokollieren
+nach `data/update-<zeitstempel>.log`. Gibt es nichts Neues, wird auch nichts
+committet.
+
+**Wöchentlich automatisch** über die Windows-Aufgabenplanung, montags 09:00:
 
 ```powershell
-schtasks /create /tn "Rasendaten Update" /sc hourly /mo 1 /st 00:05 ^
-  /tr "cmd /c cd /d C:\Users\sebas\projekte\sfv-dashboard && node src\cli.js update"
+$repo = 'C:\Users\sebas\projekte\sfv-dashboard'
+$arg  = '-NoProfile -ExecutionPolicy Bypass -File "' + $repo + '\scripts\update.ps1"'
+Register-ScheduledTask -TaskName 'Rasendaten Update' -Force `
+  -Action (New-ScheduledTaskAction -Execute 'powershell.exe' -Argument $arg -WorkingDirectory $repo) `
+  -Trigger (New-ScheduledTaskTrigger -Weekly -DaysOfWeek Monday -At 09:00) `
+  -Settings (New-ScheduledTaskSettingsSet -StartWhenAvailable)
 ```
+
+Wieder entfernen: `Unregister-ScheduledTask -TaskName 'Rasendaten Update'`.
+
+Die Aufgabe braucht eine **angemeldete Sitzung**, weil der Collector einen
+echten Chrome fernsteuert. Läuft der Rechner montags nicht, holt
+`-StartWhenAvailable` den Lauf beim nächsten Start nach.
 
 Auf einem Server (Linux) braucht der Chrome eine Anzeige, z. B. via
 `xvfb-run node src/cli.js update`.
+
+**Während eines Laufs kein zweiter Zugriff auf denselben Chrome.** Ein
+paralleles `connectOverCDP` — etwa ein Screenshot-Skript — reisst dem Collector
+die Verbindung weg, und er bleibt stumm hängen, bis er abgebrochen wird.
 
 **Nochmals: Das ist die technische Möglichkeit, nicht die Erlaubnis.** Vor dem
 Dauerbetrieb die Freigabe einholen (Abschnitt 1).
