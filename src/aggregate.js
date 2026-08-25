@@ -764,6 +764,14 @@ function leagueStats(matches, teams) {
   );
   const gesamtTore = sum(goals);
 
+  // Umgekehrter Fall: Der Spielbericht nennt mehr Tore als das gewertete
+  // Resultat. Das ist keine Panne, sondern in aller Regel eine Forfait-
+  // Wertung - gespielt 3:1, gewertet 3:0. Ohne Behandlung stuende in der
+  // Abdeckung "106 %".
+  const gewertet = played.filter(
+    (m) => m.events.filter((e) => e.type === 'goal').length > m.score.home + m.score.away,
+  );
+
   return {
     matchesTotal: matches.length,
     matchesPlayed: played.length,
@@ -788,10 +796,11 @@ function leagueStats(matches, teams) {
     scorerCoverage: {
       goals: gesamtTore,
       named: goalEvents,
-      pct: gesamtTore ? round((goalEvents / gesamtTore) * 100, 1) : null,
+      pct: gesamtTore ? Math.min(100, round((goalEvents / gesamtTore) * 100, 1)) : null,
       matchesWithGoals: torspiele.length,
       matchesWithoutScorers: ohneTorschuetzen.length,
       missing: ohneTorschuetzen.map(matchBrief),
+      awarded: gewertet.map(matchBrief),
     },
     biggestWins: [...played]
       .sort(
@@ -1172,6 +1181,8 @@ export function buildTarget(raw) {
     t.lineBelow = !!officialByRank.get(t.rank)?.lineBelow;
   }
 
+  const league = leagueStats(matches, teams);
+
   // Sicherung: die Zahl der Mannschaften muss zur offiziellen Rangliste
   // passen. Ein Auseinanderlaufen heisst, dass die Identitaetsaufloesung
   // gescheitert ist - das faellt sonst erst jemandem in der Tabelle auf.
@@ -1198,6 +1209,16 @@ export function buildTarget(raw) {
     notes.push(
       `Zurückgezogen: ${zurueckgezogen.map((o) => o.team).join(', ')} – ` +
         'steht weiter in der offiziellen Rangliste, hat aber keine Partien mehr im Spielplan.',
+    );
+  }
+  // Gewertetes Resultat weicht vom Spielbericht ab - fast immer ein Forfait.
+  const gewertet = league.scorerCoverage.awarded;
+  if (gewertet.length) {
+    notes.push(
+      `Gewertetes Resultat weicht vom Spielbericht ab: ${gewertet
+        .map((m) => `${m.home} ${m.score.home}:${m.score.away} ${m.away}`)
+        .join(', ')} – in der Regel eine Forfait-Wertung. Die Torschützen bleiben erfasst, ` +
+        'gezählt wird das Resultat des Verbands.',
     );
   }
   if (ungeklaert.length) {
@@ -1273,7 +1294,7 @@ export function buildTarget(raw) {
       notes,
       withdrawn: zurueckgezogen.map((o) => ({ team: o.team, rank: o.rank })),
     },
-    league: leagueStats(matches, teams),
+    league,
     verification,
     officialRanking: official,
     officialNote: raw.rankingNote ?? null,

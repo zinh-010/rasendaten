@@ -111,6 +111,29 @@ export class MatchcenterSession {
     return this;
   }
 
+  /**
+   * Ist der Fehler darauf zurueckzufuehren, dass der Browser nicht mehr da
+   * ist? Das passiert im unbeaufsichtigten Lauf regelmaessig: Der Collector
+   * startet ein Chrome-Fenster, und wer am Rechner sitzt, schliesst es aus
+   * Reflex. Ohne Behandlung bricht der ganze Lauf ab.
+   */
+  static _browserWeg(err) {
+    return /browser has been closed|target (page, context or browser has been )?closed|browser is closed|disconnected|websocket/i.test(
+      String(err?.message ?? ''),
+    );
+  }
+
+  /** Verbindung und, falls noetig, Chrome neu aufbauen. */
+  async _reopen() {
+    await this.browser?.close().catch(() => {});
+    this.browser = null;
+    this.context = null;
+    this.page = null;
+    this._spawned = null;
+    this.log('  Browser war geschlossen - starte ihn neu');
+    await this.open();
+  }
+
   async _injectParsers() {
     const file = new URL('../browser/parsers.js', import.meta.url);
     await this.page.addScriptTag({ content: fs.readFileSync(file, 'utf8') });
@@ -179,6 +202,14 @@ export class MatchcenterSession {
         lastErr = err;
         this.stats.retried++;
         this.log(`  ! ${url} -> ${err.message} (Versuch ${attempt}/${this.retries})`);
+        if (MatchcenterSession._browserWeg(err)) {
+          try {
+            await this._reopen();
+            continue; // sofort noch einmal, ohne Strafwartezeit
+          } catch (wieder) {
+            this.log(`  ! Neustart fehlgeschlagen: ${wieder.message}`);
+          }
+        }
         await sleep(4000 * attempt);
       }
     }
@@ -188,16 +219,42 @@ export class MatchcenterSession {
   /** Dokument holen und mit einem der window.SFV-Parser auswerten. */
   async parse(parser, url, arg, opts) {
     const html = await this.html(url, opts);
-    // Jede Navigation verwirft das injizierte Skript - bei Bedarf neu setzen.
-    if (!(await this.page.evaluate(() => !!window.SFV))) await this._injectParsers();
-    return this.page.evaluate(
-      ([name, body, extra]) => window.SFV[name](body, extra),
-      [parser, html, arg ?? null],
-    );
+    const auswerten = async () => {
+      // Jede Navigation verwirft das injizierte Skript - bei Bedarf neu setzen.
+      if (!(await this.page.evaluate(() => !!window.SFV))) await this._injectParsers();
+      return this.page.evaluate(
+        ([name, body, extra]) => window.SFV[name](body, extra),
+        [parser, html, arg ?? null],
+      );
+    };
+    try {
+      return await auswerten();
+    } catch (err) {
+      // Das Dokument liegt bereits vor; es fehlt nur der Browser, der es
+      // auswertet. Also neu aufbauen statt den Lauf abzubrechen.
+      if (!MatchcenterSession._browserWeg(err)) throw err;
+      await this._reopen();
+      return auswerten();
+    }
   }
 
   async close() {
-    // Nur die CDP-Verbindung trennen; der Browser gehoert der Benutzerin.
+    const selbstGestartet = !!this._spawned;
     await this.browser?.close().catch(() => {});
+    // Ein Chrome, den wir selbst gestartet haben, raeumen wir auch wieder weg -
+    // sonst bleibt nach jedem Lauf ein Fenster stehen. Einen Browser, der
+    // schon lief, fassen wir nicht an: der gehoert der Benutzerin.
+    if (selbstGestartet) {
+      try {
+        const ziele = await (await fetch(`http://127.0.0.1:${this.port}/json/list`)).json();
+        await Promise.all(
+          ziele
+            .filter((t) => t.type === 'page')
+            .map((t) => fetch(`http://127.0.0.1:${this.port}/json/close/${t.id}`)),
+        );
+      } catch {
+        /* Chrome ist schon weg - auch gut */
+      }
+    }
   }
 }

@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70469&a=mrr",
-  "collectedAt": "2026-08-23T09:57:10.839Z",
+  "collectedAt": "2026-08-25T00:30:45.397Z",
   "matches": [
     {
       "telegramId": 4328595,
@@ -120,9 +120,9 @@
       "away": "FC Escholzmatt-Marbach",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 1,
+      "awayGoals": 4,
+      "played": true,
       "note": null,
       "date": "2026-08-23",
       "section": "5. Liga - Gruppe 2"
@@ -683,11 +683,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328634,
-      "matchNo": 117681,
+      "telegramId": 4328635,
+      "matchNo": 117682,
       "time": "18:00",
-      "home": "FC Schüpfheim",
-      "away": "FC Malters a",
+      "home": "FC Escholzmatt-Marbach",
+      "away": "FC Entlebuch",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -728,11 +728,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328635,
-      "matchNo": 117682,
+      "telegramId": 4328634,
+      "matchNo": 117681,
       "time": "18:00",
-      "home": "FC Escholzmatt-Marbach",
-      "away": "FC Entlebuch",
+      "home": "FC Schüpfheim",
+      "away": "FC Malters a",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -758,11 +758,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328638,
-      "matchNo": 117685,
+      "telegramId": 4328640,
+      "matchNo": 117687,
       "time": null,
-      "home": "FC Ruswil II",
-      "away": "FC Entlebuch",
+      "home": "FC Schüpfheim",
+      "away": "FC Sursee",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -773,11 +773,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328640,
-      "matchNo": 117687,
+      "telegramId": 4328638,
+      "matchNo": 117685,
       "time": null,
-      "home": "FC Schüpfheim",
-      "away": "FC Sursee",
+      "home": "FC Ruswil II",
+      "away": "FC Entlebuch",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -893,11 +893,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328647,
-      "matchNo": 117694,
+      "telegramId": 4328651,
+      "matchNo": 117698,
       "time": null,
-      "home": "FC Zell",
-      "away": "FC Entlebuch",
+      "home": "FC Schüpfheim",
+      "away": "FC Wolhusen",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -923,11 +923,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328651,
-      "matchNo": 117698,
+      "telegramId": 4328647,
+      "matchNo": 117694,
       "time": null,
-      "home": "FC Schüpfheim",
-      "away": "FC Wolhusen",
+      "home": "FC Zell",
+      "away": "FC Entlebuch",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -998,11 +998,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328656,
-      "matchNo": 117703,
+      "telegramId": 4328655,
+      "matchNo": 117702,
       "time": null,
-      "home": "FC Malters a",
-      "away": "FC Entlebuch",
+      "home": "FC Sursee",
+      "away": "SC Reiden b",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1013,11 +1013,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328655,
-      "matchNo": 117702,
+      "telegramId": 4328656,
+      "matchNo": 117703,
       "time": null,
-      "home": "FC Sursee",
-      "away": "SC Reiden b",
+      "home": "FC Malters a",
+      "away": "FC Entlebuch",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1043,11 +1043,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328660,
-      "matchNo": 117707,
+      "telegramId": 4328657,
+      "matchNo": 117704,
       "time": null,
-      "home": "FC Ruswil II",
-      "away": "FC Wolhusen",
+      "home": "FC Zell",
+      "away": "FC Malters a",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1058,11 +1058,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328657,
-      "matchNo": 117704,
+      "telegramId": 4328660,
+      "matchNo": 117707,
       "time": null,
-      "home": "FC Zell",
-      "away": "FC Malters a",
+      "home": "FC Ruswil II",
+      "away": "FC Wolhusen",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1268,11 +1268,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328675,
-      "matchNo": 117722,
+      "telegramId": 4328672,
+      "matchNo": 117719,
       "time": null,
-      "home": "FC Wolhusen",
-      "away": "FC Malters a",
+      "home": "FC Ruswil II",
+      "away": "FC Zell",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1283,11 +1283,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328672,
-      "matchNo": 117719,
+      "telegramId": 4328675,
+      "matchNo": 117722,
       "time": null,
-      "home": "FC Ruswil II",
-      "away": "FC Zell",
+      "home": "FC Wolhusen",
+      "away": "FC Malters a",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1343,11 +1343,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328677,
-      "matchNo": 117724,
+      "telegramId": 4328679,
+      "matchNo": 117726,
       "time": null,
-      "home": "FC Zell",
-      "away": "FC Nottwil II",
+      "home": "FC Malters a",
+      "away": "FC Schüpfheim",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1373,11 +1373,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328679,
-      "matchNo": 117726,
+      "telegramId": 4328677,
+      "matchNo": 117724,
       "time": null,
-      "home": "FC Malters a",
-      "away": "FC Schüpfheim",
+      "home": "FC Zell",
+      "away": "FC Nottwil II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1487,7 +1487,92 @@
       ]
     },
     {
-      "rank": 2,
+      "rank": null,
+      "team": "FC Escholzmatt-Marbach",
+      "withdrawn": false,
+      "clubPageId": 351,
+      "played": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "bonus": "(0)",
+      "goalsFor": 4,
+      "goalsAgainst": 1,
+      "goalDiff": 3,
+      "points": 3,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 30919,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 41597,
+          "label": "Frauen 3. Liga | Team Region Entlebuch",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 49937,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 78487,
+          "label": "Junioren C 1. Stärkeklasse | Team Region Entlebuch I",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 78486,
+          "label": "Junioren C 3. Stärkeklasse | Team Region Entlebuch Ost",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 78485,
+          "label": "Junioren C 3. Stärkeklasse | Team Region Entlebuch West",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 71121,
+          "label": "Junioren D-9",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 73619,
+          "label": "Junioren E | gelb",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 30926,
+          "label": "Junioren E rot",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 30927,
+          "label": "Junioren F",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 71315,
+          "label": "Junioren G",
+          "orgId": 7,
+          "clubPageId": 351
+        }
+      ]
+    },
+    {
+      "rank": 3,
       "team": "FC Schüpfheim",
       "withdrawn": false,
       "clubPageId": 377,
@@ -1590,7 +1675,7 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 4,
       "team": "SC Reiden b",
       "withdrawn": false,
       "clubPageId": 371,
@@ -1687,7 +1772,7 @@
       ]
     },
     {
-      "rank": 4,
+      "rank": 5,
       "team": "FC Ruswil II",
       "withdrawn": false,
       "clubPageId": 375,
@@ -1815,205 +1900,6 @@
     },
     {
       "rank": null,
-      "team": "FC Malters a",
-      "withdrawn": false,
-      "clubPageId": 367,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31160,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31166,
-          "label": "Youth League A | SG Malters / Wolhusen",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31168,
-          "label": "Youth League C | SG Malters/Wolhusen a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31161,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31162,
-          "label": "5. Liga a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 76529,
-          "label": "5. Liga b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31167,
-          "label": "Junioren B 2. Stärkeklasse | SG Malters/Wolhusen a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 55571,
-          "label": "Junioren B 3. Stärkeklasse | SG Malters/Wolhusen b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 76527,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse | Malters-Rottal",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 78505,
-          "label": "Junioren C 2. Stärkeklasse | SG Malters/Wolhusen b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 78504,
-          "label": "Junioren C 3. Stärkeklasse | SG Malters/Wolhusen c",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 78506,
-          "label": "Senioren 30+ Promotion | SG Malters/Wolhusen",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31169,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31170,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 43529,
-          "label": "Junioren D-9 c",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 75475,
-          "label": "Junioren D-7",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31171,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31172,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 60357,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 78503,
-          "label": "Junioren E d",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31175,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31176,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 55770,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 54948,
-          "label": "Junioren F d",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 75473,
-          "label": "Junioren F e",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 77925,
-          "label": "Junioren F f",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 78502,
-          "label": "Junioren F g",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 61816,
-          "label": "Junioren G a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 61817,
-          "label": "Junioren G b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 61818,
-          "label": "Junioren G c",
-          "orgId": 7,
-          "clubPageId": 367
-        }
-      ]
-    },
-    {
-      "rank": null,
       "team": "FC Entlebuch",
       "withdrawn": false,
       "clubPageId": 385,
@@ -2122,92 +2008,7 @@
       ]
     },
     {
-      "rank": null,
-      "team": "FC Escholzmatt-Marbach",
-      "withdrawn": false,
-      "clubPageId": 351,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 30919,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 41597,
-          "label": "Frauen 3. Liga | Team Region Entlebuch",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 49937,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 78487,
-          "label": "Junioren C 1. Stärkeklasse | Team Region Entlebuch I",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 78486,
-          "label": "Junioren C 3. Stärkeklasse | Team Region Entlebuch Ost",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 78485,
-          "label": "Junioren C 3. Stärkeklasse | Team Region Entlebuch West",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 71121,
-          "label": "Junioren D-9",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 73619,
-          "label": "Junioren E | gelb",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 30926,
-          "label": "Junioren E rot",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 30927,
-          "label": "Junioren F",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 71315,
-          "label": "Junioren G",
-          "orgId": 7,
-          "clubPageId": 351
-        }
-      ]
-    },
-    {
-      "rank": 8,
+      "rank": 7,
       "team": "FC Sursee",
       "withdrawn": false,
       "clubPageId": 380,
@@ -2430,7 +2231,7 @@
       ]
     },
     {
-      "rank": 9,
+      "rank": 8,
       "team": "FC Zell",
       "withdrawn": false,
       "clubPageId": 384,
@@ -2509,7 +2310,206 @@
       ]
     },
     {
-      "rank": 10,
+      "rank": 9,
+      "team": "FC Malters a",
+      "withdrawn": false,
+      "clubPageId": 367,
+      "played": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "bonus": "(0)",
+      "goalsFor": 1,
+      "goalsAgainst": 4,
+      "goalDiff": -3,
+      "points": 0,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31160,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31166,
+          "label": "Youth League A | SG Malters / Wolhusen",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31168,
+          "label": "Youth League C | SG Malters/Wolhusen a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31161,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31162,
+          "label": "5. Liga a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 76529,
+          "label": "5. Liga b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31167,
+          "label": "Junioren B 2. Stärkeklasse | SG Malters/Wolhusen a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 55571,
+          "label": "Junioren B 3. Stärkeklasse | SG Malters/Wolhusen b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 76527,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse | Malters-Rottal",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 78505,
+          "label": "Junioren C 2. Stärkeklasse | SG Malters/Wolhusen b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 78504,
+          "label": "Junioren C 3. Stärkeklasse | SG Malters/Wolhusen c",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 78506,
+          "label": "Senioren 30+ Promotion | SG Malters/Wolhusen",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31169,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31170,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 43529,
+          "label": "Junioren D-9 c",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 75475,
+          "label": "Junioren D-7",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31171,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31172,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 60357,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 78503,
+          "label": "Junioren E d",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31175,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31176,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 55770,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 54948,
+          "label": "Junioren F d",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 75473,
+          "label": "Junioren F e",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 77925,
+          "label": "Junioren F f",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 78502,
+          "label": "Junioren F g",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 61816,
+          "label": "Junioren G a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 61817,
+          "label": "Junioren G b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 61818,
+          "label": "Junioren G c",
+          "orgId": 7,
+          "clubPageId": 367
+        }
+      ]
+    },
+    {
+      "rank": null,
       "team": "FC Nottwil II",
       "withdrawn": false,
       "clubPageId": 389,
@@ -2613,7 +2613,63 @@
     }
   ],
   "rankingNote": null,
-  "officialScorers": [],
+  "officialScorers": [
+    {
+      "goals": 1,
+      "name": "Bieri Colin",
+      "club": "FC Escholzmatt-Marbach"
+    },
+    {
+      "goals": 1,
+      "name": "Bieri Nick",
+      "club": "FC Schüpfheim"
+    },
+    {
+      "goals": 1,
+      "name": "Brun Daniel",
+      "club": "FC Malters"
+    },
+    {
+      "goals": 1,
+      "name": "Bucher Nico",
+      "club": "FC Escholzmatt-Marbach"
+    },
+    {
+      "goals": 1,
+      "name": "Burga Jimenez Luis Alejandro",
+      "club": "FC Escholzmatt-Marbach"
+    },
+    {
+      "goals": 1,
+      "name": "Djordjevic Ivan",
+      "club": "FC Sursee"
+    },
+    {
+      "goals": 1,
+      "name": "Jung Miles",
+      "club": "FC Schüpfheim"
+    },
+    {
+      "goals": 1,
+      "name": "Karaqi Valentin",
+      "club": "FC Sursee"
+    },
+    {
+      "goals": 1,
+      "name": "Kaufmann Tobias",
+      "club": "FC Schüpfheim"
+    },
+    {
+      "goals": 1,
+      "name": "Knüsel Oliver",
+      "club": "FC Escholzmatt-Marbach"
+    },
+    {
+      "goals": 1,
+      "name": "Studer Silvan",
+      "club": "FC Schüpfheim"
+    }
+  ],
   "dossiers": [
     {
       "team": "FC Wolhusen",
@@ -3205,6 +3261,589 @@
       ]
     },
     {
+      "team": "FC Escholzmatt-Marbach",
+      "clubPageId": 351,
+      "orgId": 7,
+      "teamId": 49937,
+      "teamLabel": "5. Liga",
+      "clubNumber": 2511,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2511.gif",
+      "clubTeams": [
+        {
+          "teamId": 30919,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 41597,
+          "label": "Frauen 3. Liga | Team Region Entlebuch",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 49937,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 78487,
+          "label": "Junioren C 1. Stärkeklasse | Team Region Entlebuch I",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 78486,
+          "label": "Junioren C 3. Stärkeklasse | Team Region Entlebuch Ost",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 78485,
+          "label": "Junioren C 3. Stärkeklasse | Team Region Entlebuch West",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 71121,
+          "label": "Junioren D-9",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 73619,
+          "label": "Junioren E | gelb",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 30926,
+          "label": "Junioren E rot",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 30927,
+          "label": "Junioren F",
+          "orgId": 7,
+          "clubPageId": 351
+        },
+        {
+          "teamId": 71315,
+          "label": "Junioren G",
+          "orgId": 7,
+          "clubPageId": 351
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4352323,
+          "matchNo": 704889,
+          "status": null,
+          "date": "2026-07-29",
+          "time": "20:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Trubschachen",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 1404,
+            "orgId": 6
+          },
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": 4398136,
+          "matchNo": 706627,
+          "status": null,
+          "date": "2026-08-04",
+          "time": "20:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4328594,
+          "matchNo": 117641,
+          "status": null,
+          "date": "2026-08-23",
+          "time": "13:00",
+          "home": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 367,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 512492,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:15",
+          "home": {
+            "name": "FC Meggen II",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117646,
+          "status": null,
+          "date": "2026-08-29",
+          "time": "18:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sursee",
+            "tier": null,
+            "own": false,
+            "clubPageId": 380,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117652,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "20:15",
+          "home": {
+            "name": "FC Nottwil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 389,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117655,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "18:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Wolhusen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 383,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117663,
+          "status": null,
+          "date": "2026-09-24",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schüpfheim",
+            "tier": null,
+            "own": false,
+            "clubPageId": 377,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117664,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "18:00",
+          "home": {
+            "name": "FC Zell",
+            "tier": null,
+            "own": false,
+            "clubPageId": 384,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117673,
+          "status": null,
+          "date": "2026-10-09",
+          "time": "20:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ruswil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117675,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "17:00",
+          "home": {
+            "name": "SC Reiden b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 371,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117682,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "18:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Entlebuch",
+            "tier": null,
+            "own": false,
+            "clubPageId": 385,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117686,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "20:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 367,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117691,
+          "status": null,
+          "date": "2027-04-17",
+          "time": null,
+          "home": {
+            "name": "FC Sursee",
+            "tier": null,
+            "own": false,
+            "clubPageId": 380,
+            "orgId": 4
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117697,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "20:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Nottwil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 389,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117700,
+          "status": null,
+          "date": "2027-05-01",
+          "time": null,
+          "home": {
+            "name": "FC Wolhusen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 383,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117708,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "20:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Schüpfheim",
+            "tier": null,
+            "own": false,
+            "clubPageId": 377,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117709,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "20:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Zell",
+            "tier": null,
+            "own": false,
+            "clubPageId": 384,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117718,
+          "status": null,
+          "date": "2027-05-29",
+          "time": null,
+          "home": {
+            "name": "FC Ruswil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117720,
+          "status": null,
+          "date": "2027-06-05",
+          "time": "20:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Reiden b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 371,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117727,
+          "status": null,
+          "date": "2027-06-12",
+          "time": "19:15",
+          "home": {
+            "name": "FC Entlebuch",
+            "tier": null,
+            "own": false,
+            "clubPageId": 385,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
       "team": "FC Schüpfheim",
       "clubPageId": 377,
       "orgId": 7,
@@ -3348,7 +3987,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328595,
           "matchNo": 117642,
           "status": null,
           "date": "2026-08-21",
@@ -3991,7 +4630,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328592,
           "matchNo": 117639,
           "status": null,
           "date": "2026-08-22",
@@ -5122,751 +5761,6 @@
       ]
     },
     {
-      "team": "FC Malters a",
-      "clubPageId": 367,
-      "orgId": 7,
-      "teamId": 31162,
-      "teamLabel": "5. Liga a",
-      "clubNumber": 2527,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2527.gif",
-      "clubTeams": [
-        {
-          "teamId": 31160,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31166,
-          "label": "Youth League A | SG Malters / Wolhusen",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31168,
-          "label": "Youth League C | SG Malters/Wolhusen a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31161,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31162,
-          "label": "5. Liga a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 76529,
-          "label": "5. Liga b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31167,
-          "label": "Junioren B 2. Stärkeklasse | SG Malters/Wolhusen a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 55571,
-          "label": "Junioren B 3. Stärkeklasse | SG Malters/Wolhusen b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 76527,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse | Malters-Rottal",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 78505,
-          "label": "Junioren C 2. Stärkeklasse | SG Malters/Wolhusen b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 78504,
-          "label": "Junioren C 3. Stärkeklasse | SG Malters/Wolhusen c",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 78506,
-          "label": "Senioren 30+ Promotion | SG Malters/Wolhusen",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31169,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31170,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 43529,
-          "label": "Junioren D-9 c",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 75475,
-          "label": "Junioren D-7",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31171,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31172,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 60357,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 78503,
-          "label": "Junioren E d",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31175,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 31176,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 55770,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 54948,
-          "label": "Junioren F d",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 75473,
-          "label": "Junioren F e",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 77925,
-          "label": "Junioren F f",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 78502,
-          "label": "Junioren F g",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 61816,
-          "label": "Junioren G a",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 61817,
-          "label": "Junioren G b",
-          "orgId": 7,
-          "clubPageId": 367
-        },
-        {
-          "teamId": 61818,
-          "label": "Junioren G c",
-          "orgId": 7,
-          "clubPageId": 367
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": null,
-          "matchNo": 701860,
-          "status": "Spiel findet nicht statt (keine Neuansetzung)",
-          "date": "2026-07-25",
-          "time": "17:45",
-          "home": {
-            "name": "FC Malters",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": 4343927,
-          "matchNo": 704310,
-          "status": null,
-          "date": "2026-07-30",
-          "time": "20:00",
-          "home": {
-            "name": "FC Ruswil III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 6,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 704513,
-          "status": "Spiel findet nicht statt (keine Neuansetzung)",
-          "date": "2026-08-03",
-          "time": "20:15",
-          "home": {
-            "name": "FC Malters a",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": 4346372,
-          "matchNo": 704514,
-          "status": null,
-          "date": "2026-08-16",
-          "time": "15:15",
-          "home": {
-            "name": "FC Malters a",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Gunzwil III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 353,
-            "orgId": 7
-          },
-          "homeGoals": 6,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117641,
-          "status": null,
-          "date": "2026-08-23",
-          "time": "13:00",
-          "home": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": false,
-            "clubPageId": 351,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 512493,
-          "status": null,
-          "date": "2026-08-26",
-          "time": "20:00",
-          "home": {
-            "name": "FC Stans",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 345,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117647,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "20:00",
-          "home": {
-            "name": "FC Ruswil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117650,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "17:15",
-          "home": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Reiden b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 371,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117658,
-          "status": null,
-          "date": "2026-09-12",
-          "time": "16:00",
-          "home": {
-            "name": "FC Entlebuch",
-            "tier": null,
-            "own": false,
-            "clubPageId": 385,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117659,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "17:00",
-          "home": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Zell",
-            "tier": null,
-            "own": false,
-            "clubPageId": 384,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117668,
-          "status": null,
-          "date": "2026-10-04",
-          "time": "13:00",
-          "home": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Sursee",
-            "tier": null,
-            "own": false,
-            "clubPageId": 380,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117670,
-          "status": null,
-          "date": "2026-10-11",
-          "time": "14:00",
-          "home": {
-            "name": "FC Nottwil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 389,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117677,
-          "status": null,
-          "date": "2026-10-18",
-          "time": "15:00",
-          "home": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Wolhusen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 383,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117681,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "18:00",
-          "home": {
-            "name": "FC Schüpfheim",
-            "tier": null,
-            "own": false,
-            "clubPageId": 377,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117686,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "20:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": false,
-            "clubPageId": 351,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117692,
-          "status": null,
-          "date": "2027-04-17",
-          "time": null,
-          "home": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ruswil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117695,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "19:00",
-          "home": {
-            "name": "SC Reiden b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 371,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117703,
-          "status": null,
-          "date": "2027-05-01",
-          "time": null,
-          "home": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Entlebuch",
-            "tier": null,
-            "own": false,
-            "clubPageId": 385,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117704,
-          "status": null,
-          "date": "2027-05-08",
-          "time": null,
-          "home": {
-            "name": "FC Zell",
-            "tier": null,
-            "own": false,
-            "clubPageId": 384,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117713,
-          "status": null,
-          "date": "2027-05-22",
-          "time": null,
-          "home": {
-            "name": "FC Sursee",
-            "tier": null,
-            "own": false,
-            "clubPageId": 380,
-            "orgId": 4
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117715,
-          "status": null,
-          "date": "2027-05-29",
-          "time": null,
-          "home": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Nottwil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 389,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117722,
-          "status": null,
-          "date": "2027-06-05",
-          "time": null,
-          "home": {
-            "name": "FC Wolhusen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 383,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117726,
-          "status": null,
-          "date": "2027-06-12",
-          "time": null,
-          "home": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Schüpfheim",
-            "tier": null,
-            "own": false,
-            "clubPageId": 377,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
       "team": "FC Entlebuch",
       "clubPageId": 385,
       "orgId": 7,
@@ -6450,589 +6344,6 @@
       ]
     },
     {
-      "team": "FC Escholzmatt-Marbach",
-      "clubPageId": 351,
-      "orgId": 7,
-      "teamId": 49937,
-      "teamLabel": "5. Liga",
-      "clubNumber": 2511,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2511.gif",
-      "clubTeams": [
-        {
-          "teamId": 30919,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 41597,
-          "label": "Frauen 3. Liga | Team Region Entlebuch",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 49937,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 78487,
-          "label": "Junioren C 1. Stärkeklasse | Team Region Entlebuch I",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 78486,
-          "label": "Junioren C 3. Stärkeklasse | Team Region Entlebuch Ost",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 78485,
-          "label": "Junioren C 3. Stärkeklasse | Team Region Entlebuch West",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 71121,
-          "label": "Junioren D-9",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 73619,
-          "label": "Junioren E | gelb",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 30926,
-          "label": "Junioren E rot",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 30927,
-          "label": "Junioren F",
-          "orgId": 7,
-          "clubPageId": 351
-        },
-        {
-          "teamId": 71315,
-          "label": "Junioren G",
-          "orgId": 7,
-          "clubPageId": 351
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4352323,
-          "matchNo": 704889,
-          "status": null,
-          "date": "2026-07-29",
-          "time": "20:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Trubschachen",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 1404,
-            "orgId": 6
-          },
-          "homeGoals": 1,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": 4398136,
-          "matchNo": 706627,
-          "status": null,
-          "date": "2026-08-04",
-          "time": "20:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117641,
-          "status": null,
-          "date": "2026-08-23",
-          "time": "13:00",
-          "home": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 367,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 512492,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:15",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117646,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "18:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Sursee",
-            "tier": null,
-            "own": false,
-            "clubPageId": 380,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117652,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "20:15",
-          "home": {
-            "name": "FC Nottwil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 389,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117655,
-          "status": null,
-          "date": "2026-09-12",
-          "time": "18:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Wolhusen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 383,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117663,
-          "status": null,
-          "date": "2026-09-24",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schüpfheim",
-            "tier": null,
-            "own": false,
-            "clubPageId": 377,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117664,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "18:00",
-          "home": {
-            "name": "FC Zell",
-            "tier": null,
-            "own": false,
-            "clubPageId": 384,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117673,
-          "status": null,
-          "date": "2026-10-09",
-          "time": "20:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ruswil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117675,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "17:00",
-          "home": {
-            "name": "SC Reiden b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 371,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117682,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "18:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Entlebuch",
-            "tier": null,
-            "own": false,
-            "clubPageId": 385,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117686,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "20:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Malters a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 367,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117691,
-          "status": null,
-          "date": "2027-04-17",
-          "time": null,
-          "home": {
-            "name": "FC Sursee",
-            "tier": null,
-            "own": false,
-            "clubPageId": 380,
-            "orgId": 4
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117697,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "20:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Nottwil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 389,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117700,
-          "status": null,
-          "date": "2027-05-01",
-          "time": null,
-          "home": {
-            "name": "FC Wolhusen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 383,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117708,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "20:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Schüpfheim",
-            "tier": null,
-            "own": false,
-            "clubPageId": 377,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117709,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "20:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Zell",
-            "tier": null,
-            "own": false,
-            "clubPageId": 384,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117718,
-          "status": null,
-          "date": "2027-05-29",
-          "time": null,
-          "home": {
-            "name": "FC Ruswil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117720,
-          "status": null,
-          "date": "2027-06-05",
-          "time": "20:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Reiden b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 371,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117727,
-          "status": null,
-          "date": "2027-06-12",
-          "time": "19:15",
-          "home": {
-            "name": "FC Entlebuch",
-            "tier": null,
-            "own": false,
-            "clubPageId": 385,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
       "team": "FC Sursee",
       "clubPageId": 380,
       "orgId": 7,
@@ -7296,7 +6607,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328595,
           "matchNo": 117642,
           "status": null,
           "date": "2026-08-21",
@@ -7897,7 +7208,7 @@
           "played": false
         },
         {
-          "telegramId": null,
+          "telegramId": 4328592,
           "matchNo": 117639,
           "status": null,
           "date": "2026-08-22",
@@ -8346,6 +7657,751 @@
             "tier": null,
             "own": false,
             "clubPageId": 389,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "FC Malters a",
+      "clubPageId": 367,
+      "orgId": 7,
+      "teamId": 31162,
+      "teamLabel": "5. Liga a",
+      "clubNumber": 2527,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2527.gif",
+      "clubTeams": [
+        {
+          "teamId": 31160,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31166,
+          "label": "Youth League A | SG Malters / Wolhusen",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31168,
+          "label": "Youth League C | SG Malters/Wolhusen a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31161,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31162,
+          "label": "5. Liga a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 76529,
+          "label": "5. Liga b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31167,
+          "label": "Junioren B 2. Stärkeklasse | SG Malters/Wolhusen a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 55571,
+          "label": "Junioren B 3. Stärkeklasse | SG Malters/Wolhusen b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 76527,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse | Malters-Rottal",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 78505,
+          "label": "Junioren C 2. Stärkeklasse | SG Malters/Wolhusen b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 78504,
+          "label": "Junioren C 3. Stärkeklasse | SG Malters/Wolhusen c",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 78506,
+          "label": "Senioren 30+ Promotion | SG Malters/Wolhusen",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31169,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31170,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 43529,
+          "label": "Junioren D-9 c",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 75475,
+          "label": "Junioren D-7",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31171,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31172,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 60357,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 78503,
+          "label": "Junioren E d",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31175,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 31176,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 55770,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 54948,
+          "label": "Junioren F d",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 75473,
+          "label": "Junioren F e",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 77925,
+          "label": "Junioren F f",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 78502,
+          "label": "Junioren F g",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 61816,
+          "label": "Junioren G a",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 61817,
+          "label": "Junioren G b",
+          "orgId": 7,
+          "clubPageId": 367
+        },
+        {
+          "teamId": 61818,
+          "label": "Junioren G c",
+          "orgId": 7,
+          "clubPageId": 367
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": null,
+          "matchNo": 701860,
+          "status": "Spiel findet nicht statt (keine Neuansetzung)",
+          "date": "2026-07-25",
+          "time": "17:45",
+          "home": {
+            "name": "FC Malters",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": 4343927,
+          "matchNo": 704310,
+          "status": null,
+          "date": "2026-07-30",
+          "time": "20:00",
+          "home": {
+            "name": "FC Ruswil III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 6,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 704513,
+          "status": "Spiel findet nicht statt (keine Neuansetzung)",
+          "date": "2026-08-03",
+          "time": "20:15",
+          "home": {
+            "name": "FC Malters a",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": 4346372,
+          "matchNo": 704514,
+          "status": null,
+          "date": "2026-08-16",
+          "time": "15:15",
+          "home": {
+            "name": "FC Malters a",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Gunzwil III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 353,
+            "orgId": 7
+          },
+          "homeGoals": 6,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4328594,
+          "matchNo": 117641,
+          "status": null,
+          "date": "2026-08-23",
+          "time": "13:00",
+          "home": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": false,
+            "clubPageId": 351,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 512493,
+          "status": null,
+          "date": "2026-08-26",
+          "time": "20:00",
+          "home": {
+            "name": "FC Stans",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 345,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117647,
+          "status": null,
+          "date": "2026-08-29",
+          "time": "20:00",
+          "home": {
+            "name": "FC Ruswil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117650,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "17:15",
+          "home": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Reiden b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 371,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117658,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "16:00",
+          "home": {
+            "name": "FC Entlebuch",
+            "tier": null,
+            "own": false,
+            "clubPageId": 385,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117659,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "17:00",
+          "home": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Zell",
+            "tier": null,
+            "own": false,
+            "clubPageId": 384,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117668,
+          "status": null,
+          "date": "2026-10-04",
+          "time": "13:00",
+          "home": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sursee",
+            "tier": null,
+            "own": false,
+            "clubPageId": 380,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117670,
+          "status": null,
+          "date": "2026-10-11",
+          "time": "14:00",
+          "home": {
+            "name": "FC Nottwil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 389,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117677,
+          "status": null,
+          "date": "2026-10-18",
+          "time": "15:00",
+          "home": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Wolhusen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 383,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117681,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "18:00",
+          "home": {
+            "name": "FC Schüpfheim",
+            "tier": null,
+            "own": false,
+            "clubPageId": 377,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117686,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "20:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": false,
+            "clubPageId": 351,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117692,
+          "status": null,
+          "date": "2027-04-17",
+          "time": null,
+          "home": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ruswil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117695,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "19:00",
+          "home": {
+            "name": "SC Reiden b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 371,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117703,
+          "status": null,
+          "date": "2027-05-01",
+          "time": null,
+          "home": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Entlebuch",
+            "tier": null,
+            "own": false,
+            "clubPageId": 385,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117704,
+          "status": null,
+          "date": "2027-05-08",
+          "time": null,
+          "home": {
+            "name": "FC Zell",
+            "tier": null,
+            "own": false,
+            "clubPageId": 384,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117713,
+          "status": null,
+          "date": "2027-05-22",
+          "time": null,
+          "home": {
+            "name": "FC Sursee",
+            "tier": null,
+            "own": false,
+            "clubPageId": 380,
+            "orgId": 4
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117715,
+          "status": null,
+          "date": "2027-05-29",
+          "time": null,
+          "home": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Nottwil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 389,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117722,
+          "status": null,
+          "date": "2027-06-05",
+          "time": null,
+          "home": {
+            "name": "FC Wolhusen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 383,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117726,
+          "status": null,
+          "date": "2027-06-12",
+          "time": null,
+          "home": {
+            "name": "FC Malters a",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Schüpfheim",
+            "tier": null,
+            "own": false,
+            "clubPageId": 377,
             "orgId": 7
           },
           "homeGoals": null,
@@ -22102,8 +22158,34 @@
         "home": 2,
         "away": 0
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 1,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 3,
+          "roleId": 832241,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 30,
+          "stoppage": 0,
+          "minuteRaw": "30'",
+          "label": "Verwarnung Stefan Ruckstuhl (Zell)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1772410,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Verwarnung Marcio Vilela Da Silva (Zell)",
+          "detail": ""
+        }
+      ],
       "lineups": {
         "home": {
           "team": "SC Reiden b",
@@ -22396,7 +22478,12 @@
               "name": "Marcio Vilela Da Silva",
               "captain": false,
               "position": "Mittelfeld defensiv",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "70'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -22406,7 +22493,12 @@
               "name": "Stefan Ruckstuhl",
               "captain": true,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "30'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -22541,6 +22633,627 @@
         }
       }
     },
+    "4328594": {
+      "telegramId": 4328594,
+      "matchNo": 117641,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 2",
+      "date": "2026-08-23",
+      "time": "13:00",
+      "venue": "Oberei, Malters - Hauptspielfeld (1)",
+      "home": {
+        "name": "FC Malters a",
+        "teamId": 31162,
+        "clubId": 2527,
+        "logo": "https://blob.football.ch/logos/Verein/2527.gif"
+      },
+      "away": {
+        "name": "FC Escholzmatt-Marbach",
+        "teamId": 49937,
+        "clubId": 2511,
+        "logo": "https://blob.football.ch/logos/Verein/2511.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "halftime": {
+        "home": 0,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 3,
+          "roleId": 1477404,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 48,
+          "stoppage": 0,
+          "minuteRaw": "48'",
+          "label": "Verwarnung Luis Alejandro Burga Jimenez (Escholzmatt-Marbach)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1061048,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 52,
+          "stoppage": 0,
+          "minuteRaw": "52'",
+          "label": "Tor Escholzmatt-Marbach",
+          "detail": "0:1Torschütze Colin Bieri",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Colin Bieri"
+        },
+        {
+          "eventId": 1,
+          "roleId": 625968,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 57,
+          "stoppage": 0,
+          "minuteRaw": "57'",
+          "label": "Tor Malters",
+          "detail": "1:1Torschütze Daniel Brun",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Daniel Brun"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1477404,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 64,
+          "stoppage": 0,
+          "minuteRaw": "64'",
+          "label": "Tor Escholzmatt-Marbach",
+          "detail": "1:2Torschütze Luis Alejandro Burga Jimenez",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Luis Alejandro Burga Jimenez"
+        },
+        {
+          "eventId": 1,
+          "roleId": 609809,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 68,
+          "stoppage": 0,
+          "minuteRaw": "68'",
+          "label": "Tor Escholzmatt-Marbach",
+          "detail": "1:3Torschütze Oliver Knüsel",
+          "runningScore": {
+            "home": 1,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Oliver Knüsel"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1319599,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 74,
+          "stoppage": 0,
+          "minuteRaw": "74'",
+          "label": "Verwarnung Elias Berhe (Escholzmatt-Marbach)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1117199,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 1,
+          "minuteRaw": "90'+1'",
+          "label": "Tor Escholzmatt-Marbach",
+          "detail": "1:4Torschütze Nico Bucher",
+          "runningScore": {
+            "home": 1,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Nico Bucher"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Malters a",
+          "starters": [
+            {
+              "personId": 659869,
+              "roleId": 712574,
+              "number": 1,
+              "name": "Nicola Di Verde",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1229609,
+              "roleId": 1435275,
+              "number": 11,
+              "name": "Silvan Stöckli",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 921571,
+              "roleId": 1049475,
+              "number": 4,
+              "name": "Timo Wicki",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1150654,
+              "roleId": 1561581,
+              "number": 10,
+              "name": "Bruno Rodrigues",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1271516,
+              "roleId": 1491964,
+              "number": 12,
+              "name": "Nicola Pettinelli",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 955997,
+              "roleId": 1093413,
+              "number": 2,
+              "name": "Dominik Zihlmann",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 783621,
+              "roleId": 876802,
+              "number": 17,
+              "name": "Julian Schumacher",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 998240,
+              "roleId": 1143489,
+              "number": 7,
+              "name": "Noah Stalder",
+              "captain": true,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 954272,
+              "roleId": 1090963,
+              "number": 8,
+              "name": "Janik Burri",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1012553,
+              "roleId": 1162147,
+              "number": 5,
+              "name": "Manuel Wicki",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1479664,
+              "roleId": 1753391,
+              "number": 13,
+              "name": "Jeffrey Weber",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 592783,
+              "roleId": 625968,
+              "number": 18,
+              "name": "Daniel Brun",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "57'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 947677,
+              "roleId": 1081984,
+              "number": 3,
+              "name": "Jonas Stalder",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1045931,
+              "roleId": 1203829,
+              "number": 6,
+              "name": "Joan Fuchs",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 925010,
+              "roleId": 1053824,
+              "number": 14,
+              "name": "Mattia Sorrentino",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1026115,
+              "roleId": 1177931,
+              "number": 15,
+              "name": "Levin Schmid",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1034955,
+              "roleId": 1189765,
+              "number": 9,
+              "name": "Damian Oswald Ocampo",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 405875,
+              "name": "Felix Portmann"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Argjir Shaqiri"
+            },
+            {
+              "name": "Niccolo Giuntini"
+            },
+            {
+              "name": "Tiago De Sousa Martins"
+            },
+            {
+              "name": "Andrin Brunner"
+            },
+            {
+              "name": "Tim Roth"
+            },
+            {
+              "name": "Daniel Walther"
+            },
+            {
+              "name": "Silvan Riedweg"
+            },
+            {
+              "name": "Markus Renggli"
+            },
+            {
+              "name": "Steven Müller"
+            },
+            {
+              "name": "Noah Muff"
+            },
+            {
+              "name": "Homere Mehari"
+            },
+            {
+              "name": "Livio Hess"
+            },
+            {
+              "name": "Adrian Gjergjaj"
+            },
+            {
+              "name": "Noah Furrer"
+            },
+            {
+              "name": "Hugo Miguel De Sousa"
+            },
+            {
+              "name": "Raphael Burri"
+            },
+            {
+              "name": "Luca Burri"
+            },
+            {
+              "name": "Joscha Burri"
+            },
+            {
+              "name": "Marc Albisser"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Escholzmatt-Marbach",
+          "starters": [
+            {
+              "personId": 715275,
+              "roleId": 789395,
+              "number": 20,
+              "name": "Michel Süess",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 966235,
+              "roleId": 1105490,
+              "number": 14,
+              "name": "Matthias Stalder",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 895176,
+              "roleId": 1016862,
+              "number": 4,
+              "name": "Luca Fallegger",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 815895,
+              "roleId": 916856,
+              "number": 12,
+              "name": "Lukas Schmidiger",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1138458,
+              "roleId": 1317157,
+              "number": 8,
+              "name": "Jovin Wittwer",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 767291,
+              "roleId": 856487,
+              "number": 24,
+              "name": "Fabian Portmann",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1149165,
+              "roleId": 1331632,
+              "number": 6,
+              "name": "Rafael Duss",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1378219,
+              "roleId": 1623531,
+              "number": 23,
+              "name": "Artyom Stadelmann",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 977277,
+              "roleId": 1117199,
+              "number": 13,
+              "name": "Nico Bucher",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'+1'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 930573,
+              "roleId": 1061048,
+              "number": 7,
+              "name": "Colin Bieri",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "52'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 913767,
+              "roleId": 1040024,
+              "number": 21,
+              "name": "Mike Bichsel",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 589622,
+              "roleId": 622323,
+              "number": 22,
+              "name": "Luca Rava",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1316082,
+              "roleId": 1548720,
+              "number": 5,
+              "name": "Nils Pfeiffer",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 579049,
+              "roleId": 609809,
+              "number": 10,
+              "name": "Oliver Knüsel",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "68'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 889937,
+              "roleId": 1009868,
+              "number": 19,
+              "name": "Jan Schmid",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1140022,
+              "roleId": 1319599,
+              "number": 9,
+              "name": "Elias Berhe",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "74'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1261075,
+              "roleId": 1477404,
+              "number": 15,
+              "name": "Luis Alejandro Burga Jimenez",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "64'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "48'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 579049,
+              "name": "Oliver Knüsel"
+            },
+            {
+              "personId": 932466,
+              "name": "Robin Vogel"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Lukas Wicki"
+            },
+            {
+              "name": "Silvan Bieri"
+            },
+            {
+              "name": "Cyrill Schnider"
+            },
+            {
+              "name": "Benedikt Schäfer"
+            }
+          ]
+        }
+      }
+    },
     "4328595": {
       "telegramId": 4328595,
       "matchNo": 117642,
@@ -22564,8 +23277,120 @@
         "home": 2,
         "away": 4
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 0,
+        "away": 3
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 649971,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 20,
+          "stoppage": 0,
+          "minuteRaw": "20'",
+          "label": "Tor Schüpfheim",
+          "detail": "0:1Torschütze Miles Jung",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Miles Jung"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1206789,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 26,
+          "stoppage": 0,
+          "minuteRaw": "26'",
+          "label": "Tor Schüpfheim",
+          "detail": "0:2Torschütze Silvan Studer",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Silvan Studer"
+        },
+        {
+          "eventId": 1,
+          "roleId": 696755,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 28,
+          "stoppage": 0,
+          "minuteRaw": "28'",
+          "label": "Tor Schüpfheim",
+          "detail": "0:3Torschütze Nick Bieri",
+          "runningScore": {
+            "home": 0,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Nick Bieri"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1106017,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 49,
+          "stoppage": 0,
+          "minuteRaw": "49'",
+          "label": "Tor Sursee",
+          "detail": "1:3Torschütze Ivan Djordjevic",
+          "runningScore": {
+            "home": 1,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ivan Djordjevic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 531962,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 79,
+          "stoppage": 0,
+          "minuteRaw": "79'",
+          "label": "Tor Schüpfheim",
+          "detail": "1:4Torschütze Tobias Kaufmann",
+          "runningScore": {
+            "home": 1,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Tobias Kaufmann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1009820,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 81,
+          "stoppage": 0,
+          "minuteRaw": "81'",
+          "label": "Tor Sursee",
+          "detail": "2:4Torschütze Valentin Karaqi",
+          "runningScore": {
+            "home": 2,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Valentin Karaqi"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Sursee",
@@ -22637,7 +23462,12 @@
               "name": "Valentin Karaqi",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "81'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -22719,7 +23549,12 @@
               "name": "Ivan Djordjevic",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "49'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -22843,7 +23678,12 @@
               "name": "Miles Jung",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "20'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -22863,7 +23703,12 @@
               "name": "Nick Bieri",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "28'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -22883,7 +23728,12 @@
               "name": "Silvan Studer",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "26'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -22905,7 +23755,12 @@
               "name": "Tobias Kaufmann",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "79'"
+                }
+              ],
               "appeared": true
             },
             {

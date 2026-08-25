@@ -58,7 +58,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13030&ls=25896&sg=70462&a=mrr",
-  "collectedAt": "2026-08-23T09:53:57.139Z",
+  "collectedAt": "2026-08-25T00:27:13.033Z",
   "matches": [
     {
       "telegramId": 4327965,
@@ -76,15 +76,15 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327961,
-      "matchNo": 117009,
+      "telegramId": 4327964,
+      "matchNo": 117012,
       "time": "18:00",
-      "home": "FC Hünenberg I",
-      "away": "FC Brunnen II",
+      "home": "SC Goldau II",
+      "away": "FC Muotathal",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": 3,
-      "awayGoals": 5,
+      "homeGoals": 2,
+      "awayGoals": 2,
       "played": true,
       "note": null,
       "date": "2026-08-22",
@@ -106,15 +106,15 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327964,
-      "matchNo": 117012,
+      "telegramId": 4327961,
+      "matchNo": 117009,
       "time": "18:00",
-      "home": "SC Goldau II",
-      "away": "FC Muotathal",
+      "home": "FC Hünenberg I",
+      "away": "FC Brunnen II",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": 2,
-      "awayGoals": 2,
+      "homeGoals": 3,
+      "awayGoals": 5,
       "played": true,
       "note": null,
       "date": "2026-08-22",
@@ -226,11 +226,11 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327973,
-      "matchNo": 117021,
+      "telegramId": 4327971,
+      "matchNo": 117019,
       "time": "14:00",
-      "home": "SC Goldau II",
-      "away": "FC Ibach II",
+      "home": "SC Steinhausen IV",
+      "away": "FC Brunnen II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -241,11 +241,11 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327971,
-      "matchNo": 117019,
+      "telegramId": 4327973,
+      "matchNo": 117021,
       "time": "14:00",
-      "home": "SC Steinhausen IV",
-      "away": "FC Brunnen II",
+      "home": "SC Goldau II",
+      "away": "FC Ibach II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -391,21 +391,6 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327982,
-      "matchNo": 117030,
-      "time": "20:15",
-      "home": "SC Goldau II",
-      "away": "SC Steinhausen IV",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-09-26",
-      "section": "4. Liga - Gruppe 1"
-    },
-    {
       "telegramId": 4327981,
       "matchNo": 117029,
       "time": "20:15",
@@ -426,6 +411,21 @@
       "time": "20:15",
       "home": "FC Küssnacht a/R II",
       "away": "FC Ibach II",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-09-26",
+      "section": "4. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327982,
+      "matchNo": 117030,
+      "time": "20:15",
+      "home": "SC Goldau II",
+      "away": "SC Steinhausen IV",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -601,21 +601,6 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327997,
-      "matchNo": 117045,
-      "time": "18:00",
-      "home": "FC Hünenberg I",
-      "away": "FC Baar II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-17",
-      "section": "4. Liga - Gruppe 1"
-    },
-    {
       "telegramId": 4327999,
       "matchNo": 117047,
       "time": "18:00",
@@ -631,11 +616,11 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327998,
-      "matchNo": 117046,
-      "time": "19:30",
-      "home": "SC Steinhausen IV",
-      "away": "FC Muotathal",
+      "telegramId": 4327997,
+      "matchNo": 117045,
+      "time": "18:00",
+      "home": "FC Hünenberg I",
+      "away": "FC Baar II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -648,9 +633,24 @@
     {
       "telegramId": 4327996,
       "matchNo": 117044,
-      "time": "20:00",
+      "time": "18:00",
       "home": "FC Brunnen II",
       "away": "FC Ibach II",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-17",
+      "section": "4. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327998,
+      "matchNo": 117046,
+      "time": "19:30",
+      "home": "SC Steinhausen IV",
+      "away": "FC Muotathal",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -841,11 +841,11 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328014,
-      "matchNo": 117062,
+      "telegramId": 4328013,
+      "matchNo": 117061,
       "time": "18:00",
-      "home": "FC Schattdorf",
-      "away": "FC Ibach II",
+      "home": "SC Goldau II",
+      "away": "FC Baar II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -856,11 +856,11 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328013,
-      "matchNo": 117061,
+      "telegramId": 4328014,
+      "matchNo": 117062,
       "time": "18:00",
-      "home": "SC Goldau II",
-      "away": "FC Baar II",
+      "home": "FC Schattdorf",
+      "away": "FC Ibach II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -991,11 +991,11 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328021,
-      "matchNo": 117069,
+      "telegramId": 4328025,
+      "matchNo": 117073,
       "time": "18:00",
-      "home": "FC Muotathal",
-      "away": "FC Brunnen II",
+      "home": "FC Schattdorf",
+      "away": "SC Steinhausen IV",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1021,11 +1021,11 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328025,
-      "matchNo": 117073,
+      "telegramId": 4328021,
+      "matchNo": 117069,
       "time": "18:00",
-      "home": "FC Schattdorf",
-      "away": "SC Steinhausen IV",
+      "home": "FC Muotathal",
+      "away": "FC Brunnen II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1261,11 +1261,11 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328044,
-      "matchNo": 117092,
+      "telegramId": 4328041,
+      "matchNo": 117089,
       "time": null,
-      "home": "FC Küssnacht a/R II",
-      "away": "FC Schattdorf",
+      "home": "FC Ibach II",
+      "away": "FC Brunnen II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1276,11 +1276,11 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328041,
-      "matchNo": 117089,
+      "telegramId": 4328044,
+      "matchNo": 117092,
       "time": null,
-      "home": "FC Ibach II",
-      "away": "FC Brunnen II",
+      "home": "FC Küssnacht a/R II",
+      "away": "FC Schattdorf",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1336,26 +1336,11 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328047,
-      "matchNo": 117095,
+      "telegramId": 4328050,
+      "matchNo": 117098,
       "time": "14:00",
-      "home": "SC Goldau II",
-      "away": "FC Küssnacht a/R II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-06-06",
-      "section": "4. Liga - Gruppe 1"
-    },
-    {
-      "telegramId": 4328048,
-      "matchNo": 117096,
-      "time": "14:00",
-      "home": "FC Schattdorf",
-      "away": "FC Muotathal",
+      "home": "FC Hünenberg I",
+      "away": "FC Ibach II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1381,11 +1366,26 @@
       "section": "4. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328050,
-      "matchNo": 117098,
+      "telegramId": 4328048,
+      "matchNo": 117096,
       "time": "14:00",
-      "home": "FC Hünenberg I",
-      "away": "FC Ibach II",
+      "home": "FC Schattdorf",
+      "away": "FC Muotathal",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-06-06",
+      "section": "4. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4328047,
+      "matchNo": 117095,
+      "time": "14:00",
+      "home": "SC Goldau II",
+      "away": "FC Küssnacht a/R II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2962,9 +2962,19 @@
   "rankingNote": null,
   "officialScorers": [
     {
+      "goals": 4,
+      "name": "Bucheli Sven",
+      "club": "FC Brunnen"
+    },
+    {
       "goals": 2,
       "name": "Epp Kiano",
       "club": "FC Altdorf"
+    },
+    {
+      "goals": 2,
+      "name": "Huber Fabio",
+      "club": "SC Goldau"
     },
     {
       "goals": 1,
@@ -2978,13 +2988,33 @@
     },
     {
       "goals": 1,
+      "name": "Gamma Mike",
+      "club": "FC Schattdorf"
+    },
+    {
+      "goals": 1,
       "name": "Gisler Matteo",
       "club": "FC Küssnacht a/R"
     },
     {
       "goals": 1,
+      "name": "Hediger Marc",
+      "club": "FC Muotathal"
+    },
+    {
+      "goals": 1,
+      "name": "Heinzer Finn",
+      "club": "FC Muotathal"
+    },
+    {
+      "goals": 1,
       "name": "Müller Jannis",
       "club": "SC Steinhausen"
+    },
+    {
+      "goals": 1,
+      "name": "Popovic Luka",
+      "club": "FC Brunnen"
     },
     {
       "goals": 1,
@@ -2995,6 +3025,21 @@
       "goals": 1,
       "name": "Rast Noé",
       "club": "FC Küssnacht a/R"
+    },
+    {
+      "goals": 1,
+      "name": "Stuber Philipp",
+      "club": "FC Hünenberg"
+    },
+    {
+      "goals": 1,
+      "name": "Tica Kristijan",
+      "club": "FC Hünenberg"
+    },
+    {
+      "goals": 1,
+      "name": "Valadares Alessandro Manuel",
+      "club": "FC Hünenberg"
     }
   ],
   "dossiers": [
@@ -3208,7 +3253,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327961,
           "matchNo": 117009,
           "status": null,
           "date": "2026-08-22",
@@ -3380,7 +3425,7 @@
           "matchNo": 117044,
           "status": null,
           "date": "2026-10-17",
-          "time": "20:00",
+          "time": "18:00",
           "home": {
             "name": "FC Brunnen II",
             "tier": null,
@@ -4662,7 +4707,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327963,
           "matchNo": 117011,
           "status": null,
           "date": "2026-08-22",
@@ -5299,7 +5344,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327964,
           "matchNo": 117012,
           "status": null,
           "date": "2026-08-22",
@@ -5972,7 +6017,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327964,
           "matchNo": 117012,
           "status": null,
           "date": "2026-08-22",
@@ -6841,7 +6886,7 @@
           "matchNo": 117044,
           "status": null,
           "date": "2026-10-17",
-          "time": "20:00",
+          "time": "18:00",
           "home": {
             "name": "FC Brunnen II",
             "tier": null,
@@ -8183,7 +8228,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327963,
           "matchNo": 117011,
           "status": null,
           "date": "2026-08-22",
@@ -8934,7 +8979,7 @@
           "played": false
         },
         {
-          "telegramId": null,
+          "telegramId": 4327961,
           "matchNo": 117009,
           "status": null,
           "date": "2026-08-22",
@@ -33202,8 +33247,284 @@
         "home": 3,
         "away": 5
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 1,
+        "away": 3
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 832282,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 4,
+          "stoppage": 0,
+          "minuteRaw": "4'",
+          "label": "Tor Hünenberg",
+          "detail": "1:0Torschütze Kristijan Tica",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Kristijan Tica"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1200259,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 20,
+          "stoppage": 0,
+          "minuteRaw": "20'",
+          "label": "Tor Brunnen",
+          "detail": "1:1Torschütze Sven Bucheli",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Sven Bucheli"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1200259,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 30,
+          "stoppage": 0,
+          "minuteRaw": "30'",
+          "label": "Tor Brunnen",
+          "detail": "1:2Torschütze Sven Bucheli",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Sven Bucheli"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1200259,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 43,
+          "stoppage": 0,
+          "minuteRaw": "43'",
+          "label": "Tor Brunnen",
+          "detail": "1:3Torschütze Sven Bucheli",
+          "runningScore": {
+            "home": 1,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Sven Bucheli"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1018333,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 46,
+          "stoppage": 0,
+          "minuteRaw": "46'",
+          "label": "Aus-/Einwechslung Hünenberg",
+          "detail": "Aurel Baumann ersetzt durch Selim Issa",
+          "off": "Aurel Baumann",
+          "on": "Selim Issa"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1200259,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 50,
+          "stoppage": 0,
+          "minuteRaw": "50'",
+          "label": "Tor Brunnen",
+          "detail": "1:4Torschütze Sven Bucheli",
+          "runningScore": {
+            "home": 1,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Sven Bucheli"
+        },
+        {
+          "eventId": 1,
+          "roleId": 981695,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 51,
+          "stoppage": 0,
+          "minuteRaw": "51'",
+          "label": "Tor Hünenberg",
+          "detail": "2:4Torschütze Alessandro Manuel Valadares",
+          "runningScore": {
+            "home": 2,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Alessandro Manuel Valadares"
+        },
+        {
+          "eventId": 1,
+          "roleId": 617784,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 52,
+          "stoppage": 0,
+          "minuteRaw": "52'",
+          "label": "Tor Hünenberg",
+          "detail": "3:4Torschütze Philipp Stuber",
+          "runningScore": {
+            "home": 3,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Philipp Stuber"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1143226,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 55,
+          "stoppage": 0,
+          "minuteRaw": "55'",
+          "label": "Aus-/Einwechslung Brunnen",
+          "detail": "Matteo Thöny ersetzt durch Mirco Camenzind",
+          "off": "Matteo Thöny",
+          "on": "Mirco Camenzind"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1015761,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 55,
+          "stoppage": 0,
+          "minuteRaw": "55'",
+          "label": "Aus-/Einwechslung Brunnen",
+          "detail": "Benjamin Robin Calder ersetzt durch Dimitri Mühlebach",
+          "off": "Benjamin Robin Calder",
+          "on": "Dimitri Mühlebach"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1009943,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 57,
+          "stoppage": 0,
+          "minuteRaw": "57'",
+          "label": "Aus-/Einwechslung Hünenberg",
+          "detail": "Elmir Softic ersetzt durch Denis Sabanovic",
+          "off": "Elmir Softic",
+          "on": "Denis Sabanovic"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1108545,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 62,
+          "stoppage": 0,
+          "minuteRaw": "62'",
+          "label": "Aus-/Einwechslung Brunnen",
+          "detail": "Sven Räber ersetzt durch Tiago Couto Costeira",
+          "off": "Sven Räber",
+          "on": "Tiago Couto Costeira"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1274660,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 65,
+          "stoppage": 0,
+          "minuteRaw": "65'",
+          "label": "Aus-/Einwechslung Hünenberg",
+          "detail": "Filmon Samsom ersetzt durch Hanibal Yosef",
+          "off": "Filmon Samsom",
+          "on": "Hanibal Yosef"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1402973,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 80,
+          "stoppage": 0,
+          "minuteRaw": "80'",
+          "label": "Aus-/Einwechslung Hünenberg",
+          "detail": "Miguel Ribeiro ersetzt durch Zeno Kennel",
+          "off": "Miguel Ribeiro",
+          "on": "Zeno Kennel"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1394538,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 80,
+          "stoppage": 0,
+          "minuteRaw": "80'",
+          "label": "Aus-/Einwechslung Hünenberg",
+          "detail": "Dario Burkhardt ersetzt durch Fabian Wissmann",
+          "off": "Dario Burkhardt",
+          "on": "Fabian Wissmann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1093994,
+          "type": "goal",
+          "icon": "tor_em.gif",
+          "minute": 82,
+          "stoppage": 0,
+          "minuteRaw": "82'",
+          "label": "Tor Brunnen",
+          "detail": "3:5Torschütze Luka Popovic (Penalty)",
+          "runningScore": {
+            "home": 3,
+            "away": 5
+          },
+          "penalty": true,
+          "ownGoal": false,
+          "scorer": "Luka Popovic"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1133804,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 82,
+          "stoppage": 0,
+          "minuteRaw": "82'",
+          "label": "Verwarnung Danijel Ivanovic (Hünenberg)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1143147,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 83,
+          "stoppage": 0,
+          "minuteRaw": "83'",
+          "label": "Aus-/Einwechslung Brunnen",
+          "detail": "Neal Schmid ersetzt durch Elsan Zeneli",
+          "off": "Neal Schmid",
+          "on": "Elsan Zeneli"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Hünenberg I",
@@ -33225,7 +33546,12 @@
               "name": "Elmir Softic",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "57'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33245,7 +33571,12 @@
               "name": "Danijel Ivanovic",
               "captain": false,
               "position": "Innenverteidigung links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "82'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33265,7 +33596,12 @@
               "name": "Philipp Stuber",
               "captain": false,
               "position": "Mittelfeld rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "52'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33275,7 +33611,12 @@
               "name": "Dario Burkhardt",
               "captain": true,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "80'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33285,7 +33626,12 @@
               "name": "Filmon Samsom",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "65'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33295,7 +33641,12 @@
               "name": "Miguel Ribeiro",
               "captain": false,
               "position": "Mittelfeld linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "80'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33305,7 +33656,12 @@
               "name": "Alessandro Manuel Valadares",
               "captain": false,
               "position": "Hängende Spitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "51'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33315,7 +33671,12 @@
               "name": "Kristijan Tica",
               "captain": false,
               "position": "Mittelsturm",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "4'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -33327,7 +33688,12 @@
               "name": "Denis Sabanovic",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "57'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33347,7 +33713,12 @@
               "name": "Aurel Baumann",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "46'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33357,7 +33728,12 @@
               "name": "Fabian Wissmann",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "80'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33367,7 +33743,12 @@
               "name": "Selim Issa",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "46'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33387,7 +33768,12 @@
               "name": "Hanibal Yosef",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "65'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -33464,7 +33850,12 @@
               "name": "Matteo Thöny",
               "captain": false,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "55'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33484,7 +33875,12 @@
               "name": "Luka Popovic",
               "captain": false,
               "position": "Verteidigung linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor_em.gif",
+                  "minute": "82'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33494,7 +33890,12 @@
               "name": "Neal Schmid",
               "captain": false,
               "position": "Mittelfeld rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "83'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33524,7 +33925,12 @@
               "name": "Benjamin Robin Calder",
               "captain": false,
               "position": "Mittelfeld linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "55'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33534,7 +33940,24 @@
               "name": "Sven Bucheli",
               "captain": true,
               "position": "Hängende Spitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "50'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "43'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "30'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "20'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33544,7 +33967,12 @@
               "name": "Sven Räber",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "62'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -33566,7 +33994,12 @@
               "name": "Mirco Camenzind",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "55'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33576,7 +34009,12 @@
               "name": "Dimitri Mühlebach",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "55'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33586,7 +34024,12 @@
               "name": "Tiago Couto Costeira",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "62'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -33596,7 +34039,12 @@
               "name": "Elsan Zeneli",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "83'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34215,8 +34663,41 @@
         "home": 1,
         "away": 0
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 1,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 3,
+          "roleId": 1006960,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 53,
+          "stoppage": 0,
+          "minuteRaw": "53'",
+          "label": "Verwarnung Henry Kempf (Schattdorf)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 938525,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 73,
+          "stoppage": 0,
+          "minuteRaw": "73'",
+          "label": "Tor Schattdorf",
+          "detail": "1:0Torschütze Mike Gamma",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Mike Gamma"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Schattdorf",
@@ -34298,7 +34779,12 @@
               "name": "Henry Kempf",
               "captain": false,
               "position": "Hängende Spitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "53'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34340,7 +34826,12 @@
               "name": "Mike Gamma",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "73'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34692,8 +35183,213 @@
         "home": 2,
         "away": 2
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 1,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1266947,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 9,
+          "stoppage": 0,
+          "minuteRaw": "9'",
+          "label": "Tor Muotathal",
+          "detail": "0:1Torschütze Finn Heinzer",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Finn Heinzer"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1278563,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 27,
+          "stoppage": 0,
+          "minuteRaw": "27'",
+          "label": "Verwarnung Eron Destani (Goldau)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1195022,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 41,
+          "stoppage": 0,
+          "minuteRaw": "41'",
+          "label": "Verwarnung Ramazan Ege Kaplan (Goldau)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1146301,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 41,
+          "stoppage": 0,
+          "minuteRaw": "41'",
+          "label": "Verwarnung Noah Föhn (Muotathal)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1191159,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 43,
+          "stoppage": 0,
+          "minuteRaw": "43'",
+          "label": "Tor Goldau",
+          "detail": "1:1Torschütze Fabio Huber",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Fabio Huber"
+        },
+        {
+          "eventId": 3,
+          "roleId": 938536,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 50,
+          "stoppage": 0,
+          "minuteRaw": "50'",
+          "label": "Verwarnung Enis Etemi (Goldau)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1195037,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 62,
+          "stoppage": 0,
+          "minuteRaw": "62'",
+          "label": "Tor Muotathal",
+          "detail": "1:2Torschütze Marc Hediger",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marc Hediger"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1322346,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 66,
+          "stoppage": 0,
+          "minuteRaw": "66'",
+          "label": "Aus-/Einwechslung Muotathal",
+          "detail": "Fabian Annen ersetzt durch Erik Imhof",
+          "off": "Fabian Annen",
+          "on": "Erik Imhof"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1357547,
+          "type": "yellow",
+          "icon": "gelbbank.jpg",
+          "minute": 68,
+          "stoppage": 0,
+          "minuteRaw": "68'",
+          "label": "Verwarnung Isuf Krasniqi (Goldau)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1322343,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 73,
+          "stoppage": 0,
+          "minuteRaw": "73'",
+          "label": "Aus-/Einwechslung Muotathal",
+          "detail": "Thomas Schelbert ersetzt durch Morris Schmidig",
+          "off": "Thomas Schelbert",
+          "on": "Morris Schmidig"
+        },
+        {
+          "eventId": 3,
+          "roleId": 548263,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 77,
+          "stoppage": 0,
+          "minuteRaw": "77'",
+          "label": "Verwarnung Baris Yilmaz (Goldau)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1322351,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Aus-/Einwechslung Muotathal",
+          "detail": "Noah Föhn ersetzt durch Marc Heinzer",
+          "off": "Noah Föhn",
+          "on": "Marc Heinzer"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1191159,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 84,
+          "stoppage": 0,
+          "minuteRaw": "84'",
+          "label": "Tor Goldau",
+          "detail": "2:2Torschütze Fabio Huber",
+          "runningScore": {
+            "home": 2,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Fabio Huber"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1502387,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 88,
+          "stoppage": 0,
+          "minuteRaw": "88'",
+          "label": "Aus-/Einwechslung Muotathal",
+          "detail": "Andrin Bürgler ersetzt durch Paul Betschart",
+          "off": "Andrin Bürgler",
+          "on": "Paul Betschart"
+        },
+        {
+          "eventId": 3,
+          "roleId": 763748,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 3,
+          "minuteRaw": "90'+3'",
+          "label": "Verwarnung Sergio Gwerder (Muotathal)",
+          "detail": ""
+        }
+      ],
       "lineups": {
         "home": {
           "team": "SC Goldau II",
@@ -34715,7 +35411,12 @@
               "name": "Ramazan Ege Kaplan",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "41'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34745,7 +35446,12 @@
               "name": "Enis Etemi",
               "captain": false,
               "position": "Verteidigung linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "50'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34765,7 +35471,12 @@
               "name": "Baris Yilmaz",
               "captain": false,
               "position": "Mittelfeld defensiv links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "77'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34775,7 +35486,16 @@
               "name": "Fabio Huber",
               "captain": false,
               "position": "Mittelfeld rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "84'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "43'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34795,7 +35515,12 @@
               "name": "Eron Destani",
               "captain": false,
               "position": "Mittelfeld linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "27'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34879,7 +35604,12 @@
               "name": "Fabian Annen",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "66'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34889,7 +35619,12 @@
               "name": "Sergio Gwerder",
               "captain": true,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+3'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34899,7 +35634,12 @@
               "name": "Marc Hediger",
               "captain": false,
               "position": "Innenverteidigung links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "62'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34929,7 +35669,16 @@
               "name": "Noah Föhn",
               "captain": false,
               "position": "Mittelfeld rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "78'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "41'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34949,7 +35698,12 @@
               "name": "Andrin Bürgler",
               "captain": false,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "88'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34959,7 +35713,12 @@
               "name": "Finn Heinzer",
               "captain": false,
               "position": "Mittelsturm",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "9'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34969,7 +35728,12 @@
               "name": "Thomas Schelbert",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "73'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -34981,7 +35745,12 @@
               "name": "Marc Heinzer",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "78'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -34991,7 +35760,12 @@
               "name": "Paul Betschart",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "88'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -35001,7 +35775,12 @@
               "name": "Erik Imhof",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "66'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -35011,7 +35790,12 @@
               "name": "Morris Schmidig",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "73'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -35022,7 +35806,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             }
           ],
           "coaches": [

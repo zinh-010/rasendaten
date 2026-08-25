@@ -58,7 +58,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13030&ls=25896&sg=70467&a=mrr",
-  "collectedAt": "2026-08-23T09:56:11.920Z",
+  "collectedAt": "2026-08-25T00:29:45.107Z",
   "matches": [
     {
       "telegramId": 4328411,
@@ -391,6 +391,21 @@
       "section": "4. Liga - Gruppe 6"
     },
     {
+      "telegramId": 4328433,
+      "matchNo": 117481,
+      "time": "20:15",
+      "home": "FC Triengen",
+      "away": "SC Reiden a",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-09-25",
+      "section": "4. Liga - Gruppe 6"
+    },
+    {
       "telegramId": 4328432,
       "matchNo": 117480,
       "time": "20:15",
@@ -403,21 +418,6 @@
       "played": false,
       "note": null,
       "date": "2026-09-25",
-      "section": "4. Liga - Gruppe 6"
-    },
-    {
-      "telegramId": 4328433,
-      "matchNo": 117481,
-      "time": null,
-      "home": "FC Triengen",
-      "away": "SC Reiden a",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-09-27",
       "section": "4. Liga - Gruppe 6"
     },
     {
@@ -5371,8 +5371,8 @@
           "telegramId": null,
           "matchNo": 117481,
           "status": null,
-          "date": "2026-09-27",
-          "time": null,
+          "date": "2026-09-25",
+          "time": "20:15",
           "home": {
             "name": "FC Triengen",
             "tier": null,
@@ -6080,8 +6080,8 @@
           "telegramId": null,
           "matchNo": 117481,
           "status": null,
-          "date": "2026-09-27",
-          "time": null,
+          "date": "2026-09-25",
+          "time": "20:15",
           "home": {
             "name": "FC Triengen",
             "tier": null,

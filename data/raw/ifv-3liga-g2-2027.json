@@ -37,7 +37,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13029&ls=25895&sg=70460&a=mrr",
-  "collectedAt": "2026-08-23T09:52:54.692Z",
+  "collectedAt": "2026-08-25T00:26:16.944Z",
   "matches": [
     {
       "telegramId": 4327702,
@@ -78,7 +78,7 @@
       "homeTier": null,
       "awayTier": null,
       "homeGoals": 3,
-      "awayGoals": 1,
+      "awayGoals": 0,
       "played": true,
       "note": null,
       "date": "2026-08-22",
@@ -355,11 +355,11 @@
       "section": "3. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4327716,
-      "matchNo": 116764,
+      "telegramId": 4327719,
+      "matchNo": 116767,
       "time": "16:00",
-      "home": "SC Emmen II",
-      "away": "FC Littau",
+      "home": "Team Sarneraatal a",
+      "away": "FC Hochdorf",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -370,11 +370,11 @@
       "section": "3. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4327719,
-      "matchNo": 116767,
+      "telegramId": 4327716,
+      "matchNo": 116764,
       "time": "16:00",
-      "home": "Team Sarneraatal a",
-      "away": "FC Hochdorf",
+      "home": "SC Emmen II",
+      "away": "FC Littau",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -415,11 +415,11 @@
       "section": "3. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4327722,
-      "matchNo": 116770,
+      "telegramId": 4327726,
+      "matchNo": 116774,
       "time": "18:00",
-      "home": "FC Hochdorf",
-      "away": "SC Kriens II",
+      "home": "FC Horw",
+      "away": "SC Emmen II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -445,11 +445,11 @@
       "section": "3. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4327726,
-      "matchNo": 116774,
+      "telegramId": 4327722,
+      "matchNo": 116770,
       "time": "18:00",
-      "home": "FC Horw",
-      "away": "SC Emmen II",
+      "home": "FC Hochdorf",
+      "away": "SC Kriens II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2165,8 +2165,8 @@
       "losses": 0,
       "bonus": "(0)",
       "goalsFor": 3,
-      "goalsAgainst": 1,
-      "goalDiff": 2,
+      "goalsAgainst": 0,
+      "goalDiff": 3,
       "points": 3,
       "remark": null,
       "lineBelow": true,
@@ -3604,241 +3604,6 @@
     },
     {
       "rank": 10,
-      "team": "SC Emmen II",
-      "withdrawn": false,
-      "clubPageId": 349,
-      "played": 1,
-      "wins": 0,
-      "draws": 0,
-      "losses": 1,
-      "bonus": "(0)",
-      "goalsFor": 1,
-      "goalsAgainst": 3,
-      "goalDiff": -2,
-      "points": 0,
-      "remark": null,
-      "lineBelow": true,
-      "_clubTeams": [
-        {
-          "teamId": 30879,
-          "label": "2. Liga interregional",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30876,
-          "label": "3. Liga II",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 54097,
-          "label": "Youth League A | A-Futuro",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30886,
-          "label": "Youth League C | C-Futuro 1",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30875,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30884,
-          "label": "Junioren B 2. Stärkeklasse | B-Futuro 1",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30885,
-          "label": "Junioren B 3. Stärkeklasse | B-Futuro 2",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76681,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 51435,
-          "label": "Junioren C 2. Stärkeklasse | C-Futuro 2",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 54107,
-          "label": "Junioren C 3. Stärkeklasse C3",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30880,
-          "label": "Senioren 30+ Meister",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30882,
-          "label": "Senioren 40+ Promotion",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76667,
-          "label": "Junioren D-9 | a Next Futuro",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76668,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76669,
-          "label": "Junioren D-9 c",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76670,
-          "label": "Junioren D-9 d",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76671,
-          "label": "Junioren D-9 e",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76682,
-          "label": "Juniorinnen FF-14 (9v9) | FF14 a",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 78612,
-          "label": "Junioren D-7 f",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 78613,
-          "label": "Junioren D-7 g",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76677,
-          "label": "Junioren D-7 h",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 70812,
-          "label": "Junioren D-7 i",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 79196,
-          "label": "Juniorinnen FF-14 (7v7)",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 63213,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30895,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30896,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 62548,
-          "label": "Junioren E d",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 60397,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 60398,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 61590,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 61591,
-          "label": "Junioren F d",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 63214,
-          "label": "Junioren F e",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 63215,
-          "label": "Junioren F f",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30898,
-          "label": "Junioren F g",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30899,
-          "label": "Junioren F h",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 42201,
-          "label": "Junioren F i",
-          "orgId": 7,
-          "clubPageId": 349
-        }
-      ]
-    },
-    {
-      "rank": 11,
       "team": "SC Kriens II",
       "withdrawn": false,
       "clubPageId": 359,
@@ -3852,7 +3617,7 @@
       "goalDiff": -2,
       "points": 0,
       "remark": null,
-      "lineBelow": false,
+      "lineBelow": true,
       "_clubTeams": [
         {
           "teamId": 31031,
@@ -4121,7 +3886,7 @@
       ]
     },
     {
-      "rank": 12,
+      "rank": 11,
       "team": "Luzerner SC I",
       "withdrawn": false,
       "clubPageId": 364,
@@ -4234,14 +3999,284 @@
           "clubPageId": 364
         }
       ]
+    },
+    {
+      "rank": 12,
+      "team": "SC Emmen II",
+      "withdrawn": false,
+      "clubPageId": 349,
+      "played": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "bonus": "(0)",
+      "goalsFor": 0,
+      "goalsAgainst": 3,
+      "goalDiff": -3,
+      "points": 0,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 30879,
+          "label": "2. Liga interregional",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30876,
+          "label": "3. Liga II",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 54097,
+          "label": "Youth League A | A-Futuro",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30886,
+          "label": "Youth League C | C-Futuro 1",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30875,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30884,
+          "label": "Junioren B 2. Stärkeklasse | B-Futuro 1",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30885,
+          "label": "Junioren B 3. Stärkeklasse | B-Futuro 2",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76681,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 51435,
+          "label": "Junioren C 2. Stärkeklasse | C-Futuro 2",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 54107,
+          "label": "Junioren C 3. Stärkeklasse C3",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30880,
+          "label": "Senioren 30+ Meister",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30882,
+          "label": "Senioren 40+ Promotion",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76667,
+          "label": "Junioren D-9 | a Next Futuro",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76668,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76669,
+          "label": "Junioren D-9 c",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76670,
+          "label": "Junioren D-9 d",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76671,
+          "label": "Junioren D-9 e",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76682,
+          "label": "Juniorinnen FF-14 (9v9) | FF14 a",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 78612,
+          "label": "Junioren D-7 f",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 78613,
+          "label": "Junioren D-7 g",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76677,
+          "label": "Junioren D-7 h",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 70812,
+          "label": "Junioren D-7 i",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 79196,
+          "label": "Juniorinnen FF-14 (7v7)",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 63213,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30895,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30896,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 62548,
+          "label": "Junioren E d",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 60397,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 60398,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 61590,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 61591,
+          "label": "Junioren F d",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 63214,
+          "label": "Junioren F e",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 63215,
+          "label": "Junioren F f",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30898,
+          "label": "Junioren F g",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30899,
+          "label": "Junioren F h",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 42201,
+          "label": "Junioren F i",
+          "orgId": 7,
+          "clubPageId": 349
+        }
+      ]
     }
   ],
   "rankingNote": null,
   "officialScorers": [
     {
+      "goals": 2,
+      "name": "Müller Raphael",
+      "club": "SC Obergeissenstein"
+    },
+    {
+      "goals": 2,
+      "name": "Zharku Rinor",
+      "club": "FC Südstern"
+    },
+    {
+      "goals": 1,
+      "name": "Aebischer James",
+      "club": "FC Hochdorf"
+    },
+    {
       "goals": 1,
       "name": "Baumeler Niclas",
       "club": "FC Malters"
+    },
+    {
+      "goals": 1,
+      "name": "Bösch Joshua",
+      "club": "SC Emmen"
+    },
+    {
+      "goals": 1,
+      "name": "Di Ponzio Nevio",
+      "club": "SC Obergeissenstein"
+    },
+    {
+      "goals": 1,
+      "name": "Hamoush Kahlouni Badr",
+      "club": "Luzerner SC"
+    },
+    {
+      "goals": 1,
+      "name": "Ibisi Jusuf",
+      "club": "FC Sarnen"
     },
     {
       "goals": 1,
@@ -4260,8 +4295,23 @@
     },
     {
       "goals": 1,
+      "name": "Saman Sarbaz",
+      "club": "FC Hochdorf"
+    },
+    {
+      "goals": 1,
+      "name": "Sigrist Björn",
+      "club": "SC Obergeissenstein"
+    },
+    {
+      "goals": 1,
       "name": "Widmer Janick",
       "club": "FC Malters"
+    },
+    {
+      "goals": 1,
+      "name": "Zec Edi",
+      "club": "FC Hochdorf"
     }
   ],
   "dossiers": [
@@ -4463,7 +4513,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327699,
           "matchNo": 116747,
           "status": null,
           "date": "2026-08-22",
@@ -5412,9 +5462,9 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327700,
           "matchNo": 116748,
-          "status": null,
+          "status": "Forfait",
           "date": "2026-08-22",
           "time": "18:00",
           "home": {
@@ -5432,7 +5482,7 @@
             "orgId": 4
           },
           "homeGoals": 3,
-          "awayGoals": 1,
+          "awayGoals": 0,
           "played": true
         },
         {
@@ -7046,7 +7096,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327697,
           "matchNo": 116745,
           "status": null,
           "date": "2026-08-22",
@@ -11407,7 +11457,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327697,
           "matchNo": 116745,
           "status": null,
           "date": "2026-08-22",
@@ -11929,907 +11979,6 @@
             "own": false,
             "clubPageId": 343,
             "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "SC Emmen II",
-      "clubPageId": 349,
-      "orgId": 7,
-      "teamId": 30876,
-      "teamLabel": "3. Liga II",
-      "clubNumber": 2509,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2509.gif",
-      "clubTeams": [
-        {
-          "teamId": 30879,
-          "label": "2. Liga interregional",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30876,
-          "label": "3. Liga II",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 54097,
-          "label": "Youth League A | A-Futuro",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30886,
-          "label": "Youth League C | C-Futuro 1",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30875,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30884,
-          "label": "Junioren B 2. Stärkeklasse | B-Futuro 1",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30885,
-          "label": "Junioren B 3. Stärkeklasse | B-Futuro 2",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76681,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 51435,
-          "label": "Junioren C 2. Stärkeklasse | C-Futuro 2",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 54107,
-          "label": "Junioren C 3. Stärkeklasse C3",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30880,
-          "label": "Senioren 30+ Meister",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30882,
-          "label": "Senioren 40+ Promotion",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76667,
-          "label": "Junioren D-9 | a Next Futuro",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76668,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76669,
-          "label": "Junioren D-9 c",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76670,
-          "label": "Junioren D-9 d",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76671,
-          "label": "Junioren D-9 e",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76682,
-          "label": "Juniorinnen FF-14 (9v9) | FF14 a",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 78612,
-          "label": "Junioren D-7 f",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 78613,
-          "label": "Junioren D-7 g",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 76677,
-          "label": "Junioren D-7 h",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 70812,
-          "label": "Junioren D-7 i",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 79196,
-          "label": "Juniorinnen FF-14 (7v7)",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 63213,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30895,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30896,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 62548,
-          "label": "Junioren E d",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 60397,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 60398,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 61590,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 61591,
-          "label": "Junioren F d",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 63214,
-          "label": "Junioren F e",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 63215,
-          "label": "Junioren F f",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30898,
-          "label": "Junioren F g",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 30899,
-          "label": "Junioren F h",
-          "orgId": 7,
-          "clubPageId": 349
-        },
-        {
-          "teamId": 42201,
-          "label": "Junioren F i",
-          "orgId": 7,
-          "clubPageId": 349
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4305873,
-          "matchNo": 700445,
-          "status": null,
-          "date": "2026-07-24",
-          "time": "20:00",
-          "home": {
-            "name": "SC Buochs II",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 343,
-            "orgId": 3
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": 3,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": 4310025,
-          "matchNo": 702684,
-          "status": null,
-          "date": "2026-07-31",
-          "time": "20:00",
-          "home": {
-            "name": "FC Rotkreuz II",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 396,
-            "orgId": 4
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": 3,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 2,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4305814,
-          "matchNo": 700406,
-          "status": null,
-          "date": "2026-08-04",
-          "time": "20:00",
-          "home": {
-            "name": "FC Meggen I",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": 3,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 4,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4352315,
-          "matchNo": 704881,
-          "status": null,
-          "date": "2026-08-07",
-          "time": "20:00",
-          "home": {
-            "name": "FC Entlebuch",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 385,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": 3,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 2,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4308653,
-          "matchNo": 701709,
-          "status": null,
-          "date": "2026-08-11",
-          "time": "19:30",
-          "home": {
-            "name": "SC Steinhausen",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": 3,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 7,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": 4401936,
-          "matchNo": 707536,
-          "status": null,
-          "date": "2026-08-18",
-          "time": "20:30",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": 3,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Obergeissenstein",
-            "tier": 2,
-            "own": false,
-            "clubPageId": 365,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 5,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116748,
-          "status": null,
-          "date": "2026-08-22",
-          "time": "18:00",
-          "home": {
-            "name": "FC Hochdorf",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116753,
-          "status": null,
-          "date": "2026-08-30",
-          "time": "16:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Sursee",
-            "tier": null,
-            "own": false,
-            "clubPageId": 380,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116761,
-          "status": null,
-          "date": "2026-09-03",
-          "time": "20:00",
-          "home": {
-            "name": "FC Malters",
-            "tier": null,
-            "own": false,
-            "clubPageId": 367,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116764,
-          "status": null,
-          "date": "2026-09-13",
-          "time": "16:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Littau",
-            "tier": null,
-            "own": false,
-            "clubPageId": 361,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116774,
-          "status": null,
-          "date": "2026-09-19",
-          "time": "18:00",
-          "home": {
-            "name": "FC Horw",
-            "tier": null,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116775,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "FC Südstern",
-            "tier": null,
-            "own": false,
-            "clubPageId": 366,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116786,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "18:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Luzerner SC I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 364,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116788,
-          "status": null,
-          "date": "2026-10-11",
-          "time": "16:00",
-          "home": {
-            "name": "SC Buochs II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 343,
-            "orgId": 3
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116797,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "18:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Team Sarneraatal a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 339,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116801,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "17:00",
-          "home": {
-            "name": "SC Kriens II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 359,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116808,
-          "status": null,
-          "date": "2026-10-31",
-          "time": "19:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Obergeissenstein II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 365,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116814,
-          "status": null,
-          "date": "2027-03-13",
-          "time": "18:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hochdorf",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116819,
-          "status": null,
-          "date": "2027-03-20",
-          "time": "19:00",
-          "home": {
-            "name": "FC Sursee",
-            "tier": null,
-            "own": false,
-            "clubPageId": 380,
-            "orgId": 4
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116827,
-          "status": null,
-          "date": "2027-04-03",
-          "time": "18:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Malters",
-            "tier": null,
-            "own": false,
-            "clubPageId": 367,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116830,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "18:00",
-          "home": {
-            "name": "FC Littau",
-            "tier": null,
-            "own": false,
-            "clubPageId": 361,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116840,
-          "status": null,
-          "date": "2027-04-17",
-          "time": "18:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Horw",
-            "tier": null,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116841,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "18:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Südstern",
-            "tier": null,
-            "own": false,
-            "clubPageId": 366,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116852,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "18:00",
-          "home": {
-            "name": "Luzerner SC I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 364,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116854,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "18:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Buochs II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 343,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116863,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "18:00",
-          "home": {
-            "name": "Team Sarneraatal a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 339,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116867,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "18:00",
-          "home": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Kriens II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 359,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 116874,
-          "status": null,
-          "date": "2027-06-05",
-          "time": "18:00",
-          "home": {
-            "name": "SC Obergeissenstein II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 365,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Emmen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -14038,7 +13187,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327699,
           "matchNo": 116747,
           "status": null,
           "date": "2026-08-22",
@@ -14580,6 +13729,907 @@
           },
           "away": {
             "name": "Luzerner SC I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "SC Emmen II",
+      "clubPageId": 349,
+      "orgId": 7,
+      "teamId": 30876,
+      "teamLabel": "3. Liga II",
+      "clubNumber": 2509,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2509.gif",
+      "clubTeams": [
+        {
+          "teamId": 30879,
+          "label": "2. Liga interregional",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30876,
+          "label": "3. Liga II",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 54097,
+          "label": "Youth League A | A-Futuro",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30886,
+          "label": "Youth League C | C-Futuro 1",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30875,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30884,
+          "label": "Junioren B 2. Stärkeklasse | B-Futuro 1",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30885,
+          "label": "Junioren B 3. Stärkeklasse | B-Futuro 2",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76681,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 51435,
+          "label": "Junioren C 2. Stärkeklasse | C-Futuro 2",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 54107,
+          "label": "Junioren C 3. Stärkeklasse C3",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30880,
+          "label": "Senioren 30+ Meister",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30882,
+          "label": "Senioren 40+ Promotion",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76667,
+          "label": "Junioren D-9 | a Next Futuro",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76668,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76669,
+          "label": "Junioren D-9 c",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76670,
+          "label": "Junioren D-9 d",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76671,
+          "label": "Junioren D-9 e",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76682,
+          "label": "Juniorinnen FF-14 (9v9) | FF14 a",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 78612,
+          "label": "Junioren D-7 f",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 78613,
+          "label": "Junioren D-7 g",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 76677,
+          "label": "Junioren D-7 h",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 70812,
+          "label": "Junioren D-7 i",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 79196,
+          "label": "Juniorinnen FF-14 (7v7)",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 63213,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30895,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30896,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 62548,
+          "label": "Junioren E d",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 60397,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 60398,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 61590,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 61591,
+          "label": "Junioren F d",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 63214,
+          "label": "Junioren F e",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 63215,
+          "label": "Junioren F f",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30898,
+          "label": "Junioren F g",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 30899,
+          "label": "Junioren F h",
+          "orgId": 7,
+          "clubPageId": 349
+        },
+        {
+          "teamId": 42201,
+          "label": "Junioren F i",
+          "orgId": 7,
+          "clubPageId": 349
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4305873,
+          "matchNo": 700445,
+          "status": null,
+          "date": "2026-07-24",
+          "time": "20:00",
+          "home": {
+            "name": "SC Buochs II",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": 3,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4310025,
+          "matchNo": 702684,
+          "status": null,
+          "date": "2026-07-31",
+          "time": "20:00",
+          "home": {
+            "name": "FC Rotkreuz II",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 396,
+            "orgId": 4
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": 3,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4305814,
+          "matchNo": 700406,
+          "status": null,
+          "date": "2026-08-04",
+          "time": "20:00",
+          "home": {
+            "name": "FC Meggen I",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": 3,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 4,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4352315,
+          "matchNo": 704881,
+          "status": null,
+          "date": "2026-08-07",
+          "time": "20:00",
+          "home": {
+            "name": "FC Entlebuch",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 385,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": 3,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4308653,
+          "matchNo": 701709,
+          "status": null,
+          "date": "2026-08-11",
+          "time": "19:30",
+          "home": {
+            "name": "SC Steinhausen",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": 3,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 7,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": 4401936,
+          "matchNo": 707536,
+          "status": null,
+          "date": "2026-08-18",
+          "time": "20:30",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": 3,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Obergeissenstein",
+            "tier": 2,
+            "own": false,
+            "clubPageId": 365,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": 4327700,
+          "matchNo": 116748,
+          "status": "Forfait",
+          "date": "2026-08-22",
+          "time": "18:00",
+          "home": {
+            "name": "FC Hochdorf",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116753,
+          "status": null,
+          "date": "2026-08-30",
+          "time": "16:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sursee",
+            "tier": null,
+            "own": false,
+            "clubPageId": 380,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116761,
+          "status": null,
+          "date": "2026-09-03",
+          "time": "20:00",
+          "home": {
+            "name": "FC Malters",
+            "tier": null,
+            "own": false,
+            "clubPageId": 367,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116764,
+          "status": null,
+          "date": "2026-09-13",
+          "time": "16:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Littau",
+            "tier": null,
+            "own": false,
+            "clubPageId": 361,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116774,
+          "status": null,
+          "date": "2026-09-19",
+          "time": "18:00",
+          "home": {
+            "name": "FC Horw",
+            "tier": null,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116775,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
+            "name": "FC Südstern",
+            "tier": null,
+            "own": false,
+            "clubPageId": 366,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116786,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "18:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Luzerner SC I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 364,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116788,
+          "status": null,
+          "date": "2026-10-11",
+          "time": "16:00",
+          "home": {
+            "name": "SC Buochs II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116797,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "18:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Team Sarneraatal a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 339,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116801,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "17:00",
+          "home": {
+            "name": "SC Kriens II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 359,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116808,
+          "status": null,
+          "date": "2026-10-31",
+          "time": "19:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Obergeissenstein II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 365,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116814,
+          "status": null,
+          "date": "2027-03-13",
+          "time": "18:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hochdorf",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116819,
+          "status": null,
+          "date": "2027-03-20",
+          "time": "19:00",
+          "home": {
+            "name": "FC Sursee",
+            "tier": null,
+            "own": false,
+            "clubPageId": 380,
+            "orgId": 4
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116827,
+          "status": null,
+          "date": "2027-04-03",
+          "time": "18:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Malters",
+            "tier": null,
+            "own": false,
+            "clubPageId": 367,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116830,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "18:00",
+          "home": {
+            "name": "FC Littau",
+            "tier": null,
+            "own": false,
+            "clubPageId": 361,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116840,
+          "status": null,
+          "date": "2027-04-17",
+          "time": "18:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Horw",
+            "tier": null,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116841,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "18:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Südstern",
+            "tier": null,
+            "own": false,
+            "clubPageId": 366,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116852,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "18:00",
+          "home": {
+            "name": "Luzerner SC I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 364,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116854,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "18:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Buochs II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116863,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "18:00",
+          "home": {
+            "name": "Team Sarneraatal a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 339,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116867,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "18:00",
+          "home": {
+            "name": "SC Emmen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Kriens II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 359,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 116874,
+          "status": null,
+          "date": "2027-06-05",
+          "time": "18:00",
+          "home": {
+            "name": "SC Obergeissenstein II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 365,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Emmen II",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -51113,8 +51163,143 @@
         "home": 1,
         "away": 2
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 0,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1026121,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 38,
+          "stoppage": 0,
+          "minuteRaw": "38'",
+          "label": "Tor Südstern",
+          "detail": "0:1Torschütze Rinor Zharku",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Rinor Zharku"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1207611,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 52,
+          "stoppage": 0,
+          "minuteRaw": "52'",
+          "label": "Verwarnung Joasch Gilli (Südstern)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1026121,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 55,
+          "stoppage": 0,
+          "minuteRaw": "55'",
+          "label": "Tor Südstern",
+          "detail": "0:2Torschütze Rinor Zharku",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Rinor Zharku"
+        },
+        {
+          "eventId": 3,
+          "roleId": 694182,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 61,
+          "stoppage": 0,
+          "minuteRaw": "61'",
+          "label": "Verwarnung Jusuf Ibisi (Sarnen)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 694182,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 61,
+          "stoppage": 0,
+          "minuteRaw": "61'",
+          "label": "Tor Sarnen",
+          "detail": "1:2Torschütze Jusuf Ibisi",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Jusuf Ibisi"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1191489,
+          "type": "yellow",
+          "icon": "gelbbank.jpg",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Verwarnung Marcelo Luis Alcantara (Südstern)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 518809,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Verwarnung Adrian Koch (Sarnen)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1838901,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 87,
+          "stoppage": 0,
+          "minuteRaw": "87'",
+          "label": "Verwarnung Gustavo Pacheco Da Silva (Südstern)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 489678,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 3,
+          "minuteRaw": "90'+3'",
+          "label": "Verwarnung Xhavit Ukshini (Sarnen)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1132039,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 4,
+          "minuteRaw": "90'+4'",
+          "label": "Verwarnung Lars Iten (Sarnen)",
+          "detail": ""
+        }
+      ],
       "lineups": {
         "home": {
           "team": "Team Sarneraatal a",
@@ -51146,7 +51331,12 @@
               "name": "Adrian Koch",
               "captain": false,
               "position": "Verteidigung mitte",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "78'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -51156,7 +51346,12 @@
               "name": "Lars Iten",
               "captain": false,
               "position": "Mittelfeld defensiv",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+4'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -51186,7 +51381,16 @@
               "name": "Jusuf Ibisi",
               "captain": true,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "61'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "61'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -51239,7 +51443,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1098473,
@@ -51264,7 +51468,7 @@
             {
               "personId": 1081790,
               "roleId": 1248081,
-              "number": 18,
+              "number": 14,
               "name": "Janik Küchler",
               "captain": false,
               "position": null,
@@ -51288,7 +51492,12 @@
               "name": "Xhavit Ukshini",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+3'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -51326,17 +51535,22 @@
             {
               "personId": 1049154,
               "roleId": 1207611,
-              "number": 26,
+              "number": 18,
               "name": "Joasch Gilli",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "52'"
+                }
+              ],
               "appeared": true
             },
             {
               "personId": 949891,
               "roleId": 1084923,
-              "number": 30,
+              "number": 17,
               "name": "Darko Kocic",
               "captain": false,
               "position": "Innenverteidigung rechts",
@@ -51380,7 +51594,16 @@
               "name": "Rinor Zharku",
               "captain": false,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "55'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "38'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -51410,7 +51633,12 @@
               "name": "Gustavo Pacheco Da Silva",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "87'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -51428,7 +51656,7 @@
             {
               "personId": 865626,
               "roleId": 979520,
-              "number": 24,
+              "number": 15,
               "name": "Leonardo Radi",
               "captain": false,
               "position": null,
@@ -51443,7 +51671,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1145568,
@@ -51463,7 +51691,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 979061,
@@ -52064,8 +52292,265 @@
         "home": 4,
         "away": 1
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 3,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 691272,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 9,
+          "stoppage": 0,
+          "minuteRaw": "9'",
+          "label": "Tor Obergeissenstein",
+          "detail": "1:0Torschütze Raphael Müller",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Raphael Müller"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1148379,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 33,
+          "stoppage": 0,
+          "minuteRaw": "33'",
+          "label": "Tor Obergeissenstein",
+          "detail": "2:0Torschütze Björn Sigrist",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Björn Sigrist"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1401004,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 35,
+          "stoppage": 0,
+          "minuteRaw": "35'",
+          "label": "Aus-/Einwechslung Luzerner SC",
+          "detail": "Walid Hamouch Kahlouni ersetzt durch Maycon Gomes Lima",
+          "off": "Walid Hamouch Kahlouni",
+          "on": "Maycon Gomes Lima"
+        },
+        {
+          "eventId": 2,
+          "roleId": 970887,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 35,
+          "stoppage": 0,
+          "minuteRaw": "35'",
+          "label": "Aus-/Einwechslung Luzerner SC",
+          "detail": "Badr Hamouch Kahlouni ersetzt durch Lorik Pajaziti",
+          "off": "Badr Hamouch Kahlouni",
+          "on": "Lorik Pajaziti"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1203292,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 45,
+          "stoppage": 2,
+          "minuteRaw": "45'+2'",
+          "label": "Verwarnung Patrik Nuaj (Luzerner SC)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 691272,
+          "type": "goal",
+          "icon": "tor_em.gif",
+          "minute": 45,
+          "stoppage": 3,
+          "minuteRaw": "45'+3'",
+          "label": "Tor Obergeissenstein",
+          "detail": "3:0Torschütze Raphael Müller (Penalty)",
+          "runningScore": {
+            "home": 3,
+            "away": 0
+          },
+          "penalty": true,
+          "ownGoal": false,
+          "scorer": "Raphael Müller"
+        },
+        {
+          "eventId": 2,
+          "roleId": 819866,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 46,
+          "stoppage": 0,
+          "minuteRaw": "46'",
+          "label": "Aus-/Einwechslung Luzerner SC",
+          "detail": "Leonis Abazi ersetzt durch Hariz Osmanbasic",
+          "off": "Leonis Abazi",
+          "on": "Hariz Osmanbasic"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1270889,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 59,
+          "stoppage": 0,
+          "minuteRaw": "59'",
+          "label": "Aus-/Einwechslung Obergeissenstein",
+          "detail": "Jannis Limacher ersetzt durch Nevio Di Ponzio",
+          "off": "Jannis Limacher",
+          "on": "Nevio Di Ponzio"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1270884,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 59,
+          "stoppage": 0,
+          "minuteRaw": "59'",
+          "label": "Aus-/Einwechslung Obergeissenstein",
+          "detail": "Björn Sigrist ersetzt durch Gianluca Corrado",
+          "off": "Björn Sigrist",
+          "on": "Gianluca Corrado"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1805184,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Tor Luzerner SC",
+          "detail": "3:1Torschütze Badr Hamouch Kahlouni",
+          "runningScore": {
+            "home": 3,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Badr Hamouch Kahlouni"
+        },
+        {
+          "eventId": 2,
+          "roleId": 913659,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 71,
+          "stoppage": 0,
+          "minuteRaw": "71'",
+          "label": "Aus-/Einwechslung Obergeissenstein",
+          "detail": "Samuel Burkard ersetzt durch Nico Thimm",
+          "off": "Samuel Burkard",
+          "on": "Nico Thimm"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1081981,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 77,
+          "stoppage": 0,
+          "minuteRaw": "77'",
+          "label": "Aus-/Einwechslung Obergeissenstein",
+          "detail": "Loris Halbheer ersetzt durch Anderson Lienert",
+          "off": "Loris Halbheer",
+          "on": "Anderson Lienert"
+        },
+        {
+          "eventId": 3,
+          "roleId": 819866,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Verwarnung Hariz Osmanbasic (Luzerner SC)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1218108,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 83,
+          "stoppage": 0,
+          "minuteRaw": "83'",
+          "label": "Aus-/Einwechslung Luzerner SC",
+          "detail": "Patrik Nuaj ersetzt durch Rishanan Arunthavachelvan",
+          "off": "Patrik Nuaj",
+          "on": "Rishanan Arunthavachelvan"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1148379,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 85,
+          "stoppage": 0,
+          "minuteRaw": "85'",
+          "label": "Aus-/Einwechslung Obergeissenstein",
+          "detail": "Raphael Müller ersetzt durch Björn Sigrist",
+          "off": "Raphael Müller",
+          "on": "Björn Sigrist"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1342170,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 87,
+          "stoppage": 0,
+          "minuteRaw": "87'",
+          "label": "Verwarnung Leonis Abazi (Luzerner SC)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1270889,
+          "type": "goal",
+          "icon": "tor_em.gif",
+          "minute": 88,
+          "stoppage": 0,
+          "minuteRaw": "88'",
+          "label": "Tor Obergeissenstein",
+          "detail": "4:1Torschütze Nevio Di Ponzio (Penalty)",
+          "runningScore": {
+            "home": 4,
+            "away": 1
+          },
+          "penalty": true,
+          "ownGoal": false,
+          "scorer": "Nevio Di Ponzio"
+        },
+        {
+          "eventId": 2,
+          "roleId": 679229,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 89,
+          "stoppage": 0,
+          "minuteRaw": "89'",
+          "label": "Aus-/Einwechslung Obergeissenstein",
+          "detail": "Dominik Märki ersetzt durch Manoj Müller",
+          "off": "Dominik Märki",
+          "on": "Manoj Müller"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "SC Obergeissenstein II",
@@ -52087,7 +52572,12 @@
               "name": "Dominik Märki",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "89'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52097,7 +52587,12 @@
               "name": "Samuel Burkard",
               "captain": false,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "71'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52127,7 +52622,20 @@
               "name": "Raphael Müller",
               "captain": false,
               "position": "Mittelfeld defensiv",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "85'"
+                },
+                {
+                  "icon": "tor_em.gif",
+                  "minute": "45'+3'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "9'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52137,7 +52645,16 @@
               "name": "Björn Sigrist",
               "captain": false,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "59'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "33'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52167,7 +52684,12 @@
               "name": "Jannis Limacher",
               "captain": false,
               "position": "Mittelsturm",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "59'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52177,7 +52699,12 @@
               "name": "Loris Halbheer",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "77'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -52189,7 +52716,12 @@
               "name": "Nico Thimm",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "71'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52199,7 +52731,12 @@
               "name": "Manoj Müller",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "89'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52209,7 +52746,12 @@
               "name": "Anderson Lienert",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "77'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52229,7 +52771,16 @@
               "name": "Nevio Di Ponzio",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "59'"
+                },
+                {
+                  "icon": "tor_em.gif",
+                  "minute": "88'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52249,7 +52800,12 @@
               "name": "Gianluca Corrado",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "59'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -52319,7 +52875,16 @@
               "name": "Leonis Abazi",
               "captain": false,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "87'"
+                },
+                {
+                  "icon": "out_in.gif",
+                  "minute": "46'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52339,7 +52904,16 @@
               "name": "Patrik Nuaj",
               "captain": false,
               "position": "Verteidigung linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "83'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "45'+2'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52369,7 +52943,12 @@
               "name": "Walid Hamouch Kahlouni",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "35'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52379,7 +52958,16 @@
               "name": "Badr Hamouch Kahlouni",
               "captain": false,
               "position": "Mittelfeld linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "70'"
+                },
+                {
+                  "icon": "out_in.gif",
+                  "minute": "35'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52411,7 +52999,12 @@
               "name": "Lorik Pajaziti",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "35'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52431,7 +53024,12 @@
               "name": "Maycon Gomes Lima",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "35'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -52441,7 +53039,16 @@
               "name": "Hariz Osmanbasic",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "46'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "78'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -52517,436 +53124,239 @@
       },
       "score": {
         "home": 3,
-        "away": 1
+        "away": 0
       },
-      "halftime": null,
-      "events": [],
-      "lineups": {
-        "home": {
-          "team": "FC Hochdorf",
-          "starters": [
-            {
-              "personId": 583674,
-              "roleId": 615409,
-              "number": 22,
-              "name": "Nermin Badic",
-              "captain": false,
-              "position": "Tor",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1096734,
-              "roleId": 1265961,
-              "number": 5,
-              "name": "Tim Scherer",
-              "captain": false,
-              "position": "Verteidigung rechtsaussen",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1013053,
-              "roleId": 1162814,
-              "number": 26,
-              "name": "Tiago Ferreira Queiroz",
-              "captain": false,
-              "position": "Innenverteidigung rechts",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 954681,
-              "roleId": 1091541,
-              "number": 3,
-              "name": "Leon Nushi",
-              "captain": false,
-              "position": "Innenverteidigung links",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1004881,
-              "roleId": 1152077,
-              "number": 15,
-              "name": "Julian Egli",
-              "captain": false,
-              "position": "Verteidigung linksaussen",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 921533,
-              "roleId": 1049433,
-              "number": 34,
-              "name": "Adrian Morina",
-              "captain": false,
-              "position": "Mittelfeld defensiv",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 368138,
-              "roleId": 368142,
-              "number": 18,
-              "name": "Balu Ndoy Bokanga",
-              "captain": false,
-              "position": "Mittelfeld rechtsaussen",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1096732,
-              "roleId": 1265959,
-              "number": 17,
-              "name": "Samuel Glauser",
-              "captain": false,
-              "position": "Mittelfeld rechtsinnen",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 654369,
-              "roleId": 705974,
-              "number": 10,
-              "name": "Edi Zec",
-              "captain": false,
-              "position": "Mittelfeld linksinnen",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1079668,
-              "roleId": 1245546,
-              "number": 7,
-              "name": "James Aebischer",
-              "captain": true,
-              "position": "Mittelfeld linksaussen",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1169837,
-              "roleId": 1357281,
-              "number": 9,
-              "name": "Sarbaz Saman",
-              "captain": false,
-              "position": "Sturmspitze",
-              "marks": [],
-              "appeared": true
-            }
-          ],
-          "bench": [
-            {
-              "personId": 1079663,
-              "roleId": 1245540,
-              "number": 1,
-              "name": "Erolind Mazreku",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1096735,
-              "roleId": 1265962,
-              "number": 2,
-              "name": "Jan Scherer",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1026412,
-              "roleId": 1178306,
-              "number": 20,
-              "name": "Eduard Radovanovic",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1152678,
-              "roleId": 1335742,
-              "number": 19,
-              "name": "Denis Curri",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 604523,
-              "roleId": 642711,
-              "number": 23,
-              "name": "Patrizio Nucci",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            }
-          ],
-          "coaches": [
-            {
-              "personId": 307778,
-              "name": "Stefan Suter"
-            },
-            {
-              "personId": 355378,
-              "name": "David Martinovic"
-            },
-            {
-              "personId": 604523,
-              "name": "Patrizio Nucci"
-            }
-          ],
-          "absent": [
-            {
-              "name": "Raimond Karaqi"
-            },
-            {
-              "name": "Sebastjan Qollaku"
-            },
-            {
-              "name": "Lukas Lang"
-            },
-            {
-              "name": "Joel Lang"
-            },
-            {
-              "name": "Kevin Ineichen"
-            },
-            {
-              "name": "Marsell Dedaj"
-            },
-            {
-              "name": "Massimo Coletti"
-            },
-            {
-              "name": "Zemen Berhane"
-            },
-            {
-              "name": "Noel Brunner"
-            },
-            {
-              "name": "Adnan Ates"
-            },
-            {
-              "name": "Saymon Tsegay"
-            },
-            {
-              "name": "Martin Anderhub"
-            },
-            {
-              "name": "Alex Burri"
-            }
-          ]
+      "halftime": {
+        "home": 2,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1357281,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 4,
+          "stoppage": 0,
+          "minuteRaw": "4'",
+          "label": "Tor Hochdorf",
+          "detail": "1:0Torschütze Sarbaz Saman",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Sarbaz Saman"
         },
-        "away": {
-          "team": "SC Emmen II",
-          "starters": [
-            {
-              "personId": 1147616,
-              "roleId": 1329594,
-              "number": 22,
-              "name": "Niko Jurcevic",
-              "captain": false,
-              "position": "Tor",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1136077,
-              "roleId": 1314008,
-              "number": 14,
-              "name": "Silas Anir Mansoub",
-              "captain": false,
-              "position": "Verteidigung rechtsaussen",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1052022,
-              "roleId": 1211180,
-              "number": 8,
-              "name": "Jon Theiler",
-              "captain": false,
-              "position": "Innenverteidigung rechts",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 962885,
-              "roleId": 1101361,
-              "number": 20,
-              "name": "Damian Bühler",
-              "captain": false,
-              "position": "Innenverteidigung links",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 859137,
-              "roleId": 971076,
-              "number": 5,
-              "name": "Johann Simon",
-              "captain": false,
-              "position": "Verteidigung linksaussen",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 943223,
-              "roleId": 1076581,
-              "number": 12,
-              "name": "Alejandro Facal",
-              "captain": false,
-              "position": "Mittelfeld rechtsinnen",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 962890,
-              "roleId": 1101366,
-              "number": 10,
-              "name": "Joshua Bösch",
-              "captain": true,
-              "position": "Mittelfeld linksinnen",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 725189,
-              "roleId": 801344,
-              "number": 17,
-              "name": "Mohamed Ali Farhat",
-              "captain": false,
-              "position": "Flügel rechts",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1106114,
-              "roleId": 1277644,
-              "number": 7,
-              "name": "Pietro Bonavita",
-              "captain": false,
-              "position": "Flügel links",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1054001,
-              "roleId": 1213570,
-              "number": 6,
-              "name": "Djemal Sadiku",
-              "captain": false,
-              "position": "Sturmspitze rechts",
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 964245,
-              "roleId": 1103167,
-              "number": 11,
-              "name": "Flakron Avdijaj",
-              "captain": false,
-              "position": "Sturmspitze links",
-              "marks": [],
-              "appeared": true
-            }
-          ],
-          "bench": [
-            {
-              "personId": 926027,
-              "roleId": 1055225,
-              "number": 16,
-              "name": "Paolo Fatigati",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1228888,
-              "roleId": 1434364,
-              "number": 18,
-              "name": "Livio Kaufmann",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 617513,
-              "roleId": 659032,
-              "number": 24,
-              "name": "Michael Locher",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 943834,
-              "roleId": 1077414,
-              "number": 19,
-              "name": "Gent Muji",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 962880,
-              "roleId": 1101356,
-              "number": 3,
-              "name": "Andrin Roth",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1002161,
-              "roleId": 1148724,
-              "number": 15,
-              "name": "Art Muji",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            },
-            {
-              "personId": 1052010,
-              "roleId": 1211167,
-              "number": 1,
-              "name": "Mauro Kocher",
-              "captain": false,
-              "position": null,
-              "marks": [],
-              "appeared": true
-            }
-          ],
-          "coaches": [
-            {
-              "personId": 40140,
-              "name": "Marco Baumgartner"
-            },
-            {
-              "personId": 240663,
-              "name": "Salvatore Mazzei"
-            },
-            {
-              "personId": 892228,
-              "name": "Zinedin Mesic"
-            }
-          ],
-          "absent": []
+        {
+          "eventId": 1,
+          "roleId": 1245546,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 15,
+          "stoppage": 0,
+          "minuteRaw": "15'",
+          "label": "Tor Hochdorf",
+          "detail": "2:0Torschütze James Aebischer",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "James Aebischer"
+        },
+        {
+          "eventId": 3,
+          "roleId": 368142,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 38,
+          "stoppage": 0,
+          "minuteRaw": "38'",
+          "label": "Verwarnung Balu Ndoy Bokanga (Hochdorf)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 659032,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 46,
+          "stoppage": 0,
+          "minuteRaw": "46'",
+          "label": "Aus-/Einwechslung Emmen",
+          "detail": "Djemal Sadiku ersetzt durch Michael Locher",
+          "off": "Djemal Sadiku",
+          "on": "Michael Locher"
+        },
+        {
+          "eventId": 1,
+          "roleId": 705974,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 55,
+          "stoppage": 0,
+          "minuteRaw": "55'",
+          "label": "Tor Hochdorf",
+          "detail": "3:0Torschütze Edi Zec",
+          "runningScore": {
+            "home": 3,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Edi Zec"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1434364,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 56,
+          "stoppage": 0,
+          "minuteRaw": "56'",
+          "label": "Aus-/Einwechslung Emmen",
+          "detail": "Silas Anir Mansoub ersetzt durch Livio Kaufmann",
+          "off": "Silas Anir Mansoub",
+          "on": "Livio Kaufmann"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1335742,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 61,
+          "stoppage": 0,
+          "minuteRaw": "61'",
+          "label": "Aus-/Einwechslung Hochdorf",
+          "detail": "Sarbaz Saman ersetzt durch Denis Curri",
+          "off": "Sarbaz Saman",
+          "on": "Denis Curri"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1148724,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 66,
+          "stoppage": 0,
+          "minuteRaw": "66'",
+          "label": "Aus-/Einwechslung Emmen",
+          "detail": "Alejandro Facal ersetzt durch Art Muji",
+          "off": "Alejandro Facal",
+          "on": "Art Muji"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1077414,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 66,
+          "stoppage": 0,
+          "minuteRaw": "66'",
+          "label": "Aus-/Einwechslung Emmen",
+          "detail": "Mohamed Ali Farhat ersetzt durch Gent Muji",
+          "off": "Mohamed Ali Farhat",
+          "on": "Gent Muji"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1101366,
+          "type": "goal",
+          "icon": "tor_em.gif",
+          "minute": 75,
+          "stoppage": 0,
+          "minuteRaw": "75'",
+          "label": "Tor Emmen",
+          "detail": "3:1Torschütze Joshua Bösch (Penalty)",
+          "runningScore": {
+            "home": 3,
+            "away": 1
+          },
+          "penalty": true,
+          "ownGoal": false,
+          "scorer": "Joshua Bösch"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1178306,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 79,
+          "stoppage": 0,
+          "minuteRaw": "79'",
+          "label": "Aus-/Einwechslung Hochdorf",
+          "detail": "James Aebischer ersetzt durch Eduard Radovanovic",
+          "off": "James Aebischer",
+          "on": "Eduard Radovanovic"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1077414,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 82,
+          "stoppage": 0,
+          "minuteRaw": "82'",
+          "label": "Verwarnung Gent Muji (Emmen)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1314008,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 82,
+          "stoppage": 0,
+          "minuteRaw": "82'",
+          "label": "Aus-/Einwechslung Emmen",
+          "detail": "Flakron Avdijaj ersetzt durch Silas Anir Mansoub",
+          "off": "Flakron Avdijaj",
+          "on": "Silas Anir Mansoub"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1055225,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 86,
+          "stoppage": 0,
+          "minuteRaw": "86'",
+          "label": "Aus-/Einwechslung Emmen",
+          "detail": "Flakron Avdijaj ersetzt durch Paolo Fatigati",
+          "off": "Flakron Avdijaj",
+          "on": "Paolo Fatigati"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1265962,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Aus-/Einwechslung Hochdorf",
+          "detail": "Edi Zec ersetzt durch Jan Scherer",
+          "off": "Edi Zec",
+          "on": "Jan Scherer"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1103167,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Aus-/Einwechslung Emmen",
+          "detail": "Gent Muji ersetzt durch Flakron Avdijaj",
+          "off": "Gent Muji",
+          "on": "Flakron Avdijaj"
         }
-      }
+      ],
+      "lineups": null
     },
     "4327702": {
       "telegramId": 4327702,

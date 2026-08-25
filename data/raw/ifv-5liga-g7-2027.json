@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70474&a=mrr",
-  "collectedAt": "2026-08-23T09:59:21.221Z",
+  "collectedAt": "2026-08-25T00:32:51.718Z",
   "matches": [
     {
       "telegramId": 4329008,
@@ -173,21 +173,6 @@
       "section": "5. Liga - Gruppe 7"
     },
     {
-      "telegramId": 4329015,
-      "matchNo": 118062,
-      "time": "19:00",
-      "home": "FC Baar III",
-      "away": "FC Meggen II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-09-05",
-      "section": "5. Liga - Gruppe 7"
-    },
-    {
       "telegramId": 4329014,
       "matchNo": 118061,
       "time": "20:15",
@@ -245,6 +230,21 @@
       "played": false,
       "note": null,
       "date": "2026-09-13",
+      "section": "5. Liga - Gruppe 7"
+    },
+    {
+      "telegramId": 4329015,
+      "matchNo": 118062,
+      "time": "18:00",
+      "home": "FC Baar III",
+      "away": "FC Meggen II",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-09-19",
       "section": "5. Liga - Gruppe 7"
     },
     {
@@ -5561,30 +5561,6 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118062,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "19:00",
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 394,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
           "matchNo": 118066,
           "status": "Nullwertung",
           "date": "2026-09-12",
@@ -5606,6 +5582,30 @@
           "homeGoals": 0,
           "awayGoals": 0,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118062,
+          "status": null,
+          "date": "2026-09-19",
+          "time": "18:00",
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 394,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,
@@ -6865,30 +6865,6 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118062,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "19:00",
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
           "matchNo": 118067,
           "status": null,
           "date": "2026-09-13",
@@ -6906,6 +6882,30 @@
             "own": true,
             "clubPageId": null,
             "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118062,
+          "status": null,
+          "date": "2026-09-19",
+          "time": "18:00",
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
           },
           "homeGoals": null,
           "awayGoals": null,

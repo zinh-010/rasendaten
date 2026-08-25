@@ -23,7 +23,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13010&ls=25894&sg=70458&a=mrr",
-  "collectedAt": "2026-08-23T09:51:51.442Z",
+  "collectedAt": "2026-08-25T00:25:21.325Z",
   "matches": [
     {
       "telegramId": 4327385,
@@ -41,15 +41,15 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327384,
-      "matchNo": 116432,
+      "telegramId": 4327389,
+      "matchNo": 116437,
       "time": "17:00",
-      "home": "FC Willisau",
-      "away": "FC Rothenburg",
+      "home": "FC Hergiswil",
+      "away": "FC Emmenbrücke",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": 4,
-      "awayGoals": 2,
+      "homeGoals": 3,
+      "awayGoals": 0,
       "played": true,
       "note": null,
       "date": "2026-08-08",
@@ -71,30 +71,15 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327389,
-      "matchNo": 116437,
+      "telegramId": 4327384,
+      "matchNo": 116432,
       "time": "17:00",
-      "home": "FC Hergiswil",
-      "away": "FC Emmenbrücke",
+      "home": "FC Willisau",
+      "away": "FC Rothenburg",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": 3,
-      "awayGoals": 0,
-      "played": true,
-      "note": null,
-      "date": "2026-08-08",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
-      "telegramId": 4327383,
-      "matchNo": 116431,
-      "time": "18:00",
-      "home": "FC Schattdorf",
-      "away": "FC Baar",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": 1,
-      "awayGoals": 0,
+      "homeGoals": 4,
+      "awayGoals": 2,
       "played": true,
       "note": null,
       "date": "2026-08-08",
@@ -125,6 +110,21 @@
       "awayTier": null,
       "homeGoals": 0,
       "awayGoals": 2,
+      "played": true,
+      "note": null,
+      "date": "2026-08-08",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327383,
+      "matchNo": 116431,
+      "time": "18:00",
+      "home": "FC Schattdorf",
+      "away": "FC Baar",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": 1,
+      "awayGoals": 0,
       "played": true,
       "note": null,
       "date": "2026-08-08",
@@ -176,15 +176,15 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327396,
-      "matchNo": 116444,
+      "telegramId": 4327395,
+      "matchNo": 116443,
       "time": "18:00",
-      "home": "FC Schattdorf",
-      "away": "FC Willisau",
+      "home": "FC Rothenburg",
+      "away": "FC Küssnacht a/R",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": 2,
-      "awayGoals": 3,
+      "homeGoals": 3,
+      "awayGoals": 1,
       "played": true,
       "note": null,
       "date": "2026-08-15",
@@ -206,15 +206,15 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327395,
-      "matchNo": 116443,
+      "telegramId": 4327396,
+      "matchNo": 116444,
       "time": "18:00",
-      "home": "FC Rothenburg",
-      "away": "FC Küssnacht a/R",
+      "home": "FC Schattdorf",
+      "away": "FC Willisau",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": 3,
-      "awayGoals": 1,
+      "homeGoals": 2,
+      "awayGoals": 3,
       "played": true,
       "note": null,
       "date": "2026-08-15",
@@ -233,6 +233,21 @@
       "played": true,
       "note": null,
       "date": "2026-08-18",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327399,
+      "matchNo": 116447,
+      "time": "17:00",
+      "home": "FC Stans",
+      "away": "FC Rothenburg",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "played": true,
+      "note": null,
+      "date": "2026-08-22",
       "section": "2. Liga - Gruppe 1"
     },
     {
@@ -260,21 +275,6 @@
       "awayTier": null,
       "homeGoals": 0,
       "awayGoals": 1,
-      "played": true,
-      "note": null,
-      "date": "2026-08-22",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
-      "telegramId": 4327399,
-      "matchNo": 116447,
-      "time": "17:00",
-      "home": "FC Stans",
-      "away": "FC Rothenburg",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": 2,
-      "awayGoals": 2,
       "played": true,
       "note": null,
       "date": "2026-08-22",
@@ -341,11 +341,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327406,
-      "matchNo": 116454,
+      "telegramId": 4327410,
+      "matchNo": 116458,
       "time": "17:00",
-      "home": "FC Perlen-Buchrain I",
-      "away": "FC Hergiswil",
+      "home": "FC Willisau",
+      "away": "FC Küssnacht a/R",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -356,11 +356,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327410,
-      "matchNo": 116458,
+      "telegramId": 4327406,
+      "matchNo": 116454,
       "time": "17:00",
-      "home": "FC Willisau",
-      "away": "FC Küssnacht a/R",
+      "home": "FC Perlen-Buchrain I",
+      "away": "FC Hergiswil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -461,11 +461,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327415,
-      "matchNo": 116463,
+      "telegramId": 4327412,
+      "matchNo": 116460,
       "time": "17:00",
-      "home": "FC Hergiswil",
-      "away": "SC Obergeissenstein",
+      "home": "FC Stans",
+      "away": "FC Willisau",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -476,11 +476,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327412,
-      "matchNo": 116460,
+      "telegramId": 4327415,
+      "matchNo": 116463,
       "time": "17:00",
-      "home": "FC Stans",
-      "away": "FC Willisau",
+      "home": "FC Hergiswil",
+      "away": "SC Obergeissenstein",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -566,11 +566,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327423,
-      "matchNo": 116471,
+      "telegramId": 4327418,
+      "matchNo": 116466,
       "time": "17:00",
-      "home": "FC Willisau",
-      "away": "FC Eschenbach",
+      "home": "FC Baar",
+      "away": "FC Brunnen",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -596,11 +596,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327418,
-      "matchNo": 116466,
+      "telegramId": 4327423,
+      "matchNo": 116471,
       "time": "17:00",
-      "home": "FC Baar",
-      "away": "FC Brunnen",
+      "home": "FC Willisau",
+      "away": "FC Eschenbach",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -656,21 +656,6 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327425,
-      "matchNo": 116473,
-      "time": "17:00",
-      "home": "FC Stans",
-      "away": "FC Baar",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-09-19",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
       "telegramId": 4327426,
       "matchNo": 116474,
       "time": "17:00",
@@ -701,6 +686,21 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
+      "telegramId": 4327425,
+      "matchNo": 116473,
+      "time": "17:00",
+      "home": "FC Stans",
+      "away": "FC Baar",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-09-19",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
       "telegramId": 4327430,
       "matchNo": 116478,
       "time": "17:15",
@@ -716,11 +716,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327427,
-      "matchNo": 116475,
+      "telegramId": 4327431,
+      "matchNo": 116479,
       "time": "18:00",
-      "home": "FC Gunzwil",
-      "away": "FC Willisau",
+      "home": "FC Brunnen",
+      "away": "FC Perlen-Buchrain I",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -731,11 +731,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327431,
-      "matchNo": 116479,
+      "telegramId": 4327427,
+      "matchNo": 116475,
       "time": "18:00",
-      "home": "FC Brunnen",
-      "away": "FC Perlen-Buchrain I",
+      "home": "FC Gunzwil",
+      "away": "FC Willisau",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -791,11 +791,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327438,
-      "matchNo": 116486,
+      "telegramId": 4327436,
+      "matchNo": 116484,
       "time": "17:00",
-      "home": "FC Stans",
-      "away": "FC Eschenbach",
+      "home": "FC Willisau",
+      "away": "FC Hergiswil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -806,11 +806,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327436,
-      "matchNo": 116484,
+      "telegramId": 4327438,
+      "matchNo": 116486,
       "time": "17:00",
-      "home": "FC Willisau",
-      "away": "FC Hergiswil",
+      "home": "FC Stans",
+      "away": "FC Eschenbach",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -926,11 +926,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327442,
-      "matchNo": 116490,
+      "telegramId": 4327440,
+      "matchNo": 116488,
       "time": "18:00",
-      "home": "FC Emmenbrücke",
-      "away": "FC Willisau",
+      "home": "FC Gunzwil",
+      "away": "FC Stans",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -956,11 +956,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327440,
-      "matchNo": 116488,
+      "telegramId": 4327442,
+      "matchNo": 116490,
       "time": "18:00",
-      "home": "FC Gunzwil",
-      "away": "FC Stans",
+      "home": "FC Emmenbrücke",
+      "away": "FC Willisau",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -968,21 +968,6 @@
       "played": false,
       "note": null,
       "date": "2026-10-03",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
-      "telegramId": 4327449,
-      "matchNo": 116497,
-      "time": "17:00",
-      "home": "FC Willisau",
-      "away": "FC Kickers Luzern",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-10",
       "section": "2. Liga - Gruppe 1"
     },
     {
@@ -1006,6 +991,21 @@
       "time": "17:00",
       "home": "FC Eschenbach",
       "away": "FC Gunzwil",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-10",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327449,
+      "matchNo": 116497,
+      "time": "17:00",
+      "home": "FC Willisau",
+      "away": "FC Kickers Luzern",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1046,11 +1046,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327446,
-      "matchNo": 116494,
+      "telegramId": 4327447,
+      "matchNo": 116495,
       "time": "18:00",
-      "home": "FC Baar",
-      "away": "SC Obergeissenstein",
+      "home": "FC Rothenburg",
+      "away": "FC Perlen-Buchrain I",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1061,11 +1061,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327447,
-      "matchNo": 116495,
+      "telegramId": 4327446,
+      "matchNo": 116494,
       "time": "18:00",
-      "home": "FC Rothenburg",
-      "away": "FC Perlen-Buchrain I",
+      "home": "FC Baar",
+      "away": "SC Obergeissenstein",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1136,11 +1136,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327459,
-      "matchNo": 116507,
+      "telegramId": 4327453,
+      "matchNo": 116501,
       "time": "18:00",
-      "home": "SC Obergeissenstein",
-      "away": "FC Rothenburg",
+      "home": "FC Gunzwil",
+      "away": "FC Baar",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1151,11 +1151,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327453,
-      "matchNo": 116501,
+      "telegramId": 4327459,
+      "matchNo": 116507,
       "time": "18:00",
-      "home": "FC Gunzwil",
-      "away": "FC Baar",
+      "home": "SC Obergeissenstein",
+      "away": "FC Rothenburg",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1196,11 +1196,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327464,
-      "matchNo": 116512,
+      "telegramId": 4327465,
+      "matchNo": 116513,
       "time": "17:00",
-      "home": "FC Stans",
-      "away": "FC Kickers Luzern",
+      "home": "FC Eschenbach",
+      "away": "FC Emmenbrücke",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1211,11 +1211,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327465,
-      "matchNo": 116513,
+      "telegramId": 4327460,
+      "matchNo": 116508,
       "time": "17:00",
-      "home": "FC Eschenbach",
-      "away": "FC Emmenbrücke",
+      "home": "FC Baar",
+      "away": "FC Rothenburg",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1241,11 +1241,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327460,
-      "matchNo": 116508,
+      "telegramId": 4327464,
+      "matchNo": 116512,
       "time": "17:00",
-      "home": "FC Baar",
-      "away": "FC Rothenburg",
+      "home": "FC Stans",
+      "away": "FC Kickers Luzern",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1361,21 +1361,6 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327472,
-      "matchNo": 116520,
-      "time": "18:00",
-      "home": "SC Obergeissenstein",
-      "away": "FC Willisau",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-31",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
       "telegramId": 4327473,
       "matchNo": 116521,
       "time": "18:00",
@@ -1391,11 +1376,26 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327477,
-      "matchNo": 116525,
+      "telegramId": 4327472,
+      "matchNo": 116520,
+      "time": "18:00",
+      "home": "SC Obergeissenstein",
+      "away": "FC Willisau",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-31",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327474,
+      "matchNo": 116522,
       "time": "17:00",
-      "home": "FC Perlen-Buchrain I",
-      "away": "FC Stans",
+      "home": "FC Baar",
+      "away": "FC Schattdorf",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1406,11 +1406,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327474,
-      "matchNo": 116522,
+      "telegramId": 4327477,
+      "matchNo": 116525,
       "time": "17:00",
-      "home": "FC Baar",
-      "away": "FC Schattdorf",
+      "home": "FC Perlen-Buchrain I",
+      "away": "FC Stans",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1451,21 +1451,6 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327475,
-      "matchNo": 116523,
-      "time": "18:00",
-      "home": "FC Rothenburg",
-      "away": "FC Willisau",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-03-13",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
       "telegramId": 4327476,
       "matchNo": 116524,
       "time": "18:00",
@@ -1496,6 +1481,21 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
+      "telegramId": 4327475,
+      "matchNo": 116523,
+      "time": "18:00",
+      "home": "FC Rothenburg",
+      "away": "FC Willisau",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-03-13",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
       "telegramId": 4327487,
       "matchNo": 116535,
       "time": null,
@@ -1511,11 +1511,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327482,
-      "matchNo": 116530,
+      "telegramId": 4327481,
+      "matchNo": 116529,
       "time": "17:00",
-      "home": "FC Hergiswil",
-      "away": "FC Kickers Luzern",
+      "home": "FC Emmenbrücke",
+      "away": "FC Baar",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1526,11 +1526,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327481,
-      "matchNo": 116529,
+      "telegramId": 4327482,
+      "matchNo": 116530,
       "time": "17:00",
-      "home": "FC Emmenbrücke",
-      "away": "FC Baar",
+      "home": "FC Hergiswil",
+      "away": "FC Kickers Luzern",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1646,21 +1646,6 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327493,
-      "matchNo": 116541,
-      "time": "18:00",
-      "home": "FC Brunnen",
-      "away": "FC Hergiswil",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-03-27",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
       "telegramId": 4327491,
       "matchNo": 116539,
       "time": "18:00",
@@ -1676,11 +1661,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327490,
-      "matchNo": 116538,
+      "telegramId": 4327493,
+      "matchNo": 116541,
       "time": "18:00",
-      "home": "FC Rothenburg",
-      "away": "FC Stans",
+      "home": "FC Brunnen",
+      "away": "FC Hergiswil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1696,6 +1681,21 @@
       "time": "18:00",
       "home": "FC Schattdorf",
       "away": "FC Küssnacht a/R",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-03-27",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327490,
+      "matchNo": 116538,
+      "time": "18:00",
+      "home": "FC Rothenburg",
+      "away": "FC Stans",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1826,6 +1826,21 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
+      "telegramId": 4327502,
+      "matchNo": 116550,
+      "time": "17:00",
+      "home": "FC Baar",
+      "away": "FC Küssnacht a/R",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-04-10",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
       "telegramId": 4327507,
       "matchNo": 116555,
       "time": "17:00",
@@ -1841,11 +1856,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327502,
-      "matchNo": 116550,
-      "time": "17:00",
-      "home": "FC Baar",
-      "away": "FC Küssnacht a/R",
+      "telegramId": 4327508,
+      "matchNo": 116556,
+      "time": "18:00",
+      "home": "FC Brunnen",
+      "away": "FC Kickers Luzern",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1901,26 +1916,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327508,
-      "matchNo": 116556,
-      "time": "18:00",
-      "home": "FC Brunnen",
-      "away": "FC Kickers Luzern",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-04-10",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
-      "telegramId": 4327512,
-      "matchNo": 116560,
+      "telegramId": 4327514,
+      "matchNo": 116562,
       "time": "17:00",
-      "home": "FC Hergiswil",
-      "away": "FC Rothenburg",
+      "home": "FC Eschenbach",
+      "away": "FC Willisau",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1931,11 +1931,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327514,
-      "matchNo": 116562,
+      "telegramId": 4327512,
+      "matchNo": 116560,
       "time": "17:00",
-      "home": "FC Eschenbach",
-      "away": "FC Willisau",
+      "home": "FC Hergiswil",
+      "away": "FC Rothenburg",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1976,11 +1976,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327509,
-      "matchNo": 116557,
+      "telegramId": 4327511,
+      "matchNo": 116559,
       "time": "18:00",
-      "home": "FC Brunnen",
-      "away": "FC Baar",
+      "home": "FC Emmenbrücke",
+      "away": "SC Obergeissenstein",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1991,11 +1991,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327511,
-      "matchNo": 116559,
+      "telegramId": 4327509,
+      "matchNo": 116557,
       "time": "18:00",
-      "home": "FC Emmenbrücke",
-      "away": "SC Obergeissenstein",
+      "home": "FC Brunnen",
+      "away": "FC Baar",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2036,11 +2036,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327522,
-      "matchNo": 116570,
+      "telegramId": 4327516,
+      "matchNo": 116564,
       "time": "17:00",
-      "home": "FC Perlen-Buchrain I",
-      "away": "FC Brunnen",
+      "home": "FC Baar",
+      "away": "FC Stans",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2051,11 +2051,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327516,
-      "matchNo": 116564,
+      "telegramId": 4327522,
+      "matchNo": 116570,
       "time": "17:00",
-      "home": "FC Baar",
-      "away": "FC Stans",
+      "home": "FC Perlen-Buchrain I",
+      "away": "FC Brunnen",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2201,11 +2201,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327528,
-      "matchNo": 116576,
+      "telegramId": 4327526,
+      "matchNo": 116574,
       "time": "18:00",
-      "home": "FC Gunzwil",
-      "away": "FC Küssnacht a/R",
+      "home": "FC Emmenbrücke",
+      "away": "FC Schattdorf",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2216,11 +2216,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327526,
-      "matchNo": 116574,
+      "telegramId": 4327528,
+      "matchNo": 116576,
       "time": "18:00",
-      "home": "FC Emmenbrücke",
-      "away": "FC Schattdorf",
+      "home": "FC Gunzwil",
+      "away": "FC Küssnacht a/R",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2291,6 +2291,21 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
+      "telegramId": 4327534,
+      "matchNo": 116582,
+      "time": "18:00",
+      "home": "FC Schattdorf",
+      "away": "FC Kickers Luzern",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-05-08",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
       "telegramId": 4327536,
       "matchNo": 116584,
       "time": "18:00",
@@ -2321,26 +2336,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327534,
-      "matchNo": 116582,
-      "time": "18:00",
-      "home": "FC Schattdorf",
-      "away": "FC Kickers Luzern",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-05-08",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
-      "telegramId": 4327538,
-      "matchNo": 116586,
+      "telegramId": 4327542,
+      "matchNo": 116590,
       "time": "17:00",
-      "home": "FC Perlen-Buchrain I",
-      "away": "FC Rothenburg",
+      "home": "FC Hergiswil",
+      "away": "FC Stans",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2351,11 +2351,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327542,
-      "matchNo": 116590,
+      "telegramId": 4327538,
+      "matchNo": 116586,
       "time": "17:00",
-      "home": "FC Hergiswil",
-      "away": "FC Stans",
+      "home": "FC Perlen-Buchrain I",
+      "away": "FC Rothenburg",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2381,21 +2381,6 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327541,
-      "matchNo": 116589,
-      "time": "18:00",
-      "home": "FC Emmenbrücke",
-      "away": "FC Küssnacht a/R",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-05-22",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
       "telegramId": 4327539,
       "matchNo": 116587,
       "time": "18:00",
@@ -2411,11 +2396,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327537,
-      "matchNo": 116585,
+      "telegramId": 4327541,
+      "matchNo": 116589,
       "time": "18:00",
-      "home": "SC Obergeissenstein",
-      "away": "FC Baar",
+      "home": "FC Emmenbrücke",
+      "away": "FC Küssnacht a/R",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2431,6 +2416,21 @@
       "time": "18:00",
       "home": "FC Gunzwil",
       "away": "FC Eschenbach",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-05-22",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327537,
+      "matchNo": 116585,
+      "time": "18:00",
+      "home": "SC Obergeissenstein",
+      "away": "FC Baar",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2516,21 +2516,6 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327549,
-      "matchNo": 116597,
-      "time": "18:00",
-      "home": "FC Schattdorf",
-      "away": "FC Perlen-Buchrain I",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-05-29",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
       "telegramId": 4327550,
       "matchNo": 116598,
       "time": "18:00",
@@ -2546,11 +2531,26 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327557,
-      "matchNo": 116605,
+      "telegramId": 4327549,
+      "matchNo": 116597,
+      "time": "18:00",
+      "home": "FC Schattdorf",
+      "away": "FC Perlen-Buchrain I",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-05-29",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327553,
+      "matchNo": 116601,
       "time": "17:00",
-      "home": "FC Hergiswil",
-      "away": "FC Gunzwil",
+      "home": "FC Perlen-Buchrain I",
+      "away": "FC Willisau",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2561,11 +2561,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327553,
-      "matchNo": 116601,
+      "telegramId": 4327557,
+      "matchNo": 116605,
       "time": "17:00",
-      "home": "FC Perlen-Buchrain I",
-      "away": "FC Willisau",
+      "home": "FC Hergiswil",
+      "away": "FC Gunzwil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2591,11 +2591,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327556,
-      "matchNo": 116604,
+      "telegramId": 4327552,
+      "matchNo": 116600,
       "time": "18:00",
-      "home": "FC Emmenbrücke",
-      "away": "FC Eschenbach",
+      "home": "SC Obergeissenstein",
+      "away": "FC Schattdorf",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2621,21 +2621,6 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327552,
-      "matchNo": 116600,
-      "time": "18:00",
-      "home": "SC Obergeissenstein",
-      "away": "FC Schattdorf",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-06-05",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
       "telegramId": 4327554,
       "matchNo": 116602,
       "time": "18:00",
@@ -2648,6 +2633,81 @@
       "played": false,
       "note": null,
       "date": "2027-06-05",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327556,
+      "matchNo": 116604,
+      "time": "18:00",
+      "home": "FC Emmenbrücke",
+      "away": "FC Eschenbach",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-06-05",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327564,
+      "matchNo": 116612,
+      "time": "18:00",
+      "home": "FC Schattdorf",
+      "away": "FC Rothenburg",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-06-12",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327563,
+      "matchNo": 116611,
+      "time": "18:00",
+      "home": "FC Willisau",
+      "away": "SC Obergeissenstein",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-06-12",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327562,
+      "matchNo": 116610,
+      "time": "18:00",
+      "home": "FC Küssnacht a/R",
+      "away": "FC Perlen-Buchrain I",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-06-12",
+      "section": "2. Liga - Gruppe 1"
+    },
+    {
+      "telegramId": 4327560,
+      "matchNo": 116608,
+      "time": "18:00",
+      "home": "FC Eschenbach",
+      "away": "FC Kickers Luzern",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-06-12",
       "section": "2. Liga - Gruppe 1"
     },
     {
@@ -2681,71 +2741,11 @@
       "section": "2. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4327560,
-      "matchNo": 116608,
-      "time": "18:00",
-      "home": "FC Eschenbach",
-      "away": "FC Kickers Luzern",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-06-12",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
       "telegramId": 4327561,
       "matchNo": 116609,
       "time": "18:00",
       "home": "FC Stans",
       "away": "FC Brunnen",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-06-12",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
-      "telegramId": 4327562,
-      "matchNo": 116610,
-      "time": "18:00",
-      "home": "FC Küssnacht a/R",
-      "away": "FC Perlen-Buchrain I",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-06-12",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
-      "telegramId": 4327563,
-      "matchNo": 116611,
-      "time": "18:00",
-      "home": "FC Willisau",
-      "away": "SC Obergeissenstein",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-06-12",
-      "section": "2. Liga - Gruppe 1"
-    },
-    {
-      "telegramId": 4327564,
-      "matchNo": 116612,
-      "time": "18:00",
-      "home": "FC Schattdorf",
-      "away": "FC Rothenburg",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -5366,6 +5366,16 @@
       "club": "FC Willisau"
     },
     {
+      "goals": 3,
+      "name": "Klinke Jonas",
+      "club": "FC Rothenburg"
+    },
+    {
+      "goals": 2,
+      "name": "Andrejic David",
+      "club": "FC Baar"
+    },
+    {
       "goals": 2,
       "name": "Bratanovic Elvis",
       "club": "FC Brunnen"
@@ -5387,11 +5397,6 @@
     },
     {
       "goals": 2,
-      "name": "Klinke Jonas",
-      "club": "FC Rothenburg"
-    },
-    {
-      "goals": 2,
       "name": "Komani David",
       "club": "SC Obergeissenstein"
     },
@@ -5404,6 +5409,11 @@
       "goals": 2,
       "name": "Mazreku Ideal",
       "club": "FC Perlen-Buchrain"
+    },
+    {
+      "goals": 2,
+      "name": "Oroshi Enrik",
+      "club": "FC Stans"
     },
     {
       "goals": 2,
@@ -5432,17 +5442,17 @@
     },
     {
       "goals": 1,
-      "name": "Andrejic David",
-      "club": "FC Baar"
-    },
-    {
-      "goals": 1,
       "name": "Bachmann Mike",
       "club": "FC Hergiswil"
     },
     {
       "goals": 1,
       "name": "Barmettler Ramon",
+      "club": "FC Stans"
+    },
+    {
+      "goals": 1,
+      "name": "Betschart Joël",
       "club": "FC Stans"
     },
     {
@@ -5459,6 +5469,11 @@
       "goals": 1,
       "name": "De Oliveira Pereira Daniel",
       "club": "FC Küssnacht a/R"
+    },
+    {
+      "goals": 1,
+      "name": "Di Berardino Davide",
+      "club": "FC Rothenburg"
     },
     {
       "goals": 1,
@@ -5539,11 +5554,6 @@
       "goals": 1,
       "name": "Mürner Livio",
       "club": "FC Küssnacht a/R"
-    },
-    {
-      "goals": 1,
-      "name": "Oroshi Enrik",
-      "club": "FC Stans"
     },
     {
       "goals": 1,
@@ -6793,7 +6803,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327397,
           "matchNo": 116445,
           "status": null,
           "date": "2026-08-22",
@@ -9670,7 +9680,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327399,
           "matchNo": 116447,
           "status": null,
           "date": "2026-08-22",
@@ -13352,7 +13362,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327399,
           "matchNo": 116447,
           "status": null,
           "date": "2026-08-22",
@@ -14367,7 +14377,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4327397,
           "matchNo": 116445,
           "status": null,
           "date": "2026-08-22",
@@ -60003,8 +60013,237 @@
         "home": 0,
         "away": 1
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 0,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1120924,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 3,
+          "stoppage": 0,
+          "minuteRaw": "3'",
+          "label": "Tor Baar",
+          "detail": "0:1Torschütze David Andrejic",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "David Andrejic"
+        },
+        {
+          "eventId": 3,
+          "roleId": 789149,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 39,
+          "stoppage": 0,
+          "minuteRaw": "39'",
+          "label": "Verwarnung Giordan Martino (Baar)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1256395,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 48,
+          "stoppage": 0,
+          "minuteRaw": "48'",
+          "label": "Verwarnung Lukas Jakaj (Baar)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1086087,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 50,
+          "stoppage": 0,
+          "minuteRaw": "50'",
+          "label": "Aus-/Einwechslung Baar",
+          "detail": "Giordan Martino ersetzt durch Nico Laisa",
+          "off": "Giordan Martino",
+          "on": "Nico Laisa"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1536686,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 53,
+          "stoppage": 0,
+          "minuteRaw": "53'",
+          "label": "Verwarnung Albert Buqaj (Baar)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1093319,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 63,
+          "stoppage": 0,
+          "minuteRaw": "63'",
+          "label": "Aus-/Einwechslung Baar",
+          "detail": "Gioele Tridici ersetzt durch Benjamin Sabani",
+          "off": "Gioele Tridici",
+          "on": "Benjamin Sabani"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1212014,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 65,
+          "stoppage": 0,
+          "minuteRaw": "65'",
+          "label": "Aus-/Einwechslung Willisau",
+          "detail": "Lionel Bangerter ersetzt durch Rexhep Bezera",
+          "off": "Lionel Bangerter",
+          "on": "Rexhep Bezera"
+        },
+        {
+          "eventId": 2,
+          "roleId": 814098,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 66,
+          "stoppage": 0,
+          "minuteRaw": "66'",
+          "label": "Aus-/Einwechslung Baar",
+          "detail": "Leonardo Tramontano ersetzt durch Kreshnik Nurcaj",
+          "off": "Leonardo Tramontano",
+          "on": "Kreshnik Nurcaj"
+        },
+        {
+          "eventId": 3,
+          "roleId": 702131,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 67,
+          "stoppage": 0,
+          "minuteRaw": "67'",
+          "label": "Verwarnung Kaltrim Osaj (Willisau)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 971520,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Aus-/Einwechslung Baar",
+          "detail": "Lukas Jakaj ersetzt durch Eren Gül",
+          "off": "Lukas Jakaj",
+          "on": "Eren Gül"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1702636,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 77,
+          "stoppage": 0,
+          "minuteRaw": "77'",
+          "label": "Verwarnung Pjeter Jakaj (Baar)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1086087,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Verwarnung Nico Laisa (Baar)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1323895,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 80,
+          "stoppage": 0,
+          "minuteRaw": "80'",
+          "label": "Aus-/Einwechslung Willisau",
+          "detail": "Aurel Kneubühler ersetzt durch Ardit Ajdini",
+          "off": "Aurel Kneubühler",
+          "on": "Ardit Ajdini"
+        },
+        {
+          "eventId": 2,
+          "roleId": 978751,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 80,
+          "stoppage": 0,
+          "minuteRaw": "80'",
+          "label": "Aus-/Einwechslung Willisau",
+          "detail": "Simon Unternährer ersetzt durch Daniele Fuschetto",
+          "off": "Simon Unternährer",
+          "on": "Daniele Fuschetto"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1142239,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 80,
+          "stoppage": 0,
+          "minuteRaw": "80'",
+          "label": "Aus-/Einwechslung Willisau",
+          "detail": "Flavio Peter ersetzt durch Raphael Bernet",
+          "off": "Flavio Peter",
+          "on": "Raphael Bernet"
+        },
+        {
+          "eventId": 4,
+          "roleId": 789149,
+          "type": "secondYellow",
+          "icon": "gelbrot.gif",
+          "minute": 80,
+          "stoppage": 0,
+          "minuteRaw": "80'",
+          "label": "Ausschluss Giordan Martino (Baar)",
+          "detail": "2. Verwarnung"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1277678,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 85,
+          "stoppage": 0,
+          "minuteRaw": "85'",
+          "label": "Aus-/Einwechslung Baar",
+          "detail": "David Andrejic ersetzt durch Almin Kalabic",
+          "off": "David Andrejic",
+          "on": "Almin Kalabic"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1260510,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 86,
+          "stoppage": 0,
+          "minuteRaw": "86'",
+          "label": "Aus-/Einwechslung Willisau",
+          "detail": "Lars Groenendijk ersetzt durch Elias Bussmann",
+          "off": "Lars Groenendijk",
+          "on": "Elias Bussmann"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Willisau",
@@ -60036,7 +60275,12 @@
               "name": "Aurel Kneubühler",
               "captain": true,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "80'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60046,7 +60290,12 @@
               "name": "Flavio Peter",
               "captain": false,
               "position": "Innenverteidigung links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "80'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60066,7 +60315,12 @@
               "name": "Kaltrim Osaj",
               "captain": false,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "67'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60086,7 +60340,12 @@
               "name": "Lionel Bangerter",
               "captain": false,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "65'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60096,7 +60355,12 @@
               "name": "Simon Unternährer",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "80'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60116,7 +60380,12 @@
               "name": "Lars Groenendijk",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "86'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -60129,7 +60398,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 997312,
@@ -60138,7 +60407,12 @@
               "name": "Raphael Bernet",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "80'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60148,7 +60422,12 @@
               "name": "Ardit Ajdini",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "80'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60158,7 +60437,12 @@
               "name": "Elias Bussmann",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "86'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60168,7 +60452,12 @@
               "name": "Daniele Fuschetto",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "80'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60178,7 +60467,12 @@
               "name": "Rexhep Bezera",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "65'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -60252,7 +60546,12 @@
               "name": "Pjeter Jakaj",
               "captain": false,
               "position": "Verteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "77'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60272,7 +60571,20 @@
               "name": "Giordan Martino",
               "captain": false,
               "position": "Mittelfeld defensiv",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelbrot.gif",
+                  "minute": "80'"
+                },
+                {
+                  "icon": "out_in.gif",
+                  "minute": "50'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "39'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60282,7 +60594,12 @@
               "name": "Gioele Tridici",
               "captain": false,
               "position": "Mittelfeld rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "63'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60292,7 +60609,12 @@
               "name": "Albert Buqaj",
               "captain": true,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "53'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60302,7 +60624,16 @@
               "name": "Lukas Jakaj",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "70'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "48'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60312,7 +60643,12 @@
               "name": "Leonardo Tramontano",
               "captain": false,
               "position": "Mittelfeld linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "66'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60322,7 +60658,16 @@
               "name": "David Andrejic",
               "captain": false,
               "position": "Sturmspitze rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "85'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "3'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60345,7 +60690,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 859453,
@@ -60354,7 +60699,12 @@
               "name": "Eren Gül",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "70'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60364,7 +60714,16 @@
               "name": "Nico Laisa",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "50'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "78'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60374,7 +60733,12 @@
               "name": "Benjamin Sabani",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "63'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60384,7 +60748,12 @@
               "name": "Kreshnik Nurcaj",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "66'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60394,7 +60763,12 @@
               "name": "Almin Kalabic",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "85'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60405,7 +60779,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             }
           ],
           "coaches": [
@@ -60453,7 +60827,237 @@
         "home": 2,
         "away": 0
       },
-      "events": [],
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 784447,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 18,
+          "stoppage": 0,
+          "minuteRaw": "18'",
+          "label": "Tor Küssnacht a/R",
+          "detail": "1:0Torschütze Eduard Qupi",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Eduard Qupi"
+        },
+        {
+          "eventId": 3,
+          "roleId": 688813,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 37,
+          "stoppage": 0,
+          "minuteRaw": "37'",
+          "label": "Verwarnung Samuel Wirth (Schattdorf)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 784447,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 45,
+          "stoppage": 0,
+          "minuteRaw": "45'",
+          "label": "Tor Küssnacht a/R",
+          "detail": "2:0Torschütze Eduard Qupi",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Eduard Qupi"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1714644,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 45,
+          "stoppage": 1,
+          "minuteRaw": "45'+1'",
+          "label": "Verwarnung Daniel De Oliveira Pereira (Küssnacht a/R)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1044279,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 56,
+          "stoppage": 0,
+          "minuteRaw": "56'",
+          "label": "Verwarnung Joel Lieb (Küssnacht a/R)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1253255,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 57,
+          "stoppage": 0,
+          "minuteRaw": "57'",
+          "label": "Aus-/Einwechslung Schattdorf",
+          "detail": "David Baumann ersetzt durch Noel Herger",
+          "off": "David Baumann",
+          "on": "Noel Herger"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1449887,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 58,
+          "stoppage": 0,
+          "minuteRaw": "58'",
+          "label": "Verwarnung Vitor Hugo Gomes Santos (Küssnacht a/R)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1263154,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 65,
+          "stoppage": 0,
+          "minuteRaw": "65'",
+          "label": "Aus-/Einwechslung Schattdorf",
+          "detail": "Nico Bissig ersetzt durch Ben Arnold",
+          "off": "Nico Bissig",
+          "on": "Ben Arnold"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1260403,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 66,
+          "stoppage": 0,
+          "minuteRaw": "66'",
+          "label": "Verwarnung Nico Zgraggen (Schattdorf)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1254721,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 69,
+          "stoppage": 0,
+          "minuteRaw": "69'",
+          "label": "Aus-/Einwechslung Schattdorf",
+          "detail": "Tim Gisler ersetzt durch Joel Ben Aschwanden",
+          "off": "Tim Gisler",
+          "on": "Joel Ben Aschwanden"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1192357,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Aus-/Einwechslung Küssnacht a/R",
+          "detail": "Daniel De Oliveira Pereira ersetzt durch Antonio Linares Jimenez",
+          "off": "Daniel De Oliveira Pereira",
+          "on": "Antonio Linares Jimenez"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1028529,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 72,
+          "stoppage": 0,
+          "minuteRaw": "72'",
+          "label": "Verwarnung Livio Mürner (Küssnacht a/R)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 792391,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 72,
+          "stoppage": 0,
+          "minuteRaw": "72'",
+          "label": "Aus-/Einwechslung Schattdorf",
+          "detail": "Robin Mahrow ersetzt durch Franco Heinzer",
+          "off": "Robin Mahrow",
+          "on": "Franco Heinzer"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1192357,
+          "type": "goal",
+          "icon": "tor_em.gif",
+          "minute": 76,
+          "stoppage": 0,
+          "minuteRaw": "76'",
+          "label": "Tor Küssnacht a/R",
+          "detail": "3:0Torschütze Antonio Linares Jimenez (Penalty)",
+          "runningScore": {
+            "home": 3,
+            "away": 0
+          },
+          "penalty": true,
+          "ownGoal": false,
+          "scorer": "Antonio Linares Jimenez"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1192357,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Tor Küssnacht a/R",
+          "detail": "4:0Torschütze Antonio Linares Jimenez",
+          "runningScore": {
+            "home": 4,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Antonio Linares Jimenez"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1226359,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 81,
+          "stoppage": 0,
+          "minuteRaw": "81'",
+          "label": "Aus-/Einwechslung Küssnacht a/R",
+          "detail": "Livio Mürner ersetzt durch Elio Zerla",
+          "off": "Livio Mürner",
+          "on": "Elio Zerla"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1042710,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 84,
+          "stoppage": 0,
+          "minuteRaw": "84'",
+          "label": "Aus-/Einwechslung Küssnacht a/R",
+          "detail": "Kevin Schilliger ersetzt durch Lars Zimmermann",
+          "off": "Kevin Schilliger",
+          "on": "Lars Zimmermann"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Küssnacht a/R",
@@ -60475,7 +61079,12 @@
               "name": "Kevin Schilliger",
               "captain": true,
               "position": "Verteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "84'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60505,7 +61114,12 @@
               "name": "Vitor Hugo Gomes Santos",
               "captain": false,
               "position": "Mittelfeld defensiv links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "58'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60515,7 +61129,12 @@
               "name": "Joel Lieb",
               "captain": false,
               "position": "Mittelfeld rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "56'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60545,7 +61164,16 @@
               "name": "Eduard Qupi",
               "captain": false,
               "position": "Hängende Spitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "45'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "18'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60555,7 +61183,16 @@
               "name": "Livio Mürner",
               "captain": false,
               "position": "hängende Spitze links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "81'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "72'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60565,7 +61202,16 @@
               "name": "Daniel De Oliveira Pereira",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "70'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "45'+1'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -60578,7 +61224,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 852520,
@@ -60588,7 +61234,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 916078,
@@ -60597,7 +61243,12 @@
               "name": "Lars Zimmermann",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "84'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60607,7 +61258,12 @@
               "name": "Elio Zerla",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "81'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60618,7 +61274,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 768627,
@@ -60628,7 +61284,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1037085,
@@ -60637,7 +61293,20 @@
               "name": "Antonio Linares Jimenez",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "70'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "78'"
+                },
+                {
+                  "icon": "tor_em.gif",
+                  "minute": "76'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -60698,7 +61367,12 @@
               "name": "Tim Gisler",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "69'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60708,7 +61382,12 @@
               "name": "Samuel Wirth",
               "captain": false,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "37'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60728,7 +61407,12 @@
               "name": "David Baumann",
               "captain": false,
               "position": "Verteidigung linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "57'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60748,7 +61432,12 @@
               "name": "Nico Bissig",
               "captain": false,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "65'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60768,7 +61457,12 @@
               "name": "Robin Mahrow",
               "captain": false,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "72'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60778,7 +61472,12 @@
               "name": "Nico Zgraggen",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "66'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60801,7 +61500,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1094201,
@@ -60810,7 +61509,12 @@
               "name": "Ben Arnold",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "65'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60820,7 +61524,12 @@
               "name": "Franco Heinzer",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "72'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60831,7 +61540,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1087884,
@@ -60840,7 +61549,12 @@
               "name": "Joel Ben Aschwanden",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "69'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60850,7 +61564,12 @@
               "name": "Noel Herger",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "57'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60861,7 +61580,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             }
           ],
           "coaches": [
@@ -60901,8 +61620,232 @@
         "home": 2,
         "away": 2
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 0,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 915693,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 15,
+          "stoppage": 0,
+          "minuteRaw": "15'",
+          "label": "Tor Rothenburg",
+          "detail": "0:1Torschütze Davide Di Berardino",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Davide Di Berardino"
+        },
+        {
+          "eventId": 3,
+          "roleId": 606074,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 34,
+          "stoppage": 0,
+          "minuteRaw": "34'",
+          "label": "Verwarnung Luca Cadlini (Stans)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 824151,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 52,
+          "stoppage": 0,
+          "minuteRaw": "52'",
+          "label": "Aus-/Einwechslung Stans",
+          "detail": "Rodrigo Santiago Rosaria ersetzt durch Luca Moser",
+          "off": "Rodrigo Santiago Rosaria",
+          "on": "Luca Moser"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1207618,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 60,
+          "stoppage": 0,
+          "minuteRaw": "60'",
+          "label": "Tor Stans",
+          "detail": "1:1Torschütze Joël Betschart",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Joël Betschart"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1094139,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 63,
+          "stoppage": 0,
+          "minuteRaw": "63'",
+          "label": "Aus-/Einwechslung Stans",
+          "detail": "Tim Felder ersetzt durch Bleron Ramadani",
+          "off": "Tim Felder",
+          "on": "Bleron Ramadani"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1158146,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 64,
+          "stoppage": 0,
+          "minuteRaw": "64'",
+          "label": "Aus-/Einwechslung Rothenburg",
+          "detail": "Andrin Portmann ersetzt durch Janyar Amir",
+          "off": "Andrin Portmann",
+          "on": "Janyar Amir"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1050814,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 64,
+          "stoppage": 0,
+          "minuteRaw": "64'",
+          "label": "Tor Rothenburg",
+          "detail": "1:2Torschütze Jonas Klinke",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Jonas Klinke"
+        },
+        {
+          "eventId": 2,
+          "roleId": 959437,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 65,
+          "stoppage": 0,
+          "minuteRaw": "65'",
+          "label": "Aus-/Einwechslung Stans",
+          "detail": "Jan Lippold ersetzt durch Enrik Oroshi",
+          "off": "Jan Lippold",
+          "on": "Enrik Oroshi"
+        },
+        {
+          "eventId": 2,
+          "roleId": 787526,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 69,
+          "stoppage": 0,
+          "minuteRaw": "69'",
+          "label": "Aus-/Einwechslung Rothenburg",
+          "detail": "Jan Eberle ersetzt durch Matteo Di Berardino",
+          "off": "Jan Eberle",
+          "on": "Matteo Di Berardino"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1338930,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 69,
+          "stoppage": 0,
+          "minuteRaw": "69'",
+          "label": "Aus-/Einwechslung Rothenburg",
+          "detail": "Pietro Di Berardino ersetzt durch Davyson Moura de França",
+          "off": "Pietro Di Berardino",
+          "on": "Davyson Moura de França"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1338930,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 73,
+          "stoppage": 0,
+          "minuteRaw": "73'",
+          "label": "Verwarnung Davyson Moura de França (Rothenburg)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 614877,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 73,
+          "stoppage": 0,
+          "minuteRaw": "73'",
+          "label": "Verwarnung Fabian Howald (Stans)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1094984,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Tor Stans",
+          "detail": "2:2Torschütze Lauro Baumgartner",
+          "runningScore": {
+            "home": 2,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Lauro Baumgartner"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1053247,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 84,
+          "stoppage": 0,
+          "minuteRaw": "84'",
+          "label": "Aus-/Einwechslung Rothenburg",
+          "detail": "Janis Hofstetter ersetzt durch Ruben Macheras",
+          "off": "Janis Hofstetter",
+          "on": "Ruben Macheras"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1231947,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 85,
+          "stoppage": 0,
+          "minuteRaw": "85'",
+          "label": "Verwarnung Dario Zemp (Rothenburg)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 614883,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 88,
+          "stoppage": 0,
+          "minuteRaw": "88'",
+          "label": "Aus-/Einwechslung Stans",
+          "detail": "Fabian Howald ersetzt durch Mitch Lütte",
+          "off": "Fabian Howald",
+          "on": "Mitch Lütte"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Stans",
@@ -60924,7 +61867,12 @@
               "name": "Lauro Baumgartner",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "78'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60944,7 +61892,12 @@
               "name": "Luca Cadlini",
               "captain": true,
               "position": "Innenverteidigung links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "34'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60954,7 +61907,12 @@
               "name": "Joël Betschart",
               "captain": false,
               "position": "Verteidigung linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "60'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60974,7 +61932,16 @@
               "name": "Fabian Howald",
               "captain": false,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "88'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "73'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -60994,7 +61961,12 @@
               "name": "Rodrigo Santiago Rosaria",
               "captain": false,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "52'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61004,7 +61976,12 @@
               "name": "Tim Felder",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "63'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61014,7 +61991,12 @@
               "name": "Jan Lippold",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "65'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -61027,7 +62009,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1155595,
@@ -61037,7 +62019,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 849448,
@@ -61046,7 +62028,12 @@
               "name": "Enrik Oroshi",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "65'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61057,7 +62044,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 583202,
@@ -61066,7 +62053,12 @@
               "name": "Mitch Lütte",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "88'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61076,7 +62068,12 @@
               "name": "Luca Moser",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "52'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61086,7 +62083,12 @@
               "name": "Bleron Ramadani",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "63'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -61150,7 +62152,12 @@
               "name": "Janis Hofstetter",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "84'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61160,7 +62167,12 @@
               "name": "Dario Zemp",
               "captain": false,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "85'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61200,7 +62212,12 @@
               "name": "Davide Di Berardino",
               "captain": true,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "15'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61210,7 +62227,12 @@
               "name": "Pietro Di Berardino",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "69'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61220,7 +62242,12 @@
               "name": "Andrin Portmann",
               "captain": false,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "64'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61230,17 +62257,27 @@
               "name": "Jonas Klinke",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "64'"
+                }
+              ],
               "appeared": true
             },
             {
               "personId": 954798,
               "roleId": 1091746,
-              "number": 27,
+              "number": 20,
               "name": "Jan Eberle",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "69'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -61253,7 +62290,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1155488,
@@ -61262,7 +62299,16 @@
               "name": "Davyson Moura de França",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "69'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "73'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61273,7 +62319,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1070354,
@@ -61283,7 +62329,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 924561,
@@ -61292,7 +62338,12 @@
               "name": "Ruben Macheras",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "84'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61302,7 +62353,12 @@
               "name": "Janyar Amir",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "64'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -61312,7 +62368,12 @@
               "name": "Matteo Di Berardino",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "69'"
+                }
+              ],
               "appeared": true
             }
           ],

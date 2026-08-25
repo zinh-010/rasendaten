@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70473&a=mrr",
-  "collectedAt": "2026-08-23T09:59:00.480Z",
+  "collectedAt": "2026-08-25T00:32:31.315Z",
   "matches": [
     {
       "telegramId": 4328935,
@@ -563,21 +563,6 @@
       "section": "5. Liga - Gruppe 6"
     },
     {
-      "telegramId": 4328969,
-      "matchNo": 118016,
-      "time": null,
-      "home": "SC Kriens IIII",
-      "away": "FC Horw IV",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-25",
-      "section": "5. Liga - Gruppe 6"
-    },
-    {
       "telegramId": 4328966,
       "matchNo": 118013,
       "time": "14:00",
@@ -598,6 +583,21 @@
       "time": "14:00",
       "home": "FC Alpnach a",
       "away": "SC Buochs III",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-25",
+      "section": "5. Liga - Gruppe 6"
+    },
+    {
+      "telegramId": 4328969,
+      "matchNo": 118016,
+      "time": "15:15",
+      "home": "SC Kriens IIII",
+      "away": "FC Horw IV",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -2487,6 +2487,11 @@
       "club": "FC Alpnach"
     },
     {
+      "goals": 2,
+      "name": "Taksogtsang Tenzin Namgyal",
+      "club": "FC Stans"
+    },
+    {
       "goals": 1,
       "name": "Awuor Kevin",
       "club": "FC Alpnach"
@@ -2498,13 +2503,33 @@
     },
     {
       "goals": 1,
+      "name": "Filliger Yannic",
+      "club": "SC Buochs"
+    },
+    {
+      "goals": 1,
       "name": "Ghebresilassie Temessghen",
       "club": "FC Inter Altstadt"
     },
     {
       "goals": 1,
+      "name": "Mathis Samson",
+      "club": "FC Stans"
+    },
+    {
+      "goals": 1,
+      "name": "Niederberger Lukas",
+      "club": "SC Buochs"
+    },
+    {
+      "goals": 1,
       "name": "Zemp Noah",
       "club": "FC Alpnach"
+    },
+    {
+      "goals": 1,
+      "name": "Zimmermann Alex",
+      "club": "SC Buochs"
     }
   ],
   "dossiers": [
@@ -2658,7 +2683,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328936,
           "matchNo": 117983,
           "status": null,
           "date": "2026-08-22",
@@ -3860,7 +3885,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328935,
           "matchNo": 117982,
           "status": null,
           "date": "2026-08-22",
@@ -4539,7 +4564,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328935,
           "matchNo": 117982,
           "status": null,
           "date": "2026-08-22",
@@ -5919,7 +5944,7 @@
           "matchNo": 118016,
           "status": null,
           "date": "2026-10-25",
-          "time": null,
+          "time": "15:15",
           "home": {
             "name": "SC Kriens IIII",
             "tier": null,
@@ -6676,7 +6701,7 @@
           "matchNo": 118016,
           "status": null,
           "date": "2026-10-25",
-          "time": null,
+          "time": "15:15",
           "home": {
             "name": "SC Kriens IIII",
             "tier": null,
@@ -7502,7 +7527,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328936,
           "matchNo": 117983,
           "status": null,
           "date": "2026-08-22",
@@ -14875,8 +14900,131 @@
         "home": 3,
         "away": 3
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 2,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 831116,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 5,
+          "stoppage": 0,
+          "minuteRaw": "5'",
+          "label": "Tor Buochs",
+          "detail": "1:0Torschütze Lukas Niederberger",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Lukas Niederberger"
+        },
+        {
+          "eventId": 1,
+          "roleId": 572276,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 45,
+          "stoppage": 0,
+          "minuteRaw": "45'",
+          "label": "Tor Buochs",
+          "detail": "2:0Torschütze Yannic Filliger",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Yannic Filliger"
+        },
+        {
+          "eventId": 3,
+          "roleId": 922714,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 71,
+          "stoppage": 0,
+          "minuteRaw": "71'",
+          "label": "Verwarnung Samson Mathis (Stans)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1501703,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 75,
+          "stoppage": 0,
+          "minuteRaw": "75'",
+          "label": "Tor Buochs",
+          "detail": "3:0Torschütze Alex Zimmermann",
+          "runningScore": {
+            "home": 3,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Alex Zimmermann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 922714,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Tor Stans",
+          "detail": "3:1Torschütze Samson Mathis",
+          "runningScore": {
+            "home": 3,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Samson Mathis"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1319918,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 83,
+          "stoppage": 0,
+          "minuteRaw": "83'",
+          "label": "Tor Stans",
+          "detail": "3:2Torschütze Tenzin Namgyal Taksogtsang",
+          "runningScore": {
+            "home": 3,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Tenzin Namgyal Taksogtsang"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1319918,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 86,
+          "stoppage": 0,
+          "minuteRaw": "86'",
+          "label": "Tor Stans",
+          "detail": "3:3Torschütze Tenzin Namgyal Taksogtsang",
+          "runningScore": {
+            "home": 3,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Tenzin Namgyal Taksogtsang"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "SC Buochs III",
@@ -14968,7 +15116,12 @@
               "name": "Lukas Niederberger",
               "captain": false,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "5'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -14978,7 +15131,12 @@
               "name": "Yannic Filliger",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "45'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -15020,7 +15178,12 @@
               "name": "Alex Zimmermann",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "75'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -15122,7 +15285,16 @@
               "name": "Tenzin Namgyal Taksogtsang",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "86'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "83'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -15132,7 +15304,16 @@
               "name": "Samson Mathis",
               "captain": false,
               "position": "Mittelfeld linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "78'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "71'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -15262,8 +15443,185 @@
         "home": 1,
         "away": 8
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 0,
+        "away": 6
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 970850,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 2,
+          "stoppage": 0,
+          "minuteRaw": "2'",
+          "label": "Tor Alpnach",
+          "detail": "0:1Torschütze Kevin Stadelmann",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Kevin Stadelmann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 970850,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 21,
+          "stoppage": 0,
+          "minuteRaw": "21'",
+          "label": "Tor Alpnach",
+          "detail": "0:2Torschütze Kevin Stadelmann",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Kevin Stadelmann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 970850,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 34,
+          "stoppage": 0,
+          "minuteRaw": "34'",
+          "label": "Tor Alpnach",
+          "detail": "0:3Torschütze Kevin Stadelmann",
+          "runningScore": {
+            "home": 0,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Kevin Stadelmann"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1507872,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 42,
+          "stoppage": 0,
+          "minuteRaw": "42'",
+          "label": "Verwarnung Mahushi Malosha (Inter Altstadt)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 970850,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 44,
+          "stoppage": 0,
+          "minuteRaw": "44'",
+          "label": "Tor Alpnach",
+          "detail": "0:4Torschütze Kevin Stadelmann",
+          "runningScore": {
+            "home": 0,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Kevin Stadelmann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1088411,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 45,
+          "stoppage": 2,
+          "minuteRaw": "45'+2'",
+          "label": "Tor Alpnach",
+          "detail": "0:5Torschütze Noah Zemp",
+          "runningScore": {
+            "home": 0,
+            "away": 5
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Noah Zemp"
+        },
+        {
+          "eventId": 1,
+          "roleId": 970850,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 45,
+          "stoppage": 3,
+          "minuteRaw": "45'+3'",
+          "label": "Tor Alpnach",
+          "detail": "0:6Torschütze Kevin Stadelmann",
+          "runningScore": {
+            "home": 0,
+            "away": 6
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Kevin Stadelmann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1334268,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 46,
+          "stoppage": 0,
+          "minuteRaw": "46'",
+          "label": "Tor Inter Altstadt",
+          "detail": "1:6Torschütze Temessghen Ghebresilassie",
+          "runningScore": {
+            "home": 1,
+            "away": 6
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Temessghen Ghebresilassie"
+        },
+        {
+          "eventId": 1,
+          "roleId": 546629,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 54,
+          "stoppage": 0,
+          "minuteRaw": "54'",
+          "label": "Tor Alpnach",
+          "detail": "1:7Torschütze Valentin Blättler",
+          "runningScore": {
+            "home": 1,
+            "away": 7
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Valentin Blättler"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1061028,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 75,
+          "stoppage": 0,
+          "minuteRaw": "75'",
+          "label": "Tor Alpnach",
+          "detail": "1:8Torschütze Kevin Awuor",
+          "runningScore": {
+            "home": 1,
+            "away": 8
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Kevin Awuor"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Inter Altstadt",
@@ -15315,7 +15673,12 @@
               "name": "Mahushi Malosha",
               "captain": false,
               "position": "Mittelfeld defensiv",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "42'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -15325,7 +15688,12 @@
               "name": "Temessghen Ghebresilassie",
               "captain": false,
               "position": "Mittelfeld rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "46'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -15550,7 +15918,12 @@
               "name": "Noah Zemp",
               "captain": false,
               "position": "Mittelfeld rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "45'+2'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -15590,7 +15963,28 @@
               "name": "Kevin Stadelmann",
               "captain": false,
               "position": "Sturmspitze rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "45'+3'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "44'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "34'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "21'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "2'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -15612,7 +16006,12 @@
               "name": "Kevin Awuor",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "75'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -15622,7 +16021,12 @@
               "name": "Valentin Blättler",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "54'"
+                }
+              ],
               "appeared": true
             },
             {

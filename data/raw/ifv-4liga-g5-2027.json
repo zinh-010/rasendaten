@@ -58,7 +58,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13030&ls=25896&sg=70466&a=mrr",
-  "collectedAt": "2026-08-23T09:55:48.356Z",
+  "collectedAt": "2026-08-25T00:29:21.118Z",
   "matches": [
     {
       "telegramId": 4328321,
@@ -113,9 +113,9 @@
       "away": "FC Knutwil",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "played": true,
       "note": null,
       "date": "2026-08-24",
       "section": "4. Liga - Gruppe 5"
@@ -1734,6 +1734,85 @@
     },
     {
       "rank": 3,
+      "team": "FC Buttisholz II",
+      "withdrawn": false,
+      "clubPageId": 388,
+      "played": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "bonus": "(0)",
+      "goalsFor": 3,
+      "goalsAgainst": 2,
+      "goalDiff": 1,
+      "points": 3,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31438,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 59397,
+          "label": "4. Liga II",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 47642,
+          "label": "Junioren B 2. Stärkeklasse | SG Buttisholz-Grosswangen",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 31442,
+          "label": "Junioren C 3. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 50341,
+          "label": "Senioren 30+ Promotion | Team Nottwil/Buttisholz",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 31440,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 76778,
+          "label": "Junioren D-7",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 45915,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 31445,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 31446,
+          "label": "Junioren F",
+          "orgId": 7,
+          "clubPageId": 388
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "team": "FC Entlebuch",
       "withdrawn": false,
       "clubPageId": 385,
@@ -1957,7 +2036,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "FC Hitzkirch II",
       "withdrawn": false,
       "clubPageId": 354,
@@ -2085,158 +2164,6 @@
     },
     {
       "rank": null,
-      "team": "FC Knutwil",
-      "withdrawn": false,
-      "clubPageId": 358,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31021,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31022,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 77915,
-          "label": "Junioren C 3. Stärkeklasse | Team Surental Ca",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 78489,
-          "label": "Junioren C 3. Stärkeklasse | Team Surental Cb",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 76653,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 76652,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31029,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31026,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 79544,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 358
-        }
-      ]
-    },
-    {
-      "rank": null,
-      "team": "FC Buttisholz II",
-      "withdrawn": false,
-      "clubPageId": 388,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31438,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 59397,
-          "label": "4. Liga II",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 47642,
-          "label": "Junioren B 2. Stärkeklasse | SG Buttisholz-Grosswangen",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 31442,
-          "label": "Junioren C 3. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 50341,
-          "label": "Senioren 30+ Promotion | Team Nottwil/Buttisholz",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 31440,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 76778,
-          "label": "Junioren D-7",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 45915,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 31445,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 31446,
-          "label": "Junioren F",
-          "orgId": 7,
-          "clubPageId": 388
-        }
-      ]
-    },
-    {
-      "rank": null,
       "team": "FC Schüpfheim",
       "withdrawn": false,
       "clubPageId": 377,
@@ -2250,7 +2177,7 @@
       "goalDiff": 0,
       "points": 0,
       "remark": null,
-      "lineBelow": true,
+      "lineBelow": false,
       "_clubTeams": [
         {
           "teamId": 31286,
@@ -2335,6 +2262,79 @@
           "label": "Junioren G",
           "orgId": 7,
           "clubPageId": 377
+        }
+      ]
+    },
+    {
+      "rank": 8,
+      "team": "FC Knutwil",
+      "withdrawn": false,
+      "clubPageId": 358,
+      "played": 1,
+      "wins": 0,
+      "draws": 0,
+      "losses": 1,
+      "bonus": "(0)",
+      "goalsFor": 2,
+      "goalsAgainst": 3,
+      "goalDiff": -1,
+      "points": 0,
+      "remark": null,
+      "lineBelow": true,
+      "_clubTeams": [
+        {
+          "teamId": 31021,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31022,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 77915,
+          "label": "Junioren C 3. Stärkeklasse | Team Surental Ca",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 78489,
+          "label": "Junioren C 3. Stärkeklasse | Team Surental Cb",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 76653,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 76652,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31029,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31026,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 79544,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 358
         }
       ]
     },
@@ -2506,9 +2506,59 @@
   "rankingNote": null,
   "officialScorers": [
     {
+      "goals": 2,
+      "name": "Brun Dario",
+      "club": "FC Escholzmatt-Marbach"
+    },
+    {
+      "goals": 2,
+      "name": "Bucheli Raphael",
+      "club": "FC Willisau"
+    },
+    {
+      "goals": 2,
+      "name": "Fernandes Madeira Goncalo Vicente",
+      "club": "FC Escholzmatt-Marbach"
+    },
+    {
+      "goals": 2,
+      "name": "Portmann Cyrill",
+      "club": "FC Entlebuch"
+    },
+    {
+      "goals": 2,
+      "name": "Zemp Elias",
+      "club": "FC Buttisholz"
+    },
+    {
       "goals": 1,
       "name": "Arnold Pascal",
       "club": "FC Hochdorf"
+    },
+    {
+      "goals": 1,
+      "name": "Berisha Dorenton",
+      "club": "FC Escholzmatt-Marbach"
+    },
+    {
+      "goals": 1,
+      "name": "Berisha Pashk",
+      "club": "FC Wolhusen"
+    },
+    {
+      "goals": 1,
+      "name": "Brunner Louis",
+      "club": "FC Buttisholz"
+    },
+    {
+      "goals": 1,
+      "name": "Ehrler Pascal",
+      "club": "FC Knutwil"
+    },
+    {
+      "goals": 1,
+      "name": "Gerber Sven",
+      "club": "FC Knutwil"
     },
     {
       "goals": 1,
@@ -2517,8 +2567,18 @@
     },
     {
       "goals": 1,
+      "name": "Wigger Adrian",
+      "club": "FC Entlebuch"
+    },
+    {
+      "goals": 1,
       "name": "Wildisen Raphael",
       "club": "FC Hochdorf"
+    },
+    {
+      "goals": 1,
+      "name": "Wisler Ramon",
+      "club": "FC Willisau"
     },
     {
       "goals": 1,
@@ -2677,7 +2737,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328325,
           "matchNo": 117373,
           "status": null,
           "date": "2026-08-22",
@@ -3844,6 +3904,607 @@
       ]
     },
     {
+      "team": "FC Buttisholz II",
+      "clubPageId": 388,
+      "orgId": 7,
+      "teamId": 59397,
+      "teamLabel": "4. Liga II",
+      "clubNumber": 2550,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2550.gif",
+      "clubTeams": [
+        {
+          "teamId": 31438,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 59397,
+          "label": "4. Liga II",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 47642,
+          "label": "Junioren B 2. Stärkeklasse | SG Buttisholz-Grosswangen",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 31442,
+          "label": "Junioren C 3. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 50341,
+          "label": "Senioren 30+ Promotion | Team Nottwil/Buttisholz",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 31440,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 76778,
+          "label": "Junioren D-7",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 45915,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 31445,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 388
+        },
+        {
+          "teamId": 31446,
+          "label": "Junioren F",
+          "orgId": 7,
+          "clubPageId": 388
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4308176,
+          "matchNo": 701332,
+          "status": null,
+          "date": "2026-07-30",
+          "time": "20:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "homeGoals": 7,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4327248,
+          "matchNo": 703555,
+          "status": null,
+          "date": "2026-08-05",
+          "time": "20:00",
+          "home": {
+            "name": "FC Urnäsch 1",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 1776,
+            "orgId": 9
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": 4326379,
+          "matchNo": 703456,
+          "status": null,
+          "date": "2026-08-10",
+          "time": "20:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Willisau III",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 382,
+            "orgId": 7
+          },
+          "homeGoals": 3,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": 4308177,
+          "matchNo": 701333,
+          "status": null,
+          "date": "2026-08-14",
+          "time": "20:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Rothenburg II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 373,
+            "orgId": 7
+          },
+          "homeGoals": 0,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4328322,
+          "matchNo": 117370,
+          "status": null,
+          "date": "2026-08-24",
+          "time": "20:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 358,
+            "orgId": 7
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117378,
+          "status": null,
+          "date": "2026-08-29",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hochdorf 04",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117379,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "18:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117388,
+          "status": null,
+          "date": "2026-09-13",
+          "time": "14:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Entlebuch",
+            "tier": null,
+            "own": false,
+            "clubPageId": 385,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117390,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "20:15",
+          "home": {
+            "name": "FC Hitzkirch II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 354,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117397,
+          "status": null,
+          "date": "2026-10-02",
+          "time": "20:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": false,
+            "clubPageId": 351,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117401,
+          "status": null,
+          "date": "2026-10-10",
+          "time": "18:00",
+          "home": {
+            "name": "FC Wolhusen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 383,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117406,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "18:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Schüpfheim",
+            "tier": null,
+            "own": false,
+            "clubPageId": 377,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117412,
+          "status": null,
+          "date": "2026-10-25",
+          "time": "14:00",
+          "home": {
+            "name": "FC Willisau II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 382,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117415,
+          "status": null,
+          "date": "2027-04-03",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 358,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117423,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "20:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hochdorf 04",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117424,
+          "status": null,
+          "date": "2027-04-17",
+          "time": null,
+          "home": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117433,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "19:15",
+          "home": {
+            "name": "FC Entlebuch",
+            "tier": null,
+            "own": false,
+            "clubPageId": 385,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117435,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "20:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hitzkirch II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 354,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117442,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "18:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": false,
+            "clubPageId": 351,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117446,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "20:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Wolhusen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 383,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117451,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "18:00",
+          "home": {
+            "name": "FC Schüpfheim",
+            "tier": null,
+            "own": false,
+            "clubPageId": 377,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117457,
+          "status": null,
+          "date": "2027-06-06",
+          "time": "14:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Willisau II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 382,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
       "team": "FC Entlebuch",
       "clubPageId": 385,
       "orgId": 7,
@@ -4017,7 +4678,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4402621,
           "matchNo": 708439,
           "status": null,
           "date": "2026-08-18",
@@ -4041,7 +4702,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328323,
           "matchNo": 117371,
           "status": null,
           "date": "2026-08-22",
@@ -4678,7 +5339,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328323,
           "matchNo": 117371,
           "status": null,
           "date": "2026-08-22",
@@ -5737,1202 +6398,6 @@
       ]
     },
     {
-      "team": "FC Knutwil",
-      "clubPageId": 358,
-      "orgId": 7,
-      "teamId": 31021,
-      "teamLabel": "4. Liga",
-      "clubNumber": 2518,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2518.gif",
-      "clubTeams": [
-        {
-          "teamId": 31021,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31022,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 77915,
-          "label": "Junioren C 3. Stärkeklasse | Team Surental Ca",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 78489,
-          "label": "Junioren C 3. Stärkeklasse | Team Surental Cb",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 76653,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 76652,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31029,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31026,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 79544,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 358
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4307583,
-          "matchNo": 700933,
-          "status": null,
-          "date": "2026-08-04",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Malters",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 367,
-            "orgId": 7
-          },
-          "homeGoals": 5,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 700233,
-          "status": "Spiel findet nicht statt (keine Neuansetzung)",
-          "date": "2026-08-07",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Eich",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 390,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": 4306034,
-          "matchNo": 700536,
-          "status": null,
-          "date": "2026-08-11",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Willisau II",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 382,
-            "orgId": 7
-          },
-          "homeGoals": 4,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": 4337738,
-          "matchNo": 510251,
-          "status": null,
-          "date": "2026-08-18",
-          "time": "20:15",
-          "home": {
-            "name": "FC Wolhusen",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 383,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 0,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117370,
-          "status": null,
-          "date": "2026-08-24",
-          "time": "20:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 388,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117377,
-          "status": null,
-          "date": "2026-09-02",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Entlebuch",
-            "tier": null,
-            "own": false,
-            "clubPageId": 385,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117386,
-          "status": null,
-          "date": "2026-09-13",
-          "time": "14:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": false,
-            "clubPageId": 351,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117381,
-          "status": null,
-          "date": "2026-09-17",
-          "time": "20:15",
-          "home": {
-            "name": "FC Hitzkirch II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 354,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117392,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "FC Wolhusen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 383,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117395,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "18:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Schüpfheim",
-            "tier": null,
-            "own": false,
-            "clubPageId": 377,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117403,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "19:30",
-          "home": {
-            "name": "FC Willisau II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 382,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117404,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "20:00",
-          "home": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117413,
-          "status": null,
-          "date": "2026-10-23",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hochdorf 04",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117415,
-          "status": null,
-          "date": "2027-04-03",
-          "time": "18:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 388,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117422,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "19:15",
-          "home": {
-            "name": "FC Entlebuch",
-            "tier": null,
-            "own": false,
-            "clubPageId": 385,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117426,
-          "status": null,
-          "date": "2027-04-17",
-          "time": "18:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hitzkirch II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 354,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117431,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "18:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": false,
-            "clubPageId": 351,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117437,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "18:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Wolhusen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 383,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117440,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "18:00",
-          "home": {
-            "name": "FC Schüpfheim",
-            "tier": null,
-            "own": false,
-            "clubPageId": 377,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117448,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "18:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Willisau II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 382,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117449,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "18:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117458,
-          "status": null,
-          "date": "2027-06-06",
-          "time": "14:00",
-          "home": {
-            "name": "FC Hochdorf 04",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "FC Buttisholz II",
-      "clubPageId": 388,
-      "orgId": 7,
-      "teamId": 59397,
-      "teamLabel": "4. Liga II",
-      "clubNumber": 2550,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2550.gif",
-      "clubTeams": [
-        {
-          "teamId": 31438,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 59397,
-          "label": "4. Liga II",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 47642,
-          "label": "Junioren B 2. Stärkeklasse | SG Buttisholz-Grosswangen",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 31442,
-          "label": "Junioren C 3. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 50341,
-          "label": "Senioren 30+ Promotion | Team Nottwil/Buttisholz",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 31440,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 76778,
-          "label": "Junioren D-7",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 45915,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 31445,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 388
-        },
-        {
-          "teamId": 31446,
-          "label": "Junioren F",
-          "orgId": 7,
-          "clubPageId": 388
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4308176,
-          "matchNo": 701332,
-          "status": null,
-          "date": "2026-07-30",
-          "time": "20:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "homeGoals": 7,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4327248,
-          "matchNo": 703555,
-          "status": null,
-          "date": "2026-08-05",
-          "time": "20:00",
-          "home": {
-            "name": "FC Urnäsch 1",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 1776,
-            "orgId": 9
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 5,
-          "played": true
-        },
-        {
-          "telegramId": 4326379,
-          "matchNo": 703456,
-          "status": null,
-          "date": "2026-08-10",
-          "time": "20:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Willisau III",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 382,
-            "orgId": 7
-          },
-          "homeGoals": 3,
-          "awayGoals": 5,
-          "played": true
-        },
-        {
-          "telegramId": 4308177,
-          "matchNo": 701333,
-          "status": null,
-          "date": "2026-08-14",
-          "time": "20:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Rothenburg II",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 373,
-            "orgId": 7
-          },
-          "homeGoals": 0,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117370,
-          "status": null,
-          "date": "2026-08-24",
-          "time": "20:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 358,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117378,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "20:00",
-          "home": {
-            "name": "FC Hochdorf 04",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117379,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "18:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117388,
-          "status": null,
-          "date": "2026-09-13",
-          "time": "14:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Entlebuch",
-            "tier": null,
-            "own": false,
-            "clubPageId": 385,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117390,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "20:15",
-          "home": {
-            "name": "FC Hitzkirch II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 354,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117397,
-          "status": null,
-          "date": "2026-10-02",
-          "time": "20:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": false,
-            "clubPageId": 351,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117401,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "18:00",
-          "home": {
-            "name": "FC Wolhusen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 383,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117406,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "18:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Schüpfheim",
-            "tier": null,
-            "own": false,
-            "clubPageId": 377,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117412,
-          "status": null,
-          "date": "2026-10-25",
-          "time": "14:00",
-          "home": {
-            "name": "FC Willisau II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 382,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117415,
-          "status": null,
-          "date": "2027-04-03",
-          "time": "18:00",
-          "home": {
-            "name": "FC Knutwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 358,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117423,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "20:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hochdorf 04",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117424,
-          "status": null,
-          "date": "2027-04-17",
-          "time": null,
-          "home": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117433,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "19:15",
-          "home": {
-            "name": "FC Entlebuch",
-            "tier": null,
-            "own": false,
-            "clubPageId": 385,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117435,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "20:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hitzkirch II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 354,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117442,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "18:00",
-          "home": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": null,
-            "own": false,
-            "clubPageId": 351,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117446,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "20:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Wolhusen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 383,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117451,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "18:00",
-          "home": {
-            "name": "FC Schüpfheim",
-            "tier": null,
-            "own": false,
-            "clubPageId": 377,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117457,
-          "status": null,
-          "date": "2027-06-06",
-          "time": "14:00",
-          "home": {
-            "name": "FC Buttisholz II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Willisau II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 382,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
       "team": "FC Schüpfheim",
       "clubPageId": 377,
       "orgId": 7,
@@ -7630,6 +7095,601 @@
       ]
     },
     {
+      "team": "FC Knutwil",
+      "clubPageId": 358,
+      "orgId": 7,
+      "teamId": 31021,
+      "teamLabel": "4. Liga",
+      "clubNumber": 2518,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2518.gif",
+      "clubTeams": [
+        {
+          "teamId": 31021,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31022,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 77915,
+          "label": "Junioren C 3. Stärkeklasse | Team Surental Ca",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 78489,
+          "label": "Junioren C 3. Stärkeklasse | Team Surental Cb",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 76653,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 76652,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31029,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31026,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 79544,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 358
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4307583,
+          "matchNo": 700933,
+          "status": null,
+          "date": "2026-08-04",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Malters",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 367,
+            "orgId": 7
+          },
+          "homeGoals": 5,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 700233,
+          "status": "Spiel findet nicht statt (keine Neuansetzung)",
+          "date": "2026-08-07",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Eich",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 390,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": 4306034,
+          "matchNo": 700536,
+          "status": null,
+          "date": "2026-08-11",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Willisau II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 382,
+            "orgId": 7
+          },
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4337738,
+          "matchNo": 510251,
+          "status": null,
+          "date": "2026-08-18",
+          "time": "20:15",
+          "home": {
+            "name": "FC Wolhusen",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 383,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4328322,
+          "matchNo": 117370,
+          "status": null,
+          "date": "2026-08-24",
+          "time": "20:00",
+          "home": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 388,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117377,
+          "status": null,
+          "date": "2026-09-02",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Entlebuch",
+            "tier": null,
+            "own": false,
+            "clubPageId": 385,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117386,
+          "status": null,
+          "date": "2026-09-13",
+          "time": "14:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": false,
+            "clubPageId": 351,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117381,
+          "status": null,
+          "date": "2026-09-17",
+          "time": "20:15",
+          "home": {
+            "name": "FC Hitzkirch II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 354,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117392,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
+            "name": "FC Wolhusen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 383,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117395,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Schüpfheim",
+            "tier": null,
+            "own": false,
+            "clubPageId": 377,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117403,
+          "status": null,
+          "date": "2026-10-10",
+          "time": "19:30",
+          "home": {
+            "name": "FC Willisau II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 382,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117404,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "20:00",
+          "home": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117413,
+          "status": null,
+          "date": "2026-10-23",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hochdorf 04",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117415,
+          "status": null,
+          "date": "2027-04-03",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 388,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117422,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "19:15",
+          "home": {
+            "name": "FC Entlebuch",
+            "tier": null,
+            "own": false,
+            "clubPageId": 385,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117426,
+          "status": null,
+          "date": "2027-04-17",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hitzkirch II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 354,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117431,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "18:00",
+          "home": {
+            "name": "FC Escholzmatt-Marbach",
+            "tier": null,
+            "own": false,
+            "clubPageId": 351,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117437,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Wolhusen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 383,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117440,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "18:00",
+          "home": {
+            "name": "FC Schüpfheim",
+            "tier": null,
+            "own": false,
+            "clubPageId": 377,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117448,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Willisau II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 382,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117449,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117458,
+          "status": null,
+          "date": "2027-06-06",
+          "time": "14:00",
+          "home": {
+            "name": "FC Hochdorf 04",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
       "team": "FC Wolhusen",
       "clubPageId": 383,
       "orgId": 7,
@@ -7809,7 +7869,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328325,
           "matchNo": 117373,
           "status": null,
           "date": "2026-08-22",
@@ -30356,6 +30416,476 @@
         }
       }
     },
+    "4328322": {
+      "telegramId": 4328322,
+      "matchNo": 117370,
+      "competition": "Meisterschaft - 4. Liga / Gruppe 5",
+      "date": "2026-08-24",
+      "time": "20:00",
+      "venue": "Sportpark, Buttisholz - 1",
+      "home": {
+        "name": "FC Buttisholz II",
+        "teamId": 59397,
+        "clubId": 2550,
+        "logo": "https://blob.football.ch/logos/Verein/2550.gif"
+      },
+      "away": {
+        "name": "FC Knutwil",
+        "teamId": 31021,
+        "clubId": 2518,
+        "logo": "https://blob.football.ch/logos/Verein/2518.gif"
+      },
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "halftime": {
+        "home": 1,
+        "away": 0
+      },
+      "events": [],
+      "lineups": {
+        "home": {
+          "team": "FC Buttisholz II",
+          "starters": [
+            {
+              "personId": 1042478,
+              "roleId": 1199683,
+              "number": 1,
+              "name": "Nando Helfenstein",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1042484,
+              "roleId": 1199689,
+              "number": 15,
+              "name": "Simon Lustenberger",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 792959,
+              "roleId": 889204,
+              "number": 6,
+              "name": "Raphael Coelho",
+              "captain": true,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 899505,
+              "roleId": 1022308,
+              "number": 21,
+              "name": "Léon Ziswiler",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 999688,
+              "roleId": 1145570,
+              "number": 12,
+              "name": "Jan Emmenegger",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 836307,
+              "roleId": 942442,
+              "number": 20,
+              "name": "Nils Brunner",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1043396,
+              "roleId": 1200819,
+              "number": 5,
+              "name": "Julien Egli",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1081058,
+              "roleId": 1247197,
+              "number": 10,
+              "name": "Elias Zemp",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 595010,
+              "roleId": 628507,
+              "number": 9,
+              "name": "Martin Bühler",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1143051,
+              "roleId": 1323580,
+              "number": 7,
+              "name": "Julian Unverzagt",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 744270,
+              "roleId": 826115,
+              "number": 2,
+              "name": "Dominik Jetishi",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1042480,
+              "roleId": 1199685,
+              "number": 13,
+              "name": "Gian Elia Hollenstein",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 999687,
+              "roleId": 1145569,
+              "number": 11,
+              "name": "Joel Coelho",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1042488,
+              "roleId": 1199693,
+              "number": 3,
+              "name": "Louis Brunner",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 814261,
+              "roleId": 914895,
+              "number": 8,
+              "name": "Dario Haldi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 823725,
+              "roleId": 927061,
+              "number": 14,
+              "name": "Dominik Epli",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 785300,
+              "roleId": 879071,
+              "number": 17,
+              "name": "Yanick Suppiger",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 785300,
+              "name": "Yanick Suppiger"
+            },
+            {
+              "personId": 837420,
+              "name": "Roland Widmer"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Christian Betschart"
+            },
+            {
+              "name": "Jérôme Bucheli"
+            },
+            {
+              "name": "Alessandro Rogger"
+            },
+            {
+              "name": "Fabio Schmid"
+            },
+            {
+              "name": "Luc Meier"
+            },
+            {
+              "name": "Timon Kaufmann"
+            },
+            {
+              "name": "Dario Rogger"
+            },
+            {
+              "name": "Tobias Schnider"
+            },
+            {
+              "name": "Jonas Ineichen"
+            },
+            {
+              "name": "Sandro Meier"
+            },
+            {
+              "name": "Tobias Goller"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Knutwil",
+          "starters": [
+            {
+              "personId": 1396763,
+              "roleId": 1647296,
+              "number": 20,
+              "name": "Filippo Pantusa",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 895281,
+              "roleId": 1016972,
+              "number": 3,
+              "name": "Noah Kaufmann",
+              "captain": true,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 602605,
+              "roleId": 639300,
+              "number": 6,
+              "name": "Simon Habermacher",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 590847,
+              "roleId": 623757,
+              "number": 17,
+              "name": "Pascal Ehrler",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1051791,
+              "roleId": 1210900,
+              "number": 2,
+              "name": "Andrin Schärli",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1124918,
+              "roleId": 1300685,
+              "number": 14,
+              "name": "Alexander Baccini",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1138888,
+              "roleId": 1317885,
+              "number": 27,
+              "name": "Mael Krummenacher",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1103279,
+              "roleId": 1274010,
+              "number": 11,
+              "name": "Ramon Albisser",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 895282,
+              "roleId": 1016973,
+              "number": 10,
+              "name": "Cyril Arnold",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 729995,
+              "roleId": 808036,
+              "number": 7,
+              "name": "Neil Hodel",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1135858,
+              "roleId": 1313743,
+              "number": 9,
+              "name": "Manuel Pfeiffer",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 886580,
+              "roleId": 1005631,
+              "number": 26,
+              "name": "Julian Richter",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 933771,
+              "roleId": 1064849,
+              "number": 22,
+              "name": "Tim Bieri",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1124925,
+              "roleId": 1300692,
+              "number": 5,
+              "name": "Elias Albisser",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1007141,
+              "roleId": 1155494,
+              "number": 23,
+              "name": "Noah Krummenacher",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1171854,
+              "roleId": 1360019,
+              "number": 4,
+              "name": "Silas Müller",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 729994,
+              "roleId": 808035,
+              "number": 18,
+              "name": "Mario Schmidlin",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1104321,
+              "roleId": 1275339,
+              "number": 15,
+              "name": "Sven Gerber",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 246924,
+              "name": "Stefan Berwert"
+            },
+            {
+              "personId": 271771,
+              "name": "Ralph Röthlisberger"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Yale Häfliger"
+            },
+            {
+              "name": "Evan Häfliger"
+            },
+            {
+              "name": "Dario Baccini"
+            },
+            {
+              "name": "Patrick Meyer"
+            },
+            {
+              "name": "Yuri Spiess"
+            },
+            {
+              "name": "Sacha Vogel"
+            }
+          ]
+        }
+      }
+    },
     "4328323": {
       "telegramId": 4328323,
       "matchNo": 117371,
@@ -30379,8 +30909,142 @@
         "home": 3,
         "away": 3
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 2,
+        "away": 3
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 831877,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 2,
+          "stoppage": 0,
+          "minuteRaw": "2'",
+          "label": "Tor Willisau",
+          "detail": "0:1Torschütze Raphael Bucheli",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Raphael Bucheli"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1098858,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 5,
+          "stoppage": 0,
+          "minuteRaw": "5'",
+          "label": "Tor Entlebuch",
+          "detail": "1:1Torschütze Cyrill Portmann",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Cyrill Portmann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 831877,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 14,
+          "stoppage": 0,
+          "minuteRaw": "14'",
+          "label": "Tor Willisau",
+          "detail": "1:2Torschütze Raphael Bucheli",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Raphael Bucheli"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1098858,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 31,
+          "stoppage": 0,
+          "minuteRaw": "31'",
+          "label": "Tor Entlebuch",
+          "detail": "2:2Torschütze Cyrill Portmann",
+          "runningScore": {
+            "home": 2,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Cyrill Portmann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1073189,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 40,
+          "stoppage": 0,
+          "minuteRaw": "40'",
+          "label": "Tor Willisau",
+          "detail": "2:3Torschütze Ramon Wisler",
+          "runningScore": {
+            "home": 2,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ramon Wisler"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1328094,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 52,
+          "stoppage": 0,
+          "minuteRaw": "52'",
+          "label": "Verwarnung Fabian Koch (Entlebuch)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 659074,
+          "type": "goal",
+          "icon": "tor_em.gif",
+          "minute": 90,
+          "stoppage": 4,
+          "minuteRaw": "90'+4'",
+          "label": "Tor Entlebuch",
+          "detail": "3:3Torschütze Adrian Wigger (Penalty)",
+          "runningScore": {
+            "home": 3,
+            "away": 3
+          },
+          "penalty": true,
+          "ownGoal": false,
+          "scorer": "Adrian Wigger"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1751385,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 4,
+          "minuteRaw": "90'+4'",
+          "label": "Verwarnung Ismael Manneh (Willisau)",
+          "detail": ""
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Entlebuch",
@@ -30452,7 +31116,12 @@
               "name": "Fabian Koch",
               "captain": false,
               "position": "Mittelfeld defensiv links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "52'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -30472,7 +31141,12 @@
               "name": "Adrian Wigger",
               "captain": false,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor_em.gif",
+                  "minute": "90'+4'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -30482,7 +31156,16 @@
               "name": "Cyrill Portmann",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "31'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "5'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -30614,7 +31297,16 @@
               "name": "Raphael Bucheli",
               "captain": true,
               "position": "Innenverteidigung links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "14'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "2'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -30654,7 +31346,12 @@
               "name": "Ramon Wisler",
               "captain": false,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "40'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -30736,7 +31433,12 @@
               "name": "Ismael Manneh",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+4'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -30810,8 +31512,175 @@
         "home": 5,
         "away": 1
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 1,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1158144,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 4,
+          "stoppage": 0,
+          "minuteRaw": "4'",
+          "label": "Tor Escholzmatt-Marbach",
+          "detail": "1:0Torschütze Dario Brun",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Brun"
+        },
+        {
+          "eventId": 3,
+          "roleId": 837322,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 20,
+          "stoppage": 0,
+          "minuteRaw": "20'",
+          "label": "Verwarnung Jason Schöpfer (Escholzmatt-Marbach)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1181648,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 37,
+          "stoppage": 0,
+          "minuteRaw": "37'",
+          "label": "Verwarnung David Bucher (Wolhusen)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1122142,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 49,
+          "stoppage": 0,
+          "minuteRaw": "49'",
+          "label": "Verwarnung Rafael Lage (Wolhusen)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 914416,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 51,
+          "stoppage": 0,
+          "minuteRaw": "51'",
+          "label": "Tor Escholzmatt-Marbach",
+          "detail": "2:0Torschütze Goncalo Vicente Fernandes Madeira",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Goncalo Vicente Fernandes Madeira"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1158144,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 58,
+          "stoppage": 0,
+          "minuteRaw": "58'",
+          "label": "Tor Escholzmatt-Marbach",
+          "detail": "3:0Torschütze Dario Brun",
+          "runningScore": {
+            "home": 3,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Brun"
+        },
+        {
+          "eventId": 3,
+          "roleId": 578464,
+          "type": "yellow",
+          "icon": "gelbbank.jpg",
+          "minute": 60,
+          "stoppage": 0,
+          "minuteRaw": "60'",
+          "label": "Verwarnung Pirmin Bieri (Escholzmatt-Marbach)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1317158,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 60,
+          "stoppage": 0,
+          "minuteRaw": "60'",
+          "label": "Verwarnung Andrin Doppmann (Escholzmatt-Marbach)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 914416,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 71,
+          "stoppage": 0,
+          "minuteRaw": "71'",
+          "label": "Tor Escholzmatt-Marbach",
+          "detail": "4:0Torschütze Goncalo Vicente Fernandes Madeira",
+          "runningScore": {
+            "home": 4,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Goncalo Vicente Fernandes Madeira"
+        },
+        {
+          "eventId": 1,
+          "roleId": 487191,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 77,
+          "stoppage": 0,
+          "minuteRaw": "77'",
+          "label": "Tor Wolhusen",
+          "detail": "4:1Torschütze Pashk Berisha",
+          "runningScore": {
+            "home": 4,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Pashk Berisha"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1063304,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 87,
+          "stoppage": 0,
+          "minuteRaw": "87'",
+          "label": "Tor Escholzmatt-Marbach",
+          "detail": "5:1Torschütze Dorenton Berisha",
+          "runningScore": {
+            "home": 5,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dorenton Berisha"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Escholzmatt-Marbach",
@@ -30833,7 +31702,12 @@
               "name": "Jason Schöpfer",
               "captain": false,
               "position": "Libero",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "20'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -30903,7 +31777,16 @@
               "name": "Goncalo Vicente Fernandes Madeira",
               "captain": false,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "71'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "51'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -30923,7 +31806,16 @@
               "name": "Dario Brun",
               "captain": false,
               "position": "Hängende Spitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "58'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "4'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -30936,7 +31828,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 932473,
@@ -30945,7 +31837,12 @@
               "name": "Dorenton Berisha",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "87'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -30956,7 +31853,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 977276,
@@ -30985,7 +31882,12 @@
               "name": "Andrin Doppmann",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "60'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -31097,7 +31999,12 @@
               "name": "Rafael Lage",
               "captain": false,
               "position": "Mittelfeld rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "49'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -31107,7 +32014,12 @@
               "name": "David Bucher",
               "captain": false,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "37'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -31117,7 +32029,12 @@
               "name": "Pashk Berisha",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "77'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -31150,7 +32067,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 822608,
@@ -31170,7 +32087,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 997314,
@@ -31180,7 +32097,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 795300,
@@ -31200,7 +32117,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             }
           ],
           "coaches": [
@@ -34270,6 +35187,437 @@
               "name": "Adam Graf"
             }
           ]
+        }
+      }
+    },
+    "4402621": {
+      "telegramId": 4402621,
+      "matchNo": 708439,
+      "competition": "Trainingsspiele",
+      "date": "2026-08-18",
+      "time": "20:00",
+      "venue": "Sportplatz Farbschachen, Entlebuch - EB-HP",
+      "home": {
+        "name": "FC Entlebuch",
+        "teamId": 31401,
+        "clubId": 2547,
+        "logo": "https://blob.football.ch/logos/Verein/2547.gif"
+      },
+      "away": {
+        "name": "FC Malters",
+        "teamId": 31161,
+        "clubId": 2527,
+        "logo": "https://blob.football.ch/logos/Verein/2527.gif"
+      },
+      "score": {
+        "home": 6,
+        "away": 1
+      },
+      "halftime": {
+        "home": 1,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 3,
+          "roleId": 1013337,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 65,
+          "stoppage": 0,
+          "minuteRaw": "65'",
+          "label": "Verwarnung Rafael Murpf (Entlebuch)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 120951,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 75,
+          "stoppage": 0,
+          "minuteRaw": "75'",
+          "label": "Verwarnung Marcel Mathis (Malters)",
+          "detail": ""
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Entlebuch",
+          "starters": [
+            {
+              "personId": 1042469,
+              "roleId": 1199673,
+              "number": 1,
+              "name": "Noa Bieri",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 925494,
+              "roleId": 1054457,
+              "number": 13,
+              "name": "Leon Bachmann",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 925479,
+              "roleId": 1054442,
+              "number": 12,
+              "name": "Jonas Koch",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1054052,
+              "roleId": 1213628,
+              "number": 2,
+              "name": "Marcel Felder",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 792519,
+              "roleId": 888653,
+              "number": 3,
+              "name": "Cedric Wigger",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 603516,
+              "roleId": 641442,
+              "number": 9,
+              "name": "Joël Hofstetter",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 973731,
+              "roleId": 1113604,
+              "number": 8,
+              "name": "Adrian Hurschler",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1061604,
+              "roleId": 1222494,
+              "number": 24,
+              "name": "Simon Burri",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 617541,
+              "roleId": 659074,
+              "number": 19,
+              "name": "Adrian Wigger",
+              "captain": true,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 960004,
+              "roleId": 1098858,
+              "number": 17,
+              "name": "Cyrill Portmann",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 545792,
+              "roleId": 570676,
+              "number": 10,
+              "name": "Pascal Vogel",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 874087,
+              "roleId": 989406,
+              "number": 4,
+              "name": "Elio Schmid",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 959999,
+              "roleId": 1098853,
+              "number": 18,
+              "name": "Nico Stalder",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 892621,
+              "roleId": 1013337,
+              "number": 6,
+              "name": "Rafael Murpf",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "65'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 858814,
+              "roleId": 970716,
+              "number": 22,
+              "name": "Janik Reinhard",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 925468,
+              "roleId": 1054431,
+              "number": 11,
+              "name": "Aaron Roos",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 636693,
+              "roleId": 683796,
+              "number": 14,
+              "name": "Damian Renggli",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 545792,
+              "name": "Pascal Vogel"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Valentin Haas"
+            },
+            {
+              "name": "Cedric Hofstetter"
+            },
+            {
+              "name": "Lars Unternährer"
+            },
+            {
+              "name": "Oliver Berthold"
+            },
+            {
+              "name": "Donovan Brun"
+            },
+            {
+              "name": "Raphael Knüsel"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Malters",
+          "starters": [
+            {
+              "personId": 120949,
+              "roleId": 120951,
+              "number": 21,
+              "name": "Marcel Mathis",
+              "captain": false,
+              "position": "Tor",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "75'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 719668,
+              "roleId": 795049,
+              "number": 8,
+              "name": "Yannik Bucheli",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 783620,
+              "roleId": 876801,
+              "number": 3,
+              "name": "Micha Bucheli",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 925486,
+              "roleId": 1054449,
+              "number": 4,
+              "name": "Simon Agner",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 783619,
+              "roleId": 876800,
+              "number": 2,
+              "name": "Donat Furrer",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 642007,
+              "roleId": 690130,
+              "number": 6,
+              "name": "Sven Stadelmann",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 619333,
+              "roleId": 661281,
+              "number": 15,
+              "name": "Dominik Zemp",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 784977,
+              "roleId": 878598,
+              "number": 10,
+              "name": "Pascal Achermann",
+              "captain": true,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 921567,
+              "roleId": 1049471,
+              "number": 7,
+              "name": "Marco Wyss",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 947682,
+              "roleId": 1081989,
+              "number": 11,
+              "name": "Jarno Müller",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 749584,
+              "roleId": 833060,
+              "number": 17,
+              "name": "Pirmin Fallegger",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 823440,
+              "roleId": 926723,
+              "number": 13,
+              "name": "Aleksandar Komatina",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1026150,
+              "roleId": 1177966,
+              "number": 9,
+              "name": "Nik Mendel",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1034955,
+              "roleId": 1189765,
+              "number": 12,
+              "name": "Damian Oswald Ocampo",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1271516,
+              "roleId": 1491964,
+              "number": 14,
+              "name": "Nicola Pettinelli",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 212356,
+              "name": "Manuel Gomez"
+            }
+          ],
+          "absent": []
         }
       }
     }

@@ -37,7 +37,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13029&ls=25895&sg=70461&a=mrr",
-  "collectedAt": "2026-08-23T09:53:27.019Z",
+  "collectedAt": "2026-08-25T00:26:43.827Z",
   "matches": [
     {
       "telegramId": 4327831,
@@ -160,11 +160,11 @@
       "section": "3. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4327837,
-      "matchNo": 116885,
+      "telegramId": 4327836,
+      "matchNo": 116884,
       "time": "18:00",
-      "home": "FC Buttisholz",
-      "away": "FC Wauwil-Egolzwil",
+      "home": "FC Grosswangen-Ettiswil",
+      "away": "FC Nottwil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -175,11 +175,11 @@
       "section": "3. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4327836,
-      "matchNo": 116884,
+      "telegramId": 4327837,
+      "matchNo": 116885,
       "time": "18:00",
-      "home": "FC Grosswangen-Ettiswil",
-      "away": "FC Nottwil",
+      "home": "FC Buttisholz",
+      "away": "FC Wauwil-Egolzwil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -325,21 +325,6 @@
       "section": "3. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4327850,
-      "matchNo": 116898,
-      "time": "18:00",
-      "home": "FC Zell",
-      "away": "FC Wauwil-Egolzwil",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-09-12",
-      "section": "3. Liga - Gruppe 3"
-    },
-    {
       "telegramId": 4327849,
       "matchNo": 116897,
       "time": "18:00",
@@ -360,6 +345,21 @@
       "time": "18:00",
       "home": "FC Buttisholz",
       "away": "Hildisrieder SV",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-09-12",
+      "section": "3. Liga - Gruppe 3"
+    },
+    {
+      "telegramId": 4327850,
+      "matchNo": 116898,
+      "time": "18:00",
+      "home": "FC Zell",
+      "away": "FC Wauwil-Egolzwil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -430,11 +430,11 @@
       "section": "3. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4327853,
-      "matchNo": 116901,
+      "telegramId": 4327857,
+      "matchNo": 116905,
       "time": "17:30",
-      "home": "SC Eich",
-      "away": "FC Ruswil",
+      "home": "Hildisrieder SV",
+      "away": "FC Entlebuch",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -445,11 +445,11 @@
       "section": "3. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4327857,
-      "matchNo": 116905,
+      "telegramId": 4327853,
+      "matchNo": 116901,
       "time": "17:30",
-      "home": "Hildisrieder SV",
-      "away": "FC Entlebuch",
+      "home": "SC Eich",
+      "away": "FC Ruswil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -505,6 +505,21 @@
       "section": "3. Liga - Gruppe 3"
     },
     {
+      "telegramId": 4327861,
+      "matchNo": 116909,
+      "time": "20:00",
+      "home": "FC Zell",
+      "away": "Hildisrieder SV",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-09-25",
+      "section": "3. Liga - Gruppe 3"
+    },
+    {
       "telegramId": 4327862,
       "matchNo": 116910,
       "time": "20:00",
@@ -525,21 +540,6 @@
       "time": "14:00",
       "home": "FC Entlebuch",
       "away": "FC Grosswangen-Ettiswil",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-09-27",
-      "section": "3. Liga - Gruppe 3"
-    },
-    {
-      "telegramId": 4327861,
-      "matchNo": 116909,
-      "time": "14:00",
-      "home": "FC Zell",
-      "away": "Hildisrieder SV",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -6266,8 +6266,8 @@
           "telegramId": null,
           "matchNo": 116909,
           "status": null,
-          "date": "2026-09-27",
-          "time": "14:00",
+          "date": "2026-09-25",
+          "time": "20:00",
           "home": {
             "name": "FC Zell",
             "tier": null,
@@ -7876,8 +7876,8 @@
           "telegramId": null,
           "matchNo": 116909,
           "status": null,
-          "date": "2026-09-27",
-          "time": "14:00",
+          "date": "2026-09-25",
+          "time": "20:00",
           "home": {
             "name": "FC Zell",
             "tier": null,

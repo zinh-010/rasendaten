@@ -58,7 +58,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13030&ls=25896&sg=70465&a=mrr",
-  "collectedAt": "2026-08-23T09:55:19.825Z",
+  "collectedAt": "2026-08-25T00:28:50.912Z",
   "matches": [
     {
       "telegramId": 4328235,
@@ -113,9 +113,9 @@
       "away": "SC Kriens III",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 0,
+      "awayGoals": 1,
+      "played": true,
       "note": null,
       "date": "2026-08-23",
       "section": "4. Liga - Gruppe 4"
@@ -1560,6 +1560,289 @@
     },
     {
       "rank": 3,
+      "team": "SC Kriens III",
+      "withdrawn": false,
+      "clubPageId": 359,
+      "played": 1,
+      "wins": 1,
+      "draws": 0,
+      "losses": 0,
+      "bonus": "(0)",
+      "goalsFor": 1,
+      "goalsAgainst": 0,
+      "goalDiff": 1,
+      "points": 3,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31031,
+          "label": "Challenge League",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 70707,
+          "label": "U-18 | Team Luzern/Kriens",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31036,
+          "label": "U-16",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 45461,
+          "label": "U-15",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 52619,
+          "label": "FE-14 (9/9)",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 59740,
+          "label": "FE-13",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31045,
+          "label": "FE-12",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 47177,
+          "label": "3. Liga II",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31039,
+          "label": "Youth League B a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31032,
+          "label": "4. Liga III",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 62531,
+          "label": "Frauen 3. Liga",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 48911,
+          "label": "5. Liga | IIII",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31040,
+          "label": "Junioren A 1. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31037,
+          "label": "Junioren B 2. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31041,
+          "label": "Junioren B 3. Stärkeklasse c",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76596,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 54486,
+          "label": "Junioren C 1. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31043,
+          "label": "Junioren C 2. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 42817,
+          "label": "Junioren C 2. Stärkeklasse c",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31034,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 53255,
+          "label": "Senioren 50+ II",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31046,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31047,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 47766,
+          "label": "Junioren D-9 c",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 46182,
+          "label": "Junioren D-9 d",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 67137,
+          "label": "Junioren D-9 e",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 78658,
+          "label": "Junioren D-9 f",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 77916,
+          "label": "Juniorinnen FF-14 (9v9) | FF-14/9",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76598,
+          "label": "Junioren D-7 a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76599,
+          "label": "Junioren D-7 b",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76600,
+          "label": "Junioren D-7 c",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76601,
+          "label": "Junioren D-7 d",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76602,
+          "label": "Junioren D-7 e",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 47178,
+          "label": "Juniorinnen E / FF-11 | Ff 11",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31051,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31053,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31052,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31054,
+          "label": "Junioren E d",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31055,
+          "label": "Junioren E e",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31056,
+          "label": "Junioren E g",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 46501,
+          "label": "Junioren F 1",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 42217,
+          "label": "Junioren F 2",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 68233,
+          "label": "Junioren F 3",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 78167,
+          "label": "Junioren F 5",
+          "orgId": 7,
+          "clubPageId": 359
+        }
+      ]
+    },
+    {
+      "rank": 4,
       "team": "FC Hergiswil II",
       "withdrawn": false,
       "clubPageId": 344,
@@ -1855,7 +2138,7 @@
       ]
     },
     {
-      "rank": 5,
+      "rank": 6,
       "team": "FC Emmenbrücke b",
       "withdrawn": false,
       "clubPageId": 350,
@@ -2325,301 +2608,18 @@
       ]
     },
     {
-      "rank": null,
-      "team": "SC Kriens III",
-      "withdrawn": false,
-      "clubPageId": 359,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31031,
-          "label": "Challenge League",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 70707,
-          "label": "U-18 | Team Luzern/Kriens",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31036,
-          "label": "U-16",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 45461,
-          "label": "U-15",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 52619,
-          "label": "FE-14 (9/9)",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 59740,
-          "label": "FE-13",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31045,
-          "label": "FE-12",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 47177,
-          "label": "3. Liga II",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31039,
-          "label": "Youth League B a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31032,
-          "label": "4. Liga III",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 62531,
-          "label": "Frauen 3. Liga",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 48911,
-          "label": "5. Liga | IIII",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31040,
-          "label": "Junioren A 1. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31037,
-          "label": "Junioren B 2. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31041,
-          "label": "Junioren B 3. Stärkeklasse c",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76596,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 54486,
-          "label": "Junioren C 1. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31043,
-          "label": "Junioren C 2. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 42817,
-          "label": "Junioren C 2. Stärkeklasse c",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31034,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 53255,
-          "label": "Senioren 50+ II",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31046,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31047,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 47766,
-          "label": "Junioren D-9 c",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 46182,
-          "label": "Junioren D-9 d",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 67137,
-          "label": "Junioren D-9 e",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 78658,
-          "label": "Junioren D-9 f",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 77916,
-          "label": "Juniorinnen FF-14 (9v9) | FF-14/9",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76598,
-          "label": "Junioren D-7 a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76599,
-          "label": "Junioren D-7 b",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76600,
-          "label": "Junioren D-7 c",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76601,
-          "label": "Junioren D-7 d",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76602,
-          "label": "Junioren D-7 e",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 47178,
-          "label": "Juniorinnen E / FF-11 | Ff 11",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31051,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31053,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31052,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31054,
-          "label": "Junioren E d",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31055,
-          "label": "Junioren E e",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31056,
-          "label": "Junioren E g",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 46501,
-          "label": "Junioren F 1",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 42217,
-          "label": "Junioren F 2",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 68233,
-          "label": "Junioren F 3",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 78167,
-          "label": "Junioren F 5",
-          "orgId": 7,
-          "clubPageId": 359
-        }
-      ]
-    },
-    {
-      "rank": null,
+      "rank": 8,
       "team": "FC Alpnach",
       "withdrawn": false,
       "clubPageId": 336,
-      "played": 0,
+      "played": 1,
       "wins": 0,
       "draws": 0,
-      "losses": 0,
+      "losses": 1,
       "bonus": "(0)",
       "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
+      "goalsAgainst": 1,
+      "goalDiff": -1,
       "points": 0,
       "remark": null,
       "lineBelow": true,
@@ -3005,6 +3005,11 @@
       "goals": 1,
       "name": "Arnold Devin",
       "club": "FC Hergiswil"
+    },
+    {
+      "goals": 1,
+      "name": "Röösli Laurin",
+      "club": "SC Kriens"
     }
   ],
   "dossiers": [
@@ -4239,6 +4244,787 @@
             "own": false,
             "clubPageId": 356,
             "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "SC Kriens III",
+      "clubPageId": 359,
+      "orgId": 7,
+      "teamId": 31032,
+      "teamLabel": "4. Liga III",
+      "clubNumber": 2519,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2519.gif",
+      "clubTeams": [
+        {
+          "teamId": 31031,
+          "label": "Challenge League",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 70707,
+          "label": "U-18 | Team Luzern/Kriens",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31036,
+          "label": "U-16",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 45461,
+          "label": "U-15",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 52619,
+          "label": "FE-14 (9/9)",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 59740,
+          "label": "FE-13",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31045,
+          "label": "FE-12",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 47177,
+          "label": "3. Liga II",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31039,
+          "label": "Youth League B a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31032,
+          "label": "4. Liga III",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 62531,
+          "label": "Frauen 3. Liga",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 48911,
+          "label": "5. Liga | IIII",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31040,
+          "label": "Junioren A 1. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31037,
+          "label": "Junioren B 2. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31041,
+          "label": "Junioren B 3. Stärkeklasse c",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76596,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 54486,
+          "label": "Junioren C 1. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31043,
+          "label": "Junioren C 2. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 42817,
+          "label": "Junioren C 2. Stärkeklasse c",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31034,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 53255,
+          "label": "Senioren 50+ II",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31046,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31047,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 47766,
+          "label": "Junioren D-9 c",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 46182,
+          "label": "Junioren D-9 d",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 67137,
+          "label": "Junioren D-9 e",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 78658,
+          "label": "Junioren D-9 f",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 77916,
+          "label": "Juniorinnen FF-14 (9v9) | FF-14/9",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76598,
+          "label": "Junioren D-7 a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76599,
+          "label": "Junioren D-7 b",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76600,
+          "label": "Junioren D-7 c",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76601,
+          "label": "Junioren D-7 d",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 76602,
+          "label": "Junioren D-7 e",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 47178,
+          "label": "Juniorinnen E / FF-11 | Ff 11",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31051,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31053,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31052,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31054,
+          "label": "Junioren E d",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31055,
+          "label": "Junioren E e",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 31056,
+          "label": "Junioren E g",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 46501,
+          "label": "Junioren F 1",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 42217,
+          "label": "Junioren F 2",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 68233,
+          "label": "Junioren F 3",
+          "orgId": 7,
+          "clubPageId": 359
+        },
+        {
+          "teamId": 78167,
+          "label": "Junioren F 5",
+          "orgId": 7,
+          "clubPageId": 359
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4307968,
+          "matchNo": 731215,
+          "status": null,
+          "date": "2026-07-25",
+          "time": "20:00",
+          "home": {
+            "name": "SC Kriens III",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Entlebuch",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 385,
+            "orgId": 7
+          },
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4309842,
+          "matchNo": 702506,
+          "status": null,
+          "date": "2026-08-12",
+          "time": "20:15",
+          "home": {
+            "name": "SC Kriens III",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Littau II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 361,
+            "orgId": 7
+          },
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4307589,
+          "matchNo": 700938,
+          "status": null,
+          "date": "2026-08-17",
+          "time": "20:00",
+          "home": {
+            "name": "FC Gunzwil II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 353,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Kriens III",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4328234,
+          "matchNo": 117282,
+          "status": null,
+          "date": "2026-08-23",
+          "time": "15:00",
+          "home": {
+            "name": "FC Alpnach",
+            "tier": null,
+            "own": false,
+            "clubPageId": 336,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117285,
+          "status": null,
+          "date": "2026-08-29",
+          "time": "19:00",
+          "home": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Meggen I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117293,
+          "status": null,
+          "date": "2026-09-03",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hergiswil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 344,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117294,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "18:00",
+          "home": {
+            "name": "FC Adligenswil ll",
+            "tier": null,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117303,
+          "status": null,
+          "date": "2026-09-27",
+          "time": "16:00",
+          "home": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Horw",
+            "tier": null,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117305,
+          "status": null,
+          "date": "2026-10-04",
+          "time": "14:00",
+          "home": {
+            "name": "Team Sarneraatal b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 339,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117312,
+          "status": null,
+          "date": "2026-10-10",
+          "time": "17:15",
+          "home": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Engelberger SC",
+            "tier": null,
+            "own": false,
+            "clubPageId": 341,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117316,
+          "status": null,
+          "date": "2026-10-18",
+          "time": "15:00",
+          "home": {
+            "name": "FC Kerns",
+            "tier": null,
+            "own": false,
+            "clubPageId": 340,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117321,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "19:30",
+          "home": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Emmenbrücke b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 350,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117327,
+          "status": null,
+          "date": "2027-04-03",
+          "time": null,
+          "home": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Alpnach",
+            "tier": null,
+            "own": false,
+            "clubPageId": 336,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117330,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "18:00",
+          "home": {
+            "name": "FC Meggen I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117338,
+          "status": null,
+          "date": "2027-04-17",
+          "time": null,
+          "home": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hergiswil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 344,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117339,
+          "status": null,
+          "date": "2027-04-24",
+          "time": null,
+          "home": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Adligenswil ll",
+            "tier": null,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117348,
+          "status": null,
+          "date": "2027-05-01",
+          "time": null,
+          "home": {
+            "name": "FC Horw",
+            "tier": null,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117350,
+          "status": null,
+          "date": "2027-05-08",
+          "time": null,
+          "home": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Team Sarneraatal b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 339,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117357,
+          "status": null,
+          "date": "2027-05-22",
+          "time": null,
+          "home": {
+            "name": "Engelberger SC",
+            "tier": null,
+            "own": false,
+            "clubPageId": 341,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117361,
+          "status": null,
+          "date": "2027-05-29",
+          "time": null,
+          "home": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Kerns",
+            "tier": null,
+            "own": false,
+            "clubPageId": 340,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117366,
+          "status": null,
+          "date": "2027-06-06",
+          "time": "14:00",
+          "home": {
+            "name": "FC Emmenbrücke b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 350,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Kriens III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -7053,787 +7839,6 @@
       ]
     },
     {
-      "team": "SC Kriens III",
-      "clubPageId": 359,
-      "orgId": 7,
-      "teamId": 31032,
-      "teamLabel": "4. Liga III",
-      "clubNumber": 2519,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2519.gif",
-      "clubTeams": [
-        {
-          "teamId": 31031,
-          "label": "Challenge League",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 70707,
-          "label": "U-18 | Team Luzern/Kriens",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31036,
-          "label": "U-16",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 45461,
-          "label": "U-15",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 52619,
-          "label": "FE-14 (9/9)",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 59740,
-          "label": "FE-13",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31045,
-          "label": "FE-12",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 47177,
-          "label": "3. Liga II",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31039,
-          "label": "Youth League B a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31032,
-          "label": "4. Liga III",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 62531,
-          "label": "Frauen 3. Liga",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 48911,
-          "label": "5. Liga | IIII",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31040,
-          "label": "Junioren A 1. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31037,
-          "label": "Junioren B 2. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31041,
-          "label": "Junioren B 3. Stärkeklasse c",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76596,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 54486,
-          "label": "Junioren C 1. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31043,
-          "label": "Junioren C 2. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 42817,
-          "label": "Junioren C 2. Stärkeklasse c",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31034,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 53255,
-          "label": "Senioren 50+ II",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31046,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31047,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 47766,
-          "label": "Junioren D-9 c",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 46182,
-          "label": "Junioren D-9 d",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 67137,
-          "label": "Junioren D-9 e",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 78658,
-          "label": "Junioren D-9 f",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 77916,
-          "label": "Juniorinnen FF-14 (9v9) | FF-14/9",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76598,
-          "label": "Junioren D-7 a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76599,
-          "label": "Junioren D-7 b",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76600,
-          "label": "Junioren D-7 c",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76601,
-          "label": "Junioren D-7 d",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 76602,
-          "label": "Junioren D-7 e",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 47178,
-          "label": "Juniorinnen E / FF-11 | Ff 11",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31051,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31053,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31052,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31054,
-          "label": "Junioren E d",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31055,
-          "label": "Junioren E e",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 31056,
-          "label": "Junioren E g",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 46501,
-          "label": "Junioren F 1",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 42217,
-          "label": "Junioren F 2",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 68233,
-          "label": "Junioren F 3",
-          "orgId": 7,
-          "clubPageId": 359
-        },
-        {
-          "teamId": 78167,
-          "label": "Junioren F 5",
-          "orgId": 7,
-          "clubPageId": 359
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4307968,
-          "matchNo": 731215,
-          "status": null,
-          "date": "2026-07-25",
-          "time": "20:00",
-          "home": {
-            "name": "SC Kriens III",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Entlebuch",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 385,
-            "orgId": 7
-          },
-          "homeGoals": 3,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4309842,
-          "matchNo": 702506,
-          "status": null,
-          "date": "2026-08-12",
-          "time": "20:15",
-          "home": {
-            "name": "SC Kriens III",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Littau II",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 361,
-            "orgId": 7
-          },
-          "homeGoals": 0,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4307589,
-          "matchNo": 700938,
-          "status": null,
-          "date": "2026-08-17",
-          "time": "20:00",
-          "home": {
-            "name": "FC Gunzwil II",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 353,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Kriens III",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117282,
-          "status": null,
-          "date": "2026-08-23",
-          "time": "15:00",
-          "home": {
-            "name": "FC Alpnach",
-            "tier": null,
-            "own": false,
-            "clubPageId": 336,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117285,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "19:00",
-          "home": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Meggen I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117293,
-          "status": null,
-          "date": "2026-09-03",
-          "time": "20:00",
-          "home": {
-            "name": "FC Hergiswil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 344,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117294,
-          "status": null,
-          "date": "2026-09-12",
-          "time": "18:00",
-          "home": {
-            "name": "FC Adligenswil ll",
-            "tier": null,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117303,
-          "status": null,
-          "date": "2026-09-27",
-          "time": "16:00",
-          "home": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Horw",
-            "tier": null,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117305,
-          "status": null,
-          "date": "2026-10-04",
-          "time": "14:00",
-          "home": {
-            "name": "Team Sarneraatal b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 339,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117312,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "17:15",
-          "home": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Engelberger SC",
-            "tier": null,
-            "own": false,
-            "clubPageId": 341,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117316,
-          "status": null,
-          "date": "2026-10-18",
-          "time": "15:00",
-          "home": {
-            "name": "FC Kerns",
-            "tier": null,
-            "own": false,
-            "clubPageId": 340,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117321,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "19:30",
-          "home": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Emmenbrücke b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 350,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117327,
-          "status": null,
-          "date": "2027-04-03",
-          "time": null,
-          "home": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Alpnach",
-            "tier": null,
-            "own": false,
-            "clubPageId": 336,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117330,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "18:00",
-          "home": {
-            "name": "FC Meggen I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117338,
-          "status": null,
-          "date": "2027-04-17",
-          "time": null,
-          "home": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hergiswil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 344,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117339,
-          "status": null,
-          "date": "2027-04-24",
-          "time": null,
-          "home": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Adligenswil ll",
-            "tier": null,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117348,
-          "status": null,
-          "date": "2027-05-01",
-          "time": null,
-          "home": {
-            "name": "FC Horw",
-            "tier": null,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117350,
-          "status": null,
-          "date": "2027-05-08",
-          "time": null,
-          "home": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Team Sarneraatal b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 339,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117357,
-          "status": null,
-          "date": "2027-05-22",
-          "time": null,
-          "home": {
-            "name": "Engelberger SC",
-            "tier": null,
-            "own": false,
-            "clubPageId": 341,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117361,
-          "status": null,
-          "date": "2027-05-29",
-          "time": null,
-          "home": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Kerns",
-            "tier": null,
-            "own": false,
-            "clubPageId": 340,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117366,
-          "status": null,
-          "date": "2027-06-06",
-          "time": "14:00",
-          "home": {
-            "name": "FC Emmenbrücke b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 350,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Kriens III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
       "team": "FC Alpnach",
       "clubPageId": 336,
       "orgId": 7,
@@ -8031,7 +8036,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328234,
           "matchNo": 117282,
           "status": null,
           "date": "2026-08-23",
@@ -8050,9 +8055,9 @@
             "clubPageId": 359,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "played": true
         },
         {
           "telegramId": null,
@@ -29631,6 +29636,470 @@
             {
               "personId": 598915,
               "name": "Yannik Mario Barroca de Sousa"
+            }
+          ],
+          "absent": []
+        }
+      }
+    },
+    "4328234": {
+      "telegramId": 4328234,
+      "matchNo": 117282,
+      "competition": "Meisterschaft - 4. Liga / Gruppe 4",
+      "date": "2026-08-23",
+      "time": "15:00",
+      "venue": "Städerried, Alpnachstad - Kunststoffrasen (1)",
+      "home": {
+        "name": "FC Alpnach",
+        "teamId": 30719,
+        "clubId": 2302,
+        "logo": "https://blob.football.ch/logos/Verein/2302.gif"
+      },
+      "away": {
+        "name": "SC Kriens III",
+        "teamId": 31032,
+        "clubId": 2519,
+        "logo": "https://blob.football.ch/logos/Verein/2519.gif"
+      },
+      "score": {
+        "home": 0,
+        "away": 1
+      },
+      "halftime": {
+        "home": 0,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1094144,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 19,
+          "stoppage": 0,
+          "minuteRaw": "19'",
+          "label": "Tor Kriens",
+          "detail": "0:1Torschütze Laurin Röösli",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Laurin Röösli"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1001970,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 32,
+          "stoppage": 0,
+          "minuteRaw": "32'",
+          "label": "Verwarnung José Lemos Chaves (Alpnach)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1026950,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 77,
+          "stoppage": 0,
+          "minuteRaw": "77'",
+          "label": "Verwarnung Micael Da Silva Rodrigues (Alpnach)",
+          "detail": ""
+        },
+        {
+          "eventId": 4,
+          "roleId": 1026950,
+          "type": "secondYellow",
+          "icon": "gelbrot.gif",
+          "minute": 90,
+          "stoppage": 1,
+          "minuteRaw": "90'+1'",
+          "label": "Ausschluss Micael Da Silva Rodrigues (Alpnach)",
+          "detail": "2. Verwarnung"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Alpnach",
+          "starters": [
+            {
+              "personId": 1039427,
+              "roleId": 1195336,
+              "number": 69,
+              "name": "Toni Ferreira Lourenco",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 834331,
+              "roleId": 940232,
+              "number": 31,
+              "name": "David Ferreira Amaral",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 883485,
+              "roleId": 1001970,
+              "number": 13,
+              "name": "José Lemos Chaves",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "32'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 873068,
+              "roleId": 988323,
+              "number": 6,
+              "name": "Wilson César Soares Ferreira",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1210788,
+              "roleId": 1410060,
+              "number": 18,
+              "name": "Fabio Couto Martins",
+              "captain": true,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1252882,
+              "roleId": 1467515,
+              "number": 32,
+              "name": "Patrick Adriano Tiepo",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 876303,
+              "roleId": 992283,
+              "number": 15,
+              "name": "Joao Guilherme Crisostomo Vatalao",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1283508,
+              "roleId": 1507877,
+              "number": 20,
+              "name": "Erivaldo Rodrigues Avelino",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1203881,
+              "roleId": 1401439,
+              "number": 87,
+              "name": "Diogo Duarte Dos Santos",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 903470,
+              "roleId": 1026950,
+              "number": 10,
+              "name": "Micael Da Silva Rodrigues",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [
+                {
+                  "icon": "gelbrot.gif",
+                  "minute": "90'+1'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "77'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1430524,
+              "roleId": 1689833,
+              "number": 70,
+              "name": "Alison Stumpf",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 966678,
+              "roleId": 1105996,
+              "number": 23,
+              "name": "Burno Miguel Dias Neto",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 896020,
+              "roleId": 1017876,
+              "number": 29,
+              "name": "Carlos Daniel Pereira Ferreira",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 992351,
+              "roleId": 1136177,
+              "number": 21,
+              "name": "Ruben Alexander De Sousa Gonçalves",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1539250,
+              "roleId": 1831720,
+              "number": 14,
+              "name": "Renato Antonio Pinto De Magalhaes",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 745113,
+              "roleId": 827178,
+              "number": 11,
+              "name": "Emanuel Da Costa Pinto",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 998136,
+              "roleId": 1143369,
+              "number": 26,
+              "name": "Luis Carlos Rodrigues Gomes",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 640577,
+              "name": "Paulo Jorge Cardoso"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "SC Kriens III",
+          "starters": [
+            {
+              "personId": 892094,
+              "roleId": 1012693,
+              "number": 1,
+              "name": "Jordan Fuchs",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 913648,
+              "roleId": 1039845,
+              "number": 5,
+              "name": "Nils Huber",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 793414,
+              "roleId": 889839,
+              "number": 8,
+              "name": "Sascha Frevel",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 856310,
+              "roleId": 967650,
+              "number": 3,
+              "name": "Philip Baumann",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 854847,
+              "roleId": 965832,
+              "number": 25,
+              "name": "Levi Fretz",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 525686,
+              "roleId": 547312,
+              "number": 9,
+              "name": "Dominik Gabler",
+              "captain": true,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 924233,
+              "roleId": 1052812,
+              "number": 12,
+              "name": "Nick Bachmann",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 788964,
+              "roleId": 883617,
+              "number": 10,
+              "name": "Michael Renggli",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 956592,
+              "roleId": 1094144,
+              "number": 16,
+              "name": "Laurin Röösli",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "19'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 926049,
+              "roleId": 1055250,
+              "number": 24,
+              "name": "Nando Huber",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 833954,
+              "roleId": 939813,
+              "number": 7,
+              "name": "Nico Portmann",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1015697,
+              "roleId": 1165856,
+              "number": 27,
+              "name": "Samuel Asal",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 832930,
+              "roleId": 938674,
+              "number": 26,
+              "name": "Roberto Villalba",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 575303,
+              "roleId": 605525,
+              "number": 18,
+              "name": "Jan Kirchhofer",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1077723,
+              "roleId": 1243158,
+              "number": 4,
+              "name": "Alejandro Tiburcio de Santanna",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1136040,
+              "roleId": 1313968,
+              "number": 21,
+              "name": "Rafael Costa Silva",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 864097,
+              "name": "David Baumann"
+            },
+            {
+              "personId": 52631,
+              "name": "Gino Christen"
             }
           ],
           "absent": []

@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70470&a=mrr",
-  "collectedAt": "2026-08-23T09:57:33.568Z",
+  "collectedAt": "2026-08-25T00:31:13.247Z",
   "matches": [
     {
       "telegramId": 4328685,
@@ -120,9 +120,9 @@
       "away": "SC Cham V",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 2,
+      "awayGoals": 2,
+      "played": true,
       "note": null,
       "date": "2026-08-23",
       "section": "5. Liga - Gruppe 3"
@@ -248,6 +248,21 @@
       "section": "5. Liga - Gruppe 3"
     },
     {
+      "telegramId": 4328694,
+      "matchNo": 117741,
+      "time": "20:00",
+      "home": "SC Menzingen II",
+      "away": "Zug 94 III",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-09-10",
+      "section": "5. Liga - Gruppe 3"
+    },
+    {
       "telegramId": 4328697,
       "matchNo": 117744,
       "time": "20:00",
@@ -290,21 +305,6 @@
       "played": false,
       "note": null,
       "date": "2026-09-12",
-      "section": "5. Liga - Gruppe 3"
-    },
-    {
-      "telegramId": 4328694,
-      "matchNo": 117741,
-      "time": "14:00",
-      "home": "Zug 94 III",
-      "away": "SC Menzingen II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-09-13",
       "section": "5. Liga - Gruppe 3"
     },
     {
@@ -503,6 +503,21 @@
       "section": "5. Liga - Gruppe 3"
     },
     {
+      "telegramId": 4328711,
+      "matchNo": 117758,
+      "time": "12:15",
+      "home": "SC Schwyz II",
+      "away": "SC Cham V",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-18",
+      "section": "5. Liga - Gruppe 3"
+    },
+    {
       "telegramId": 4328710,
       "matchNo": 117757,
       "time": "15:00",
@@ -523,21 +538,6 @@
       "time": "15:30",
       "home": "FC Meggen III",
       "away": "SC Steinhausen II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-18",
-      "section": "5. Liga - Gruppe 3"
-    },
-    {
-      "telegramId": 4328711,
-      "matchNo": 117758,
-      "time": "17:15",
-      "home": "SC Schwyz II",
-      "away": "SC Cham V",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -608,11 +608,11 @@
       "section": "5. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4328721,
-      "matchNo": 117768,
+      "telegramId": 4328718,
+      "matchNo": 117765,
       "time": "20:15",
-      "home": "SC Menzingen II",
-      "away": "SC Steinhausen II",
+      "home": "SC Goldau III",
+      "away": "SC Schwyz II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -623,11 +623,11 @@
       "section": "5. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4328718,
-      "matchNo": 117765,
+      "telegramId": 4328721,
+      "matchNo": 117768,
       "time": "20:15",
-      "home": "SC Goldau III",
-      "away": "SC Schwyz II",
+      "home": "SC Menzingen II",
+      "away": "SC Steinhausen II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -803,11 +803,11 @@
       "section": "5. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4328733,
-      "matchNo": 117780,
+      "telegramId": 4328730,
+      "matchNo": 117777,
       "time": null,
-      "home": "FC Küssnacht a/R III",
-      "away": "SC Schwyz II",
+      "home": "Zug 94 III",
+      "away": "SC Menzingen II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -818,11 +818,11 @@
       "section": "5. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4328730,
-      "matchNo": 117777,
-      "time": "20:15",
-      "home": "SC Menzingen II",
-      "away": "Zug 94 III",
+      "telegramId": 4328733,
+      "matchNo": 117780,
+      "time": null,
+      "home": "FC Küssnacht a/R III",
+      "away": "SC Schwyz II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -863,11 +863,11 @@
       "section": "5. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4328736,
-      "matchNo": 117783,
+      "telegramId": 4328735,
+      "matchNo": 117782,
       "time": "20:15",
-      "home": "SC Goldau III",
-      "away": "SC Menzingen II",
+      "home": "FC Aegeri 3",
+      "away": "SC Steinhausen II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -878,11 +878,11 @@
       "section": "5. Liga - Gruppe 3"
     },
     {
-      "telegramId": 4328735,
-      "matchNo": 117782,
+      "telegramId": 4328736,
+      "matchNo": 117783,
       "time": "20:15",
-      "home": "FC Aegeri 3",
-      "away": "SC Steinhausen II",
+      "home": "SC Goldau III",
+      "away": "SC Menzingen II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1688,193 +1688,18 @@
     },
     {
       "rank": 4,
-      "team": "FC Aegeri 3",
-      "withdrawn": false,
-      "clubPageId": 393,
-      "played": 0,
-      "wins": 0,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
-      "goalDiff": 0,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31474,
-          "label": "3. Liga 1",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31475,
-          "label": "4. Liga 2",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31476,
-          "label": "5. Liga 3",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31480,
-          "label": "Junioren B 1. Stärkeklasse Ba",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 76012,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse | C-FF17",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31481,
-          "label": "Junioren C 1. Stärkeklasse Ca",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 47054,
-          "label": "Junioren C 3. Stärkeklasse Cb",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31477,
-          "label": "Senioren 30+ Promotion | Sen. 30",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 67764,
-          "label": "Senioren 40+ Promotion | Sen. 40",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 78630,
-          "label": "Seniorinnen (7/7) | TAM Seniorinnen",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 76491,
-          "label": "Junioren D-9 | D9-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31483,
-          "label": "Junioren D-9 | D9-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75868,
-          "label": "Juniorinnen FF-14 (9v9) | D9-FF14",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75856,
-          "label": "Junioren D-7 | D7-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75862,
-          "label": "Junioren D-7 | D7-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75863,
-          "label": "Junioren D-7 | D7-c",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75864,
-          "label": "Junioren D-7 | D7-d",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75870,
-          "label": "Juniorinnen FF-14 (7v7) | D7-FF14",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 76014,
-          "label": "Juniorinnen E / FF-11 | E6-FF11",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 67156,
-          "label": "Junioren E | E6-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 71773,
-          "label": "Junioren E | E6-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 71774,
-          "label": "Junioren E | E6-c",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31487,
-          "label": "Junioren F | F4-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 69608,
-          "label": "Junioren F | F4-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 69609,
-          "label": "Junioren F | F4-c",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 78300,
-          "label": "Junioren G | G3-Minis",
-          "orgId": 7,
-          "clubPageId": 393
-        }
-      ]
-    },
-    {
-      "rank": null,
       "team": "SC Cham V",
       "withdrawn": false,
       "clubPageId": 395,
-      "played": 0,
+      "played": 1,
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 0,
       "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
+      "goalsFor": 2,
+      "goalsAgainst": 2,
       "goalDiff": 0,
-      "points": 0,
+      "points": 1,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -2119,15 +1944,15 @@
       "team": "FC Meggen III",
       "withdrawn": false,
       "clubPageId": 368,
-      "played": 0,
+      "played": 1,
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 0,
       "bonus": "(0)",
-      "goalsFor": 0,
-      "goalsAgainst": 0,
+      "goalsFor": 2,
+      "goalsAgainst": 2,
       "goalDiff": 0,
-      "points": 0,
+      "points": 1,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -2298,6 +2123,181 @@
           "label": "Junioren G c",
           "orgId": 7,
           "clubPageId": 368
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "team": "FC Aegeri 3",
+      "withdrawn": false,
+      "clubPageId": 393,
+      "played": 0,
+      "wins": 0,
+      "draws": 0,
+      "losses": 0,
+      "bonus": "(0)",
+      "goalsFor": 0,
+      "goalsAgainst": 0,
+      "goalDiff": 0,
+      "points": 0,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31474,
+          "label": "3. Liga 1",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31475,
+          "label": "4. Liga 2",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31476,
+          "label": "5. Liga 3",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31480,
+          "label": "Junioren B 1. Stärkeklasse Ba",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 76012,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse | C-FF17",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31481,
+          "label": "Junioren C 1. Stärkeklasse Ca",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 47054,
+          "label": "Junioren C 3. Stärkeklasse Cb",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31477,
+          "label": "Senioren 30+ Promotion | Sen. 30",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 67764,
+          "label": "Senioren 40+ Promotion | Sen. 40",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 78630,
+          "label": "Seniorinnen (7/7) | TAM Seniorinnen",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 76491,
+          "label": "Junioren D-9 | D9-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31483,
+          "label": "Junioren D-9 | D9-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75868,
+          "label": "Juniorinnen FF-14 (9v9) | D9-FF14",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75856,
+          "label": "Junioren D-7 | D7-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75862,
+          "label": "Junioren D-7 | D7-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75863,
+          "label": "Junioren D-7 | D7-c",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75864,
+          "label": "Junioren D-7 | D7-d",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75870,
+          "label": "Juniorinnen FF-14 (7v7) | D7-FF14",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 76014,
+          "label": "Juniorinnen E / FF-11 | E6-FF11",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 67156,
+          "label": "Junioren E | E6-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 71773,
+          "label": "Junioren E | E6-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 71774,
+          "label": "Junioren E | E6-c",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31487,
+          "label": "Junioren F | F4-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 69608,
+          "label": "Junioren F | F4-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 69609,
+          "label": "Junioren F | F4-c",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 78300,
+          "label": "Junioren G | G3-Minis",
+          "orgId": 7,
+          "clubPageId": 393
         }
       ]
     },
@@ -2804,6 +2804,16 @@
     },
     {
       "goals": 1,
+      "name": "Baratte Dario",
+      "club": "SC Cham"
+    },
+    {
+      "goals": 1,
+      "name": "Boog Fabrizio",
+      "club": "FC Meggen"
+    },
+    {
+      "goals": 1,
       "name": "Dentler Johannes Georg",
       "club": "SC Steinhausen"
     },
@@ -2829,6 +2839,11 @@
     },
     {
       "goals": 1,
+      "name": "Küllmer Hannes",
+      "club": "FC Meggen"
+    },
+    {
+      "goals": 1,
       "name": "Meyer Ramon",
       "club": "SC Menzingen"
     },
@@ -2846,6 +2861,11 @@
       "goals": 1,
       "name": "Simic Dusan",
       "club": "SC Goldau"
+    },
+    {
+      "goals": 1,
+      "name": "Sjöbom Liam",
+      "club": "SC Cham"
     }
   ],
   "dossiers": [
@@ -4713,6 +4733,1322 @@
       ]
     },
     {
+      "team": "SC Cham V",
+      "clubPageId": 395,
+      "orgId": 7,
+      "teamId": 78592,
+      "teamLabel": "5. Liga V",
+      "clubNumber": 2607,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2607.gif",
+      "clubTeams": [
+        {
+          "teamId": 31507,
+          "label": "Promotion League",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31508,
+          "label": "2. Liga interregional II",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 50338,
+          "label": "3. Liga 23",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31512,
+          "label": "Youth League A a",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 44410,
+          "label": "Youth League B a",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31515,
+          "label": "Youth League C a",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 43495,
+          "label": "4. Liga III",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 59410,
+          "label": "Frauen 3. Liga",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 78592,
+          "label": "5. Liga V",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31514,
+          "label": "Junioren B 1. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76365,
+          "label": "Juniorinnen FF-17 1. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31516,
+          "label": "Junioren C 2. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31517,
+          "label": "Junioren C 3. Stärkeklasse c",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31509,
+          "label": "Senioren 30+ Promotion",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76416,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76417,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76418,
+          "label": "Junioren D-9 c",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76419,
+          "label": "Junioren D-9 d",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76420,
+          "label": "Junioren D-9 e",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76366,
+          "label": "Juniorinnen FF-14 (9v9) a",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76421,
+          "label": "Junioren D-7 a",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76422,
+          "label": "Junioren D-7 b",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76423,
+          "label": "Junioren D-7 c",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76424,
+          "label": "Junioren D-7 d",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 76368,
+          "label": "Juniorinnen FF-14 (7v7) b",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 79192,
+          "label": "Juniorinnen FF-14 (7v7) c",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31526,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31527,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31528,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 42251,
+          "label": "Junioren E d",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31529,
+          "label": "Junioren E e",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 42814,
+          "label": "Junioren E f",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31531,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31532,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31533,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 31534,
+          "label": "Junioren F d",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 58585,
+          "label": "Junioren F e",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 78593,
+          "label": "Junioren G a",
+          "orgId": 7,
+          "clubPageId": 395
+        },
+        {
+          "teamId": 78594,
+          "label": "Junioren G b",
+          "orgId": 7,
+          "clubPageId": 395
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4328684,
+          "matchNo": 117731,
+          "status": null,
+          "date": "2026-08-23",
+          "time": "13:00",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 512489,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:00",
+          "home": {
+            "name": "SK Root II",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 372,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Cham V",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117733,
+          "status": null,
+          "date": "2026-08-30",
+          "time": "14:30",
+          "home": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Steinhausen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117740,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "20:15",
+          "home": {
+            "name": "SC Menzingen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117748,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "17:00",
+          "home": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Zug 94 III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 397,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117749,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "19:00",
+          "home": {
+            "name": "SC Goldau III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 331,
+            "orgId": 4
+          },
+          "away": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117755,
+          "status": null,
+          "date": "2026-10-11",
+          "time": "12:00",
+          "home": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Aegeri 3",
+            "tier": null,
+            "own": false,
+            "clubPageId": 393,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117758,
+          "status": null,
+          "date": "2026-10-18",
+          "time": "12:15",
+          "home": {
+            "name": "SC Schwyz II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117762,
+          "status": null,
+          "date": "2026-10-23",
+          "time": "20:00",
+          "home": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Küssnacht a/R III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 333,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117767,
+          "status": null,
+          "date": "2027-04-11",
+          "time": null,
+          "home": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117769,
+          "status": null,
+          "date": "2027-04-16",
+          "time": "20:00",
+          "home": {
+            "name": "SC Steinhausen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117776,
+          "status": null,
+          "date": "2027-04-25",
+          "time": null,
+          "home": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Menzingen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117784,
+          "status": null,
+          "date": "2027-05-09",
+          "time": "14:00",
+          "home": {
+            "name": "Zug 94 III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 397,
+            "orgId": 3
+          },
+          "away": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117785,
+          "status": null,
+          "date": "2027-05-23",
+          "time": null,
+          "home": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Goldau III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 331,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117791,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "20:15",
+          "home": {
+            "name": "FC Aegeri 3",
+            "tier": null,
+            "own": false,
+            "clubPageId": 393,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117794,
+          "status": null,
+          "date": "2027-06-06",
+          "time": null,
+          "home": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Schwyz II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117798,
+          "status": null,
+          "date": "2027-06-12",
+          "time": null,
+          "home": {
+            "name": "FC Küssnacht a/R III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 333,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "FC Meggen III",
+      "clubPageId": 368,
+      "orgId": 7,
+      "teamId": 31180,
+      "teamLabel": "5. Liga III",
+      "clubNumber": 2528,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2528.gif",
+      "clubTeams": [
+        {
+          "teamId": 51406,
+          "label": "Youth League B | SV Meggen/Adligenswil a",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 31178,
+          "label": "4. Liga I",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 57643,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 31180,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 78603,
+          "label": "Junioren B 3. Stärkeklasse | SV Meggen/Adligenswil b",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 76743,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse | SV Meggen/Adligenswil",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 31181,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 31186,
+          "label": "Junioren D-9 | Meggenhorn",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 73561,
+          "label": "Junioren D-9 | Schloss",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 46203,
+          "label": "Junioren D-9 See",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 65230,
+          "label": "Junioren D-9 | Tschädigen",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 76740,
+          "label": "Junioren D-7 | Schloss",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 76739,
+          "label": "Junioren D-7 | Tschädigen",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 76742,
+          "label": "Juniorinnen E / FF-11 | SV Meggen/Adligenswil",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 31189,
+          "label": "Junioren E | Meggenhorn blau",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 71629,
+          "label": "Junioren E | Meggenhorn rot",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 42224,
+          "label": "Junioren E | See blau",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 42222,
+          "label": "Junioren E | See rot",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 31188,
+          "label": "Junioren E | Tschädigen blau",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 61541,
+          "label": "Junioren E | Tschädigen rot",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 47192,
+          "label": "Junioren F | Meggenhorn blau",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 47780,
+          "label": "Junioren F | Meggenhorn rot",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 60547,
+          "label": "Junioren F | See blau",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 60546,
+          "label": "Junioren F | See rot",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 31191,
+          "label": "Junioren F | See schwarz",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 62766,
+          "label": "Junioren G a",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 64772,
+          "label": "Junioren G b",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 74436,
+          "label": "Junioren G c",
+          "orgId": 7,
+          "clubPageId": 368
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4306003,
+          "matchNo": 700515,
+          "status": null,
+          "date": "2026-08-04",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hitzkirch II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 354,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 701345,
+          "status": "Spiel findet nicht statt (keine Neuansetzung)",
+          "date": "2026-08-08",
+          "time": "18:00",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Adligenswil ll",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": 4308190,
+          "matchNo": 701346,
+          "status": null,
+          "date": "2026-08-16",
+          "time": "15:00",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SK Root II",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 372,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4328684,
+          "matchNo": 117731,
+          "status": null,
+          "date": "2026-08-23",
+          "time": "13:00",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": false,
+            "clubPageId": 395,
+            "orgId": 3
+          },
+          "homeGoals": 2,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 512479,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:30",
+          "home": {
+            "name": "FC Horw IV",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117734,
+          "status": null,
+          "date": "2026-08-30",
+          "time": "14:00",
+          "home": {
+            "name": "Zug 94 III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 397,
+            "orgId": 3
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117738,
+          "status": null,
+          "date": "2026-09-06",
+          "time": "15:30",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Goldau III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 331,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117743,
+          "status": null,
+          "date": "2026-09-11",
+          "time": "20:15",
+          "home": {
+            "name": "FC Aegeri 3",
+            "tier": null,
+            "own": false,
+            "clubPageId": 393,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117745,
+          "status": null,
+          "date": "2026-09-27",
+          "time": "15:30",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Schwyz II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117752,
+          "status": null,
+          "date": "2026-10-02",
+          "time": "20:15",
+          "home": {
+            "name": "FC Küssnacht a/R III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 333,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117760,
+          "status": null,
+          "date": "2026-10-18",
+          "time": "15:30",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Steinhausen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117761,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "20:00",
+          "home": {
+            "name": "SC Menzingen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117767,
+          "status": null,
+          "date": "2027-04-11",
+          "time": null,
+          "home": {
+            "name": "SC Cham V",
+            "tier": null,
+            "own": false,
+            "clubPageId": 395,
+            "orgId": 3
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117770,
+          "status": null,
+          "date": "2027-04-18",
+          "time": "15:30",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Zug 94 III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 397,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117774,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "20:15",
+          "home": {
+            "name": "SC Goldau III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 331,
+            "orgId": 4
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117779,
+          "status": null,
+          "date": "2027-05-02",
+          "time": "15:30",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Aegeri 3",
+            "tier": null,
+            "own": false,
+            "clubPageId": 393,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117781,
+          "status": null,
+          "date": "2027-05-08",
+          "time": null,
+          "home": {
+            "name": "SC Schwyz II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117788,
+          "status": null,
+          "date": "2027-05-23",
+          "time": "15:30",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Küssnacht a/R III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 333,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117796,
+          "status": null,
+          "date": "2027-06-04",
+          "time": "20:00",
+          "home": {
+            "name": "SC Steinhausen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117797,
+          "status": null,
+          "date": "2027-06-13",
+          "time": "15:30",
+          "home": {
+            "name": "FC Meggen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Menzingen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
       "team": "FC Aegeri 3",
       "clubPageId": 393,
       "orgId": 7,
@@ -5290,1322 +6626,6 @@
       ]
     },
     {
-      "team": "SC Cham V",
-      "clubPageId": 395,
-      "orgId": 7,
-      "teamId": 78592,
-      "teamLabel": "5. Liga V",
-      "clubNumber": 2607,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2607.gif",
-      "clubTeams": [
-        {
-          "teamId": 31507,
-          "label": "Promotion League",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31508,
-          "label": "2. Liga interregional II",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 50338,
-          "label": "3. Liga 23",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31512,
-          "label": "Youth League A a",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 44410,
-          "label": "Youth League B a",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31515,
-          "label": "Youth League C a",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 43495,
-          "label": "4. Liga III",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 59410,
-          "label": "Frauen 3. Liga",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 78592,
-          "label": "5. Liga V",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31514,
-          "label": "Junioren B 1. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76365,
-          "label": "Juniorinnen FF-17 1. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31516,
-          "label": "Junioren C 2. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31517,
-          "label": "Junioren C 3. Stärkeklasse c",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31509,
-          "label": "Senioren 30+ Promotion",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76416,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76417,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76418,
-          "label": "Junioren D-9 c",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76419,
-          "label": "Junioren D-9 d",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76420,
-          "label": "Junioren D-9 e",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76366,
-          "label": "Juniorinnen FF-14 (9v9) a",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76421,
-          "label": "Junioren D-7 a",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76422,
-          "label": "Junioren D-7 b",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76423,
-          "label": "Junioren D-7 c",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76424,
-          "label": "Junioren D-7 d",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 76368,
-          "label": "Juniorinnen FF-14 (7v7) b",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 79192,
-          "label": "Juniorinnen FF-14 (7v7) c",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31526,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31527,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31528,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 42251,
-          "label": "Junioren E d",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31529,
-          "label": "Junioren E e",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 42814,
-          "label": "Junioren E f",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31531,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31532,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31533,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 31534,
-          "label": "Junioren F d",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 58585,
-          "label": "Junioren F e",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 78593,
-          "label": "Junioren G a",
-          "orgId": 7,
-          "clubPageId": 395
-        },
-        {
-          "teamId": 78594,
-          "label": "Junioren G b",
-          "orgId": 7,
-          "clubPageId": 395
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": null,
-          "matchNo": 117731,
-          "status": null,
-          "date": "2026-08-23",
-          "time": "13:00",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 512489,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:00",
-          "home": {
-            "name": "SK Root II",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Cham V",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117733,
-          "status": null,
-          "date": "2026-08-30",
-          "time": "14:30",
-          "home": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Steinhausen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117740,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "20:15",
-          "home": {
-            "name": "SC Menzingen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 399,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117748,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "17:00",
-          "home": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Zug 94 III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 397,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117749,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "19:00",
-          "home": {
-            "name": "SC Goldau III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 331,
-            "orgId": 4
-          },
-          "away": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117755,
-          "status": null,
-          "date": "2026-10-11",
-          "time": "12:00",
-          "home": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Aegeri 3",
-            "tier": null,
-            "own": false,
-            "clubPageId": 393,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117758,
-          "status": null,
-          "date": "2026-10-18",
-          "time": "17:15",
-          "home": {
-            "name": "SC Schwyz II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117762,
-          "status": null,
-          "date": "2026-10-23",
-          "time": "20:00",
-          "home": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Küssnacht a/R III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 333,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117767,
-          "status": null,
-          "date": "2027-04-11",
-          "time": null,
-          "home": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117769,
-          "status": null,
-          "date": "2027-04-16",
-          "time": "20:00",
-          "home": {
-            "name": "SC Steinhausen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117776,
-          "status": null,
-          "date": "2027-04-25",
-          "time": null,
-          "home": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Menzingen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 399,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117784,
-          "status": null,
-          "date": "2027-05-09",
-          "time": "14:00",
-          "home": {
-            "name": "Zug 94 III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 397,
-            "orgId": 3
-          },
-          "away": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117785,
-          "status": null,
-          "date": "2027-05-23",
-          "time": null,
-          "home": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Goldau III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 331,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117791,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "20:15",
-          "home": {
-            "name": "FC Aegeri 3",
-            "tier": null,
-            "own": false,
-            "clubPageId": 393,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117794,
-          "status": null,
-          "date": "2027-06-06",
-          "time": null,
-          "home": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Schwyz II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117798,
-          "status": null,
-          "date": "2027-06-12",
-          "time": null,
-          "home": {
-            "name": "FC Küssnacht a/R III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 333,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "FC Meggen III",
-      "clubPageId": 368,
-      "orgId": 7,
-      "teamId": 31180,
-      "teamLabel": "5. Liga III",
-      "clubNumber": 2528,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2528.gif",
-      "clubTeams": [
-        {
-          "teamId": 51406,
-          "label": "Youth League B | SV Meggen/Adligenswil a",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31178,
-          "label": "4. Liga I",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 57643,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31180,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 78603,
-          "label": "Junioren B 3. Stärkeklasse | SV Meggen/Adligenswil b",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 76743,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse | SV Meggen/Adligenswil",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31181,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31186,
-          "label": "Junioren D-9 | Meggenhorn",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 73561,
-          "label": "Junioren D-9 | Schloss",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 46203,
-          "label": "Junioren D-9 See",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 65230,
-          "label": "Junioren D-9 | Tschädigen",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 76740,
-          "label": "Junioren D-7 | Schloss",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 76739,
-          "label": "Junioren D-7 | Tschädigen",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 76742,
-          "label": "Juniorinnen E / FF-11 | SV Meggen/Adligenswil",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31189,
-          "label": "Junioren E | Meggenhorn blau",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 71629,
-          "label": "Junioren E | Meggenhorn rot",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 42224,
-          "label": "Junioren E | See blau",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 42222,
-          "label": "Junioren E | See rot",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31188,
-          "label": "Junioren E | Tschädigen blau",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 61541,
-          "label": "Junioren E | Tschädigen rot",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 47192,
-          "label": "Junioren F | Meggenhorn blau",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 47780,
-          "label": "Junioren F | Meggenhorn rot",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 60547,
-          "label": "Junioren F | See blau",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 60546,
-          "label": "Junioren F | See rot",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31191,
-          "label": "Junioren F | See schwarz",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 62766,
-          "label": "Junioren G a",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 64772,
-          "label": "Junioren G b",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 74436,
-          "label": "Junioren G c",
-          "orgId": 7,
-          "clubPageId": 368
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4306003,
-          "matchNo": 700515,
-          "status": null,
-          "date": "2026-08-04",
-          "time": "20:00",
-          "home": {
-            "name": "FC Hitzkirch II",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 354,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 5,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 701345,
-          "status": "Spiel findet nicht statt (keine Neuansetzung)",
-          "date": "2026-08-08",
-          "time": "18:00",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Adligenswil ll",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": 4308190,
-          "matchNo": 701346,
-          "status": null,
-          "date": "2026-08-16",
-          "time": "15:00",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SK Root II",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117731,
-          "status": null,
-          "date": "2026-08-23",
-          "time": "13:00",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": false,
-            "clubPageId": 395,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 512479,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:30",
-          "home": {
-            "name": "FC Horw IV",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117734,
-          "status": null,
-          "date": "2026-08-30",
-          "time": "14:00",
-          "home": {
-            "name": "Zug 94 III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 397,
-            "orgId": 3
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117738,
-          "status": null,
-          "date": "2026-09-06",
-          "time": "15:30",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Goldau III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 331,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117743,
-          "status": null,
-          "date": "2026-09-11",
-          "time": "20:15",
-          "home": {
-            "name": "FC Aegeri 3",
-            "tier": null,
-            "own": false,
-            "clubPageId": 393,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117745,
-          "status": null,
-          "date": "2026-09-27",
-          "time": "15:30",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Schwyz II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117752,
-          "status": null,
-          "date": "2026-10-02",
-          "time": "20:15",
-          "home": {
-            "name": "FC Küssnacht a/R III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 333,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117760,
-          "status": null,
-          "date": "2026-10-18",
-          "time": "15:30",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Steinhausen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117761,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "20:00",
-          "home": {
-            "name": "SC Menzingen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 399,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117767,
-          "status": null,
-          "date": "2027-04-11",
-          "time": null,
-          "home": {
-            "name": "SC Cham V",
-            "tier": null,
-            "own": false,
-            "clubPageId": 395,
-            "orgId": 3
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117770,
-          "status": null,
-          "date": "2027-04-18",
-          "time": "15:30",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Zug 94 III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 397,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117774,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "20:15",
-          "home": {
-            "name": "SC Goldau III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 331,
-            "orgId": 4
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117779,
-          "status": null,
-          "date": "2027-05-02",
-          "time": "15:30",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Aegeri 3",
-            "tier": null,
-            "own": false,
-            "clubPageId": 393,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117781,
-          "status": null,
-          "date": "2027-05-08",
-          "time": null,
-          "home": {
-            "name": "SC Schwyz II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117788,
-          "status": null,
-          "date": "2027-05-23",
-          "time": "15:30",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Küssnacht a/R III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 333,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117796,
-          "status": null,
-          "date": "2027-06-04",
-          "time": "20:00",
-          "home": {
-            "name": "SC Steinhausen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117797,
-          "status": null,
-          "date": "2027-06-13",
-          "time": "15:30",
-          "home": {
-            "name": "FC Meggen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Menzingen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 399,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
       "team": "SC Menzingen II",
       "clubPageId": 399,
       "orgId": 7,
@@ -6866,21 +6886,21 @@
           "telegramId": null,
           "matchNo": 117741,
           "status": null,
-          "date": "2026-09-13",
-          "time": "14:00",
+          "date": "2026-09-10",
+          "time": "20:00",
           "home": {
-            "name": "Zug 94 III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 397,
-            "orgId": 3
-          },
-          "away": {
             "name": "SC Menzingen II",
             "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
+          },
+          "away": {
+            "name": "Zug 94 III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 397,
+            "orgId": 3
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -7059,20 +7079,20 @@
           "matchNo": 117777,
           "status": null,
           "date": "2027-05-01",
-          "time": "20:15",
+          "time": null,
           "home": {
-            "name": "SC Menzingen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
             "name": "Zug 94 III",
             "tier": null,
             "own": false,
             "clubPageId": 397,
             "orgId": 3
+          },
+          "away": {
+            "name": "SC Menzingen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -7540,7 +7560,7 @@
           "matchNo": 117758,
           "status": null,
           "date": "2026-10-18",
-          "time": "17:15",
+          "time": "12:15",
           "home": {
             "name": "SC Schwyz II",
             "tier": null,
@@ -8128,21 +8148,21 @@
           "telegramId": null,
           "matchNo": 117741,
           "status": null,
-          "date": "2026-09-13",
-          "time": "14:00",
+          "date": "2026-09-10",
+          "time": "20:00",
           "home": {
-            "name": "Zug 94 III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
             "name": "SC Menzingen II",
             "tier": null,
             "own": false,
             "clubPageId": 399,
             "orgId": 7
+          },
+          "away": {
+            "name": "Zug 94 III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -8321,20 +8341,20 @@
           "matchNo": 117777,
           "status": null,
           "date": "2027-05-01",
-          "time": "20:15",
+          "time": null,
           "home": {
-            "name": "SC Menzingen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 399,
-            "orgId": 7
-          },
-          "away": {
             "name": "Zug 94 III",
             "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
+          },
+          "away": {
+            "name": "SC Menzingen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -13820,6 +13840,516 @@
             },
             {
               "name": "Mihajlo Petrovic"
+            }
+          ]
+        }
+      }
+    },
+    "4328684": {
+      "telegramId": 4328684,
+      "matchNo": 117731,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 3",
+      "date": "2026-08-23",
+      "time": "13:00",
+      "venue": "Hofmatt, Meggen - 1",
+      "home": {
+        "name": "FC Meggen III",
+        "teamId": 31180,
+        "clubId": 2528,
+        "logo": "https://blob.football.ch/logos/Verein/2528.gif"
+      },
+      "away": {
+        "name": "SC Cham V",
+        "teamId": 78592,
+        "clubId": 2607,
+        "logo": "https://blob.football.ch/logos/Verein/2607.gif"
+      },
+      "score": {
+        "home": 2,
+        "away": 2
+      },
+      "halftime": {
+        "home": 1,
+        "away": 2
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1091054,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 20,
+          "stoppage": 0,
+          "minuteRaw": "20'",
+          "label": "Tor Cham",
+          "detail": "0:1Torschütze Dario Baratte",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Baratte"
+        },
+        {
+          "eventId": 1,
+          "roleId": 819618,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 23,
+          "stoppage": 0,
+          "minuteRaw": "23'",
+          "label": "Tor Meggen",
+          "detail": "1:1Torschütze Fabrizio Boog",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Fabrizio Boog"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1252201,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 25,
+          "stoppage": 0,
+          "minuteRaw": "25'",
+          "label": "Tor Cham",
+          "detail": "1:2Torschütze Liam Sjöbom",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Liam Sjöbom"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1098923,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Tor Meggen",
+          "detail": "2:2Torschütze Hannes Maria Küllmer",
+          "runningScore": {
+            "home": 2,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Hannes Maria Küllmer"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Meggen III",
+          "starters": [
+            {
+              "personId": 1062958,
+              "roleId": 1224094,
+              "number": 1,
+              "name": "Robin Duss",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1117380,
+              "roleId": 1290793,
+              "number": 5,
+              "name": "Tobias Studer",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 899760,
+              "roleId": 1022592,
+              "number": 3,
+              "name": "Sven Bajdak",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1019083,
+              "roleId": 1169725,
+              "number": 13,
+              "name": "Elias Zwyssig",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1019832,
+              "roleId": 1170572,
+              "number": 2,
+              "name": "Alain Sidler",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 995917,
+              "roleId": 1140472,
+              "number": 6,
+              "name": "Xavier Scherer",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 960060,
+              "roleId": 1098923,
+              "number": 14,
+              "name": "Hannes Maria Küllmer",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 898222,
+              "roleId": 1020724,
+              "number": 9,
+              "name": "Leonardo Boog",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 739152,
+              "roleId": 819618,
+              "number": 17,
+              "name": "Fabrizio Boog",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "23'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 944309,
+              "roleId": 1078059,
+              "number": 10,
+              "name": "Arbios Kuci",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 921974,
+              "roleId": 1050068,
+              "number": 7,
+              "name": "Florin Mürner",
+              "captain": true,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1064283,
+              "roleId": 1225644,
+              "number": 23,
+              "name": "Yanik Rohrer",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1096697,
+              "roleId": 1265924,
+              "number": 4,
+              "name": "Eric Köhler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 960095,
+              "roleId": 1098958,
+              "number": 11,
+              "name": "Leano Quadrelli",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1064280,
+              "roleId": 1225641,
+              "number": 20,
+              "name": "Romano Quadrelli",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 790434,
+              "name": "Marciano Reinbold"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Mario Von Deschwanden"
+            },
+            {
+              "name": "Nik Wals"
+            },
+            {
+              "name": "Mika Wyss"
+            },
+            {
+              "name": "Robin Wicki"
+            },
+            {
+              "name": "Angelo Schnyder"
+            },
+            {
+              "name": "Jesse Alois Zihlmann"
+            },
+            {
+              "name": "Yule Cyril Werthmueller"
+            },
+            {
+              "name": "Maël Gut"
+            },
+            {
+              "name": "Nico Dimitri Lötscher"
+            },
+            {
+              "name": "Julius Walker"
+            },
+            {
+              "name": "Felix Zehnder"
+            },
+            {
+              "name": "Simon Stalder"
+            },
+            {
+              "name": "Dario Schiliro"
+            },
+            {
+              "name": "Luc Aerni"
+            },
+            {
+              "name": "Timon Achermann"
+            }
+          ]
+        },
+        "away": {
+          "team": "SC Cham V",
+          "starters": [
+            {
+              "personId": 517843,
+              "roleId": 538182,
+              "number": 19,
+              "name": "Marko Bekcic",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 999706,
+              "roleId": 1145592,
+              "number": 12,
+              "name": "Kilian Villard",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1085574,
+              "roleId": 1252185,
+              "number": 5,
+              "name": "Edoardo Moscariello",
+              "captain": true,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 992487,
+              "roleId": 1136347,
+              "number": 4,
+              "name": "Jonathan Krahn",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1453234,
+              "roleId": 1719707,
+              "number": 3,
+              "name": "Salomon Leander Staub",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1328766,
+              "roleId": 1565403,
+              "number": 8,
+              "name": "Ilker Kara",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1085587,
+              "roleId": 1252201,
+              "number": 9,
+              "name": "Liam Sjöbom",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "25'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1220390,
+              "roleId": 1422957,
+              "number": 11,
+              "name": "Orell Peter",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1044049,
+              "roleId": 1201747,
+              "number": 10,
+              "name": "Maxime Villard",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 954351,
+              "roleId": 1091054,
+              "number": 7,
+              "name": "Dario Baratte",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "20'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1453646,
+              "roleId": 1720188,
+              "number": 15,
+              "name": "Quinn Ade Peter",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1180951,
+              "roleId": 1372651,
+              "number": 6,
+              "name": "Marlon Marko Maric",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1543633,
+              "roleId": 1837678,
+              "number": 13,
+              "name": "Yaroslav Slobodianiuk",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1303982,
+              "roleId": 1533630,
+              "number": 14,
+              "name": "Mehmet Ugur Mike",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 1019620,
+              "name": "André Schmid"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Robin Holzgang"
+            },
+            {
+              "name": "Danial Sadeghi"
+            },
+            {
+              "name": "Lenard Aliu"
+            },
+            {
+              "name": "Tobias Max Zürcher"
+            },
+            {
+              "name": "Cédric Lustenberger"
+            },
+            {
+              "name": "Marko Frajt"
+            },
+            {
+              "name": "Anel Salihovic"
             }
           ]
         }
