@@ -10,7 +10,7 @@
     "cupId": 5250
   },
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&cp=5250",
-  "collectedAt": "2026-08-25T00:32:52.532Z",
+  "collectedAt": "2026-08-31T23:42:26.817Z",
   "rounds": [
     {
       "round": "Runde 1 - Physio Sportiv IFV-Cup",
@@ -381,13 +381,13 @@
       "round": "Zwischenrunde 1 - Physio Sportiv IFV-Cup",
       "matches": [
         {
-          "telegramId": 4403570,
+          "telegramId": 4403572,
           "matchNo": null,
-          "time": null,
-          "home": "FC Dagmersellen",
-          "away": "FC Willisau",
+          "time": "20:00",
+          "home": "FC Grosswangen-Ettiswil",
+          "away": "Luzerner SC I",
           "homeTier": "3.",
-          "awayTier": "2.",
+          "awayTier": "3.",
           "homeGoals": null,
           "awayGoals": null,
           "played": false,
@@ -396,13 +396,13 @@
           "section": "Zwischenrunde 1 - Physio Sportiv IFV-Cup"
         },
         {
-          "telegramId": 4403572,
+          "telegramId": 4403570,
           "matchNo": null,
           "time": "20:00",
-          "home": "FC Grosswangen-Ettiswil",
-          "away": "Luzerner SC I",
+          "home": "FC Dagmersellen",
+          "away": "FC Willisau",
           "homeTier": "3.",
-          "awayTier": "3.",
+          "awayTier": "2.",
           "homeGoals": null,
           "awayGoals": null,
           "played": false,
@@ -865,13 +865,13 @@
       "section": "Runde 1 - Physio Sportiv IFV-Cup"
     },
     {
-      "telegramId": 4403570,
+      "telegramId": 4403572,
       "matchNo": null,
-      "time": null,
-      "home": "FC Dagmersellen",
-      "away": "FC Willisau",
+      "time": "20:00",
+      "home": "FC Grosswangen-Ettiswil",
+      "away": "Luzerner SC I",
       "homeTier": "3.",
-      "awayTier": "2.",
+      "awayTier": "3.",
       "homeGoals": null,
       "awayGoals": null,
       "played": false,
@@ -880,13 +880,13 @@
       "section": "Zwischenrunde 1 - Physio Sportiv IFV-Cup"
     },
     {
-      "telegramId": 4403572,
+      "telegramId": 4403570,
       "matchNo": null,
       "time": "20:00",
-      "home": "FC Grosswangen-Ettiswil",
-      "away": "Luzerner SC I",
+      "home": "FC Dagmersellen",
+      "away": "FC Willisau",
       "homeTier": "3.",
-      "awayTier": "3.",
+      "awayTier": "2.",
       "homeGoals": null,
       "awayGoals": null,
       "played": false,

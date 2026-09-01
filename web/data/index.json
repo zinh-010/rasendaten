@@ -14,7 +14,7 @@
       "matches": 132,
       "teams": 12,
       "players": 423,
-      "collectedAt": "2026-08-25T00:32:57.928Z"
+      "collectedAt": "2026-08-31T23:42:33.669Z"
     },
     {
       "key": "ifv-cup-2026",
@@ -28,7 +28,23 @@
       "matches": 66,
       "teams": 67,
       "players": 1340,
-      "collectedAt": "2026-08-25T00:32:58.934Z"
+      "collectedAt": "2026-08-31T23:42:35.484Z"
+    },
+    {
+      "key": "ifv-2liga-g1-2027",
+      "label": "2. Liga - Gruppe 1",
+      "league": "2. Liga",
+      "group": "Gruppe 1",
+      "association": "IFV",
+      "season": 2027,
+      "seasonLabel": "2026/27",
+      "firstMatch": "2026-08-07",
+      "lastMatch": "2027-06-12",
+      "type": "league",
+      "matches": 27,
+      "teams": 14,
+      "players": 332,
+      "collectedAt": "2026-08-31T23:31:32.754Z"
     },
     {
       "key": "ifv-cup-2027",
@@ -42,23 +58,7 @@
       "matches": 24,
       "teams": 53,
       "players": 818,
-      "collectedAt": "2026-08-25T00:32:52.532Z"
-    },
-    {
-      "key": "ifv-2liga-g1-2027",
-      "label": "2. Liga - Gruppe 1",
-      "league": "2. Liga",
-      "group": "Gruppe 1",
-      "association": "IFV",
-      "season": 2027,
-      "seasonLabel": "2026/27",
-      "firstMatch": "2026-08-07",
-      "lastMatch": "2027-06-12",
-      "type": "league",
-      "matches": 20,
-      "teams": 14,
-      "players": 324,
-      "collectedAt": "2026-08-25T00:25:21.325Z"
+      "collectedAt": "2026-08-31T23:42:26.817Z"
     },
     {
       "key": "ifv-3liga-g1-2027",
@@ -71,10 +71,10 @@
       "firstMatch": "2026-08-23",
       "lastMatch": "2027-06-05",
       "type": "league",
-      "matches": 6,
+      "matches": 12,
       "teams": 12,
-      "players": 210,
-      "collectedAt": "2026-08-25T00:25:48.700Z"
+      "players": 252,
+      "collectedAt": "2026-08-31T23:32:10.580Z"
     },
     {
       "key": "ifv-3liga-g2-2027",
@@ -87,90 +87,10 @@
       "firstMatch": "2026-08-22",
       "lastMatch": "2027-06-05",
       "type": "league",
-      "matches": 5,
+      "matches": 12,
       "teams": 12,
-      "players": 135,
-      "collectedAt": "2026-08-25T00:26:16.944Z"
-    },
-    {
-      "key": "ifv-4liga-g1-2027",
-      "label": "4. Liga - Gruppe 1",
-      "league": "4. Liga",
-      "group": "Gruppe 1",
-      "association": "IFV",
-      "season": 2027,
-      "seasonLabel": "2026/27",
-      "firstMatch": "2026-08-22",
-      "lastMatch": "2027-06-06",
-      "type": "league",
-      "matches": 5,
-      "teams": 10,
-      "players": 171,
-      "collectedAt": "2026-08-25T00:27:13.033Z"
-    },
-    {
-      "key": "ifv-4liga-g2-2027",
-      "label": "4. Liga - Gruppe 2",
-      "league": "4. Liga",
-      "group": "Gruppe 2",
-      "association": "IFV",
-      "season": 2027,
-      "seasonLabel": "2026/27",
-      "firstMatch": "2026-08-22",
-      "lastMatch": "2027-06-06",
-      "type": "league",
-      "matches": 5,
-      "teams": 10,
-      "players": 159,
-      "collectedAt": "2026-08-25T00:27:46.370Z"
-    },
-    {
-      "key": "ifv-4liga-g6-2027",
-      "label": "4. Liga - Gruppe 6",
-      "league": "4. Liga",
-      "group": "Gruppe 6",
-      "association": "IFV",
-      "season": 2027,
-      "seasonLabel": "2026/27",
-      "firstMatch": "2026-08-22",
-      "lastMatch": "2027-06-06",
-      "type": "league",
-      "matches": 5,
-      "teams": 10,
-      "players": 166,
-      "collectedAt": "2026-08-25T00:29:45.107Z"
-    },
-    {
-      "key": "ifv-5liga-g1-2027",
-      "label": "5. Liga - Gruppe 1",
-      "league": "5. Liga",
-      "group": "Gruppe 1",
-      "association": "IFV",
-      "season": 2027,
-      "seasonLabel": "2026/27",
-      "firstMatch": "2026-08-21",
-      "lastMatch": "2027-06-12",
-      "type": "league",
-      "matches": 5,
-      "teams": 10,
-      "players": 150,
-      "collectedAt": "2026-08-25T00:30:13.487Z"
-    },
-    {
-      "key": "ifv-5liga-g4-2027",
-      "label": "5. Liga - Gruppe 4",
-      "league": "5. Liga",
-      "group": "Gruppe 4",
-      "association": "IFV",
-      "season": 2027,
-      "seasonLabel": "2026/27",
-      "firstMatch": "2026-08-21",
-      "lastMatch": "2027-06-12",
-      "type": "league",
-      "matches": 5,
-      "teams": 10,
-      "players": 161,
-      "collectedAt": "2026-08-25T00:31:37.633Z"
+      "players": 244,
+      "collectedAt": "2026-08-31T23:32:53.597Z"
     },
     {
       "key": "ifv-3liga-g3-2027",
@@ -183,26 +103,42 @@
       "firstMatch": "2026-08-22",
       "lastMatch": "2027-06-05",
       "type": "league",
-      "matches": 4,
+      "matches": 12,
       "teams": 12,
-      "players": 137,
-      "collectedAt": "2026-08-25T00:26:43.827Z"
+      "players": 246,
+      "collectedAt": "2026-08-31T23:33:35.440Z"
     },
     {
-      "key": "ifv-4liga-g3-2027",
-      "label": "4. Liga - Gruppe 3",
+      "key": "ifv-4liga-g1-2027",
+      "label": "4. Liga - Gruppe 1",
       "league": "4. Liga",
-      "group": "Gruppe 3",
+      "group": "Gruppe 1",
       "association": "IFV",
       "season": 2027,
       "seasonLabel": "2026/27",
-      "firstMatch": "2026-08-23",
+      "firstMatch": "2026-08-22",
       "lastMatch": "2027-06-06",
       "type": "league",
-      "matches": 4,
-      "teams": 9,
-      "players": 137,
-      "collectedAt": "2026-08-25T00:28:20.020Z"
+      "matches": 10,
+      "teams": 10,
+      "players": 223,
+      "collectedAt": "2026-08-31T23:34:10.080Z"
+    },
+    {
+      "key": "ifv-4liga-g2-2027",
+      "label": "4. Liga - Gruppe 2",
+      "league": "4. Liga",
+      "group": "Gruppe 2",
+      "association": "IFV",
+      "season": 2027,
+      "seasonLabel": "2026/27",
+      "firstMatch": "2026-08-22",
+      "lastMatch": "2027-06-06",
+      "type": "league",
+      "matches": 10,
+      "teams": 10,
+      "players": 216,
+      "collectedAt": "2026-08-31T23:34:42.539Z"
     },
     {
       "key": "ifv-4liga-g4-2027",
@@ -215,10 +151,26 @@
       "firstMatch": "2026-08-22",
       "lastMatch": "2027-06-06",
       "type": "league",
-      "matches": 4,
+      "matches": 10,
       "teams": 10,
-      "players": 131,
-      "collectedAt": "2026-08-25T00:28:50.912Z"
+      "players": 211,
+      "collectedAt": "2026-08-31T23:35:55.481Z"
+    },
+    {
+      "key": "ifv-5liga-g1-2027",
+      "label": "5. Liga - Gruppe 1",
+      "league": "5. Liga",
+      "group": "Gruppe 1",
+      "association": "IFV",
+      "season": 2027,
+      "seasonLabel": "2026/27",
+      "firstMatch": "2026-08-21",
+      "lastMatch": "2027-06-12",
+      "type": "league",
+      "matches": 10,
+      "teams": 10,
+      "players": 208,
+      "collectedAt": "2026-08-31T23:37:52.958Z"
     },
     {
       "key": "ifv-4liga-g5-2027",
@@ -231,10 +183,42 @@
       "firstMatch": "2026-08-22",
       "lastMatch": "2027-06-06",
       "type": "league",
-      "matches": 4,
+      "matches": 9,
       "teams": 10,
-      "players": 131,
-      "collectedAt": "2026-08-25T00:29:21.118Z"
+      "players": 198,
+      "collectedAt": "2026-08-31T23:36:30.924Z"
+    },
+    {
+      "key": "ifv-4liga-g6-2027",
+      "label": "4. Liga - Gruppe 6",
+      "league": "4. Liga",
+      "group": "Gruppe 6",
+      "association": "IFV",
+      "season": 2027,
+      "seasonLabel": "2026/27",
+      "firstMatch": "2026-08-22",
+      "lastMatch": "2027-06-06",
+      "type": "league",
+      "matches": 9,
+      "teams": 10,
+      "players": 206,
+      "collectedAt": "2026-08-31T23:37:03.040Z"
+    },
+    {
+      "key": "ifv-4liga-g3-2027",
+      "label": "4. Liga - Gruppe 3",
+      "league": "4. Liga",
+      "group": "Gruppe 3",
+      "association": "IFV",
+      "season": 2027,
+      "seasonLabel": "2026/27",
+      "firstMatch": "2026-08-23",
+      "lastMatch": "2027-06-06",
+      "type": "league",
+      "matches": 8,
+      "teams": 9,
+      "players": 181,
+      "collectedAt": "2026-08-31T23:35:17.222Z"
     },
     {
       "key": "ifv-5liga-g2-2027",
@@ -247,26 +231,10 @@
       "firstMatch": "2026-08-21",
       "lastMatch": "2027-06-12",
       "type": "league",
-      "matches": 4,
+      "matches": 8,
       "teams": 10,
-      "players": 128,
-      "collectedAt": "2026-08-25T00:30:45.397Z"
-    },
-    {
-      "key": "ifv-5liga-g3-2027",
-      "label": "5. Liga - Gruppe 3",
-      "league": "5. Liga",
-      "group": "Gruppe 3",
-      "association": "IFV",
-      "season": 2027,
-      "seasonLabel": "2026/27",
-      "firstMatch": "2026-08-21",
-      "lastMatch": "2027-06-13",
-      "type": "league",
-      "matches": 4,
-      "teams": 9,
-      "players": 127,
-      "collectedAt": "2026-08-25T00:31:13.247Z"
+      "players": 192,
+      "collectedAt": "2026-08-31T23:38:44.308Z"
     },
     {
       "key": "ifv-5liga-g5-2027",
@@ -279,10 +247,42 @@
       "firstMatch": "2026-08-18",
       "lastMatch": "2027-06-12",
       "type": "league",
-      "matches": 4,
+      "matches": 8,
       "teams": 10,
-      "players": 129,
-      "collectedAt": "2026-08-25T00:32:04.563Z"
+      "players": 192,
+      "collectedAt": "2026-08-31T23:41:01.079Z"
+    },
+    {
+      "key": "ifv-5liga-g4-2027",
+      "label": "5. Liga - Gruppe 4",
+      "league": "5. Liga",
+      "group": "Gruppe 4",
+      "association": "IFV",
+      "season": 2027,
+      "seasonLabel": "2026/27",
+      "firstMatch": "2026-08-21",
+      "lastMatch": "2027-06-12",
+      "type": "league",
+      "matches": 7,
+      "teams": 10,
+      "players": 179,
+      "collectedAt": "2026-08-31T23:40:11.563Z"
+    },
+    {
+      "key": "ifv-5liga-g3-2027",
+      "label": "5. Liga - Gruppe 3",
+      "league": "5. Liga",
+      "group": "Gruppe 3",
+      "association": "IFV",
+      "season": 2027,
+      "seasonLabel": "2026/27",
+      "firstMatch": "2026-08-21",
+      "lastMatch": "2027-06-13",
+      "type": "league",
+      "matches": 6,
+      "teams": 8,
+      "players": 146,
+      "collectedAt": "2026-08-31T23:39:27.366Z"
     },
     {
       "key": "ifv-5liga-g6-2027",
@@ -295,10 +295,10 @@
       "firstMatch": "2026-08-22",
       "lastMatch": "2027-06-12",
       "type": "league",
-      "matches": 3,
+      "matches": 6,
       "teams": 9,
-      "players": 92,
-      "collectedAt": "2026-08-25T00:32:31.315Z"
+      "players": 163,
+      "collectedAt": "2026-08-31T23:41:46.041Z"
     },
     {
       "key": "ifv-5liga-g7-2027",
@@ -311,11 +311,11 @@
       "firstMatch": "2026-08-21",
       "lastMatch": "2027-06-13",
       "type": "league",
-      "matches": 1,
+      "matches": 5,
       "teams": 8,
-      "players": 32,
-      "collectedAt": "2026-08-25T00:32:51.718Z"
+      "players": 138,
+      "collectedAt": "2026-08-31T23:42:25.268Z"
     }
   ],
-  "builtAt": "2026-08-25T00:34:38.340Z"
+  "builtAt": "2026-09-01T00:40:05.194Z"
 }

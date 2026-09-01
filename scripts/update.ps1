@@ -19,14 +19,23 @@ function Write-Log([string]$msg) {
   Add-Content -Path $log -Value $line
 }
 
+# $ErrorActionPreference greift nicht bei externen Programmen: node kann
+# abstuerzen oder abgeschossen werden, und PowerShell laeuft seelenruhig
+# weiter. Ohne diese Pruefung wurde ein abgebrochener Lauf als Erfolg
+# protokolliert und der halbe Datenstand veroeffentlicht.
+function Invoke-Step([string]$was, [string[]]$argumente) {
+  & node @argumente *>&1 | Tee-Object -FilePath $log -Append | Out-Null
+  if ($LASTEXITCODE -ne 0) {
+    throw "$was abgebrochen (Exit-Code $LASTEXITCODE). Nichts veroeffentlicht."
+  }
+  Write-Log $was
+}
+
 Write-Log 'Update gestartet'
 
 try {
-  & node src/cli.js update *>&1 | Tee-Object -FilePath $log -Append | Out-Null
-  Write-Log 'Daten geholt'
-
-  & node src/cli.js build *>&1 | Tee-Object -FilePath $log -Append | Out-Null
-  Write-Log 'Dashboard gebaut'
+  Invoke-Step 'Daten geholt' @('src/cli.js', 'update')
+  Invoke-Step 'Dashboard gebaut' @('src/cli.js', 'build')
 
   $changes = & git status --porcelain
   if (-not $changes) {
@@ -39,8 +48,14 @@ try {
     Measure-Object -Sum).Sum
 
   & git add -A
+  if ($LASTEXITCODE -ne 0) { throw "git add fehlgeschlagen (Exit-Code $LASTEXITCODE)" }
+
   & git commit -m "Spieldaten aktualisiert ($stamp, $neu neue Spielberichte)" | Out-Null
+  if ($LASTEXITCODE -ne 0) { throw "git commit fehlgeschlagen (Exit-Code $LASTEXITCODE)" }
+
   & git push origin main | Out-Null
+  if ($LASTEXITCODE -ne 0) { throw "git push fehlgeschlagen (Exit-Code $LASTEXITCODE)" }
+
   Write-Log "Veroeffentlicht: $neu neue Spielberichte"
 } catch {
   Write-Log "FEHLER: $($_.Exception.Message)"
