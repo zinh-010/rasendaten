@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70468&a=mrr",
-  "collectedAt": "2026-08-31T23:37:52.958Z",
+  "collectedAt": "2026-09-07T07:06:39.470Z",
   "matches": [
     {
       "telegramId": 4328502,
@@ -225,9 +225,9 @@
       "away": "Blau Weiss Zug",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 1,
+      "awayGoals": 5,
+      "played": true,
       "note": null,
       "date": "2026-09-04",
       "section": "5. Liga - Gruppe 1"
@@ -240,9 +240,9 @@
       "away": "SC Steinhausen III",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 1,
+      "awayGoals": 5,
+      "played": true,
       "note": null,
       "date": "2026-09-05",
       "section": "5. Liga - Gruppe 1"
@@ -255,9 +255,9 @@
       "away": "FC Ibach IV",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "played": true,
       "note": null,
       "date": "2026-09-05",
       "section": "5. Liga - Gruppe 1"
@@ -908,11 +908,11 @@
       "section": "5. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328559,
-      "matchNo": 117606,
+      "telegramId": 4328558,
+      "matchNo": 117605,
       "time": "18:00",
-      "home": "Blau Weiss Zug",
-      "away": "FC Schattdorf",
+      "home": "FC Flüelen",
+      "away": "ESC Erstfeld II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -923,11 +923,11 @@
       "section": "5. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328558,
-      "matchNo": 117605,
+      "telegramId": 4328559,
+      "matchNo": 117606,
       "time": "18:00",
-      "home": "FC Flüelen",
-      "away": "ESC Erstfeld II",
+      "home": "Blau Weiss Zug",
+      "away": "FC Schattdorf",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -998,11 +998,11 @@
       "section": "5. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328565,
-      "matchNo": 117612,
+      "telegramId": 4328564,
+      "matchNo": 117611,
       "time": "20:15",
-      "home": "FC Schattdorf",
-      "away": "FC Flüelen",
+      "home": "FC Muotathal",
+      "away": "Blau Weiss Zug",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1013,11 +1013,11 @@
       "section": "5. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328564,
-      "matchNo": 117611,
+      "telegramId": 4328565,
+      "matchNo": 117612,
       "time": "20:15",
-      "home": "FC Muotathal",
-      "away": "Blau Weiss Zug",
+      "home": "FC Schattdorf",
+      "away": "FC Flüelen",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1343,11 +1343,11 @@
       "section": "5. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328589,
-      "matchNo": 117636,
+      "telegramId": 4328591,
+      "matchNo": 117638,
       "time": "18:00",
-      "home": "ESC Erstfeld II",
-      "away": "SC Schwyz 23",
+      "home": "FC Flüelen",
+      "away": "Blau Weiss Zug",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1358,11 +1358,11 @@
       "section": "5. Liga - Gruppe 1"
     },
     {
-      "telegramId": 4328591,
-      "matchNo": 117638,
+      "telegramId": 4328589,
+      "matchNo": 117636,
       "time": "18:00",
-      "home": "FC Flüelen",
-      "away": "Blau Weiss Zug",
+      "home": "ESC Erstfeld II",
+      "away": "SC Schwyz 23",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1421,6 +1421,37 @@
   "ranking": [
     {
       "rank": 1,
+      "team": "Blau Weiss Zug",
+      "withdrawn": false,
+      "clubPageId": 1141255,
+      "played": 3,
+      "wins": 3,
+      "draws": 0,
+      "losses": 0,
+      "bonus": "(1)",
+      "goalsFor": 13,
+      "goalsAgainst": 3,
+      "goalDiff": 10,
+      "points": 9,
+      "remark": null,
+      "lineBelow": true,
+      "_clubTeams": [
+        {
+          "teamId": 62306,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 1141255
+        },
+        {
+          "teamId": 61595,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 1141255
+        }
+      ]
+    },
+    {
+      "rank": 2,
       "team": "FC Flüelen",
       "withdrawn": false,
       "clubPageId": 328,
@@ -1434,7 +1465,7 @@
       "goalDiff": 8,
       "points": 6,
       "remark": null,
-      "lineBelow": true,
+      "lineBelow": false,
       "_clubTeams": [
         {
           "teamId": 30613,
@@ -1459,37 +1490,6 @@
           "label": "Junioren F",
           "orgId": 7,
           "clubPageId": 328
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "team": "Blau Weiss Zug",
-      "withdrawn": false,
-      "clubPageId": 1141255,
-      "played": 2,
-      "wins": 2,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 8,
-      "goalsAgainst": 2,
-      "goalDiff": 6,
-      "points": 6,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 62306,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 1141255
-        },
-        {
-          "teamId": 61595,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 1141255
         }
       ]
     },
@@ -1791,17 +1791,259 @@
     },
     {
       "rank": 5,
-      "team": "FC Schattdorf",
+      "team": "ESC Erstfeld II",
       "withdrawn": false,
-      "clubPageId": 329,
+      "clubPageId": 327,
       "played": 2,
       "wins": 1,
       "draws": 0,
       "losses": 1,
-      "bonus": "(0)",
+      "bonus": "(1)",
       "goalsFor": 5,
-      "goalsAgainst": 5,
+      "goalsAgainst": 7,
+      "goalDiff": -2,
+      "points": 3,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 30602,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 30603,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 30606,
+          "label": "Junioren B 2. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 78478,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse | Team Uri FF17",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 30607,
+          "label": "Junioren C 2. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 30608,
+          "label": "Junioren D-9 | Alpbach",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 45897,
+          "label": "Junioren D-9 | Reuss",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 30611,
+          "label": "Junioren E | Bälmeten",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 30612,
+          "label": "Junioren E | Jakobiger",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 53441,
+          "label": "Junioren E | Krönten",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 50883,
+          "label": "Junioren F | Gämschi",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 42179,
+          "label": "Junioren F | Hirsch",
+          "orgId": 7,
+          "clubPageId": 327
+        },
+        {
+          "teamId": 55568,
+          "label": "Junioren F | Steibock",
+          "orgId": 7,
+          "clubPageId": 327
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "team": "SC Steinhausen III",
+      "withdrawn": false,
+      "clubPageId": 401,
+      "played": 3,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "bonus": "(0)",
+      "goalsFor": 8,
+      "goalsAgainst": 8,
       "goalDiff": 0,
+      "points": 3,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31597,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 52650,
+          "label": "4. Liga IV",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 73490,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31598,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 76397,
+          "label": "Junioren B 3. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31603,
+          "label": "Junioren C 2. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31601,
+          "label": "Junioren C 3. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 68199,
+          "label": "Senioren 30+ Regional | Sen 30+",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 76438,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 76464,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 42258,
+          "label": "Junioren D-7 a",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 76465,
+          "label": "Junioren D-7 c",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31607,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31608,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31605,
+          "label": "Junioren E d",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 51684,
+          "label": "Junioren E e",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 42808,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31609,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 46560,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 46558,
+          "label": "Junioren F d",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 70611,
+          "label": "Junioren G",
+          "orgId": 7,
+          "clubPageId": 401
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "team": "FC Schattdorf",
+      "withdrawn": false,
+      "clubPageId": 329,
+      "played": 3,
+      "wins": 1,
+      "draws": 0,
+      "losses": 2,
+      "bonus": "(0)",
+      "goalsFor": 6,
+      "goalsAgainst": 10,
+      "goalDiff": -4,
       "points": 3,
       "remark": null,
       "lineBelow": false,
@@ -1959,116 +2201,19 @@
       ]
     },
     {
-      "rank": 6,
-      "team": "ESC Erstfeld II",
-      "withdrawn": false,
-      "clubPageId": 327,
-      "played": 2,
-      "wins": 1,
-      "draws": 0,
-      "losses": 1,
-      "bonus": "(0)",
-      "goalsFor": 5,
-      "goalsAgainst": 7,
-      "goalDiff": -2,
-      "points": 3,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 30602,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 30603,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 30606,
-          "label": "Junioren B 2. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 78478,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse | Team Uri FF17",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 30607,
-          "label": "Junioren C 2. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 30608,
-          "label": "Junioren D-9 | Alpbach",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 45897,
-          "label": "Junioren D-9 | Reuss",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 30611,
-          "label": "Junioren E | Bälmeten",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 30612,
-          "label": "Junioren E | Jakobiger",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 53441,
-          "label": "Junioren E | Krönten",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 50883,
-          "label": "Junioren F | Gämschi",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 42179,
-          "label": "Junioren F | Hirsch",
-          "orgId": 7,
-          "clubPageId": 327
-        },
-        {
-          "teamId": 55568,
-          "label": "Junioren F | Steibock",
-          "orgId": 7,
-          "clubPageId": 327
-        }
-      ]
-    },
-    {
-      "rank": 7,
+      "rank": 8,
       "team": "FC Muotathal",
       "withdrawn": false,
       "clubPageId": 335,
-      "played": 2,
+      "played": 3,
       "wins": 0,
-      "draws": 1,
+      "draws": 2,
       "losses": 1,
       "bonus": "(0)",
-      "goalsFor": 3,
-      "goalsAgainst": 12,
+      "goalsFor": 6,
+      "goalsAgainst": 15,
       "goalDiff": -9,
-      "points": 1,
+      "points": 2,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -2123,164 +2268,19 @@
       ]
     },
     {
-      "rank": 8,
-      "team": "SC Steinhausen III",
-      "withdrawn": false,
-      "clubPageId": 401,
-      "played": 2,
-      "wins": 0,
-      "draws": 0,
-      "losses": 2,
-      "bonus": "(0)",
-      "goalsFor": 3,
-      "goalsAgainst": 7,
-      "goalDiff": -4,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31597,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 52650,
-          "label": "4. Liga IV",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 73490,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31598,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 76397,
-          "label": "Junioren B 3. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31603,
-          "label": "Junioren C 2. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31601,
-          "label": "Junioren C 3. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 68199,
-          "label": "Senioren 30+ Regional | Sen 30+",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 76438,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 76464,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 42258,
-          "label": "Junioren D-7 a",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 76465,
-          "label": "Junioren D-7 c",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31607,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31608,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31605,
-          "label": "Junioren E d",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 51684,
-          "label": "Junioren E e",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 42808,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31609,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 46560,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 46558,
-          "label": "Junioren F d",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 70611,
-          "label": "Junioren G",
-          "orgId": 7,
-          "clubPageId": 401
-        }
-      ]
-    },
-    {
       "rank": 9,
       "team": "FC Ibach IV",
       "withdrawn": false,
       "clubPageId": 332,
-      "played": 2,
+      "played": 3,
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 2,
-      "bonus": "(0)",
-      "goalsFor": 2,
-      "goalsAgainst": 6,
+      "bonus": "(1)",
+      "goalsFor": 5,
+      "goalsAgainst": 9,
       "goalDiff": -4,
-      "points": 0,
+      "points": 1,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -2423,14 +2423,14 @@
       "team": "Weggiser SC",
       "withdrawn": false,
       "clubPageId": 381,
-      "played": 2,
+      "played": 3,
       "wins": 0,
       "draws": 0,
-      "losses": 2,
-      "bonus": "(1)",
-      "goalsFor": 2,
-      "goalsAgainst": 9,
-      "goalDiff": -7,
+      "losses": 3,
+      "bonus": "(2)",
+      "goalsFor": 3,
+      "goalsAgainst": 14,
+      "goalDiff": -11,
       "points": 0,
       "remark": null,
       "lineBelow": false,
@@ -2525,6 +2525,16 @@
   "rankingNote": null,
   "officialScorers": [
     {
+      "goals": 5,
+      "name": "Mendes Teixeira Constantino",
+      "club": "SC Schwyz"
+    },
+    {
+      "goals": 4,
+      "name": "Mijatovic Srdjan",
+      "club": "Blau Weiss Zug"
+    },
+    {
       "goals": 4,
       "name": "Poletti Nino",
       "club": "FC Flüelen"
@@ -2533,6 +2543,26 @@
       "goals": 4,
       "name": "Wipfli Andreas",
       "club": "FC Flüelen"
+    },
+    {
+      "goals": 3,
+      "name": "Gallo Paolo",
+      "club": "Blau Weiss Zug"
+    },
+    {
+      "goals": 2,
+      "name": "Arnold Silas",
+      "club": "FC Schattdorf"
+    },
+    {
+      "goals": 2,
+      "name": "Beck Ramon",
+      "club": "SC Steinhausen"
+    },
+    {
+      "goals": 2,
+      "name": "Betschart Marco",
+      "club": "FC Muotathal"
     },
     {
       "goals": 2,
@@ -2546,23 +2576,23 @@
     },
     {
       "goals": 2,
-      "name": "Gallo Paolo",
-      "club": "Blau Weiss Zug"
-    },
-    {
-      "goals": 2,
-      "name": "Mendes Teixeira Constantino",
+      "name": "Shabani Loris",
       "club": "SC Schwyz"
-    },
-    {
-      "goals": 2,
-      "name": "Mijatovic Srdjan",
-      "club": "Blau Weiss Zug"
     },
     {
       "goals": 2,
       "name": "Tresch Rafael",
       "club": "ESC Erstfeld"
+    },
+    {
+      "goals": 2,
+      "name": "Ulrich Manuel",
+      "club": "SC Schwyz"
+    },
+    {
+      "goals": 2,
+      "name": "Ulrich Simon",
+      "club": "SC Schwyz"
     },
     {
       "goals": 2,
@@ -2576,11 +2606,6 @@
     },
     {
       "goals": 1,
-      "name": "Arnold Silas",
-      "club": "FC Schattdorf"
-    },
-    {
-      "goals": 1,
       "name": "Barbaro Matteo",
       "club": "FC Schattdorf"
     },
@@ -2591,6 +2616,21 @@
     },
     {
       "goals": 1,
+      "name": "Belic Nikola",
+      "club": "Blau Weiss Zug"
+    },
+    {
+      "goals": 1,
+      "name": "Brekalo Nikola",
+      "club": "SC Steinhausen"
+    },
+    {
+      "goals": 1,
+      "name": "Buchmann Julian",
+      "club": "SC Steinhausen"
+    },
+    {
+      "goals": 1,
       "name": "Da Fonseca Sobreira Renato José",
       "club": "FC Schattdorf"
     },
@@ -2598,6 +2638,16 @@
       "goals": 1,
       "name": "de Boer Tullio",
       "club": "SC Steinhausen"
+    },
+    {
+      "goals": 1,
+      "name": "Egloff Fadri",
+      "club": "SC Schwyz"
+    },
+    {
+      "goals": 1,
+      "name": "Föhn Ivo",
+      "club": "FC Muotathal"
     },
     {
       "goals": 1,
@@ -2616,6 +2666,11 @@
     },
     {
       "goals": 1,
+      "name": "Gisler Joel",
+      "club": "SC Schwyz"
+    },
+    {
+      "goals": 1,
       "name": "Gisler Kim",
       "club": "ESC Erstfeld"
     },
@@ -2626,13 +2681,33 @@
     },
     {
       "goals": 1,
+      "name": "Hadodo Scharbel",
+      "club": "Blau Weiss Zug"
+    },
+    {
+      "goals": 1,
+      "name": "Heinzer Kimo",
+      "club": "FC Muotathal"
+    },
+    {
+      "goals": 1,
       "name": "Herger Rafael",
       "club": "FC Schattdorf"
     },
     {
       "goals": 1,
+      "name": "Imhof Andreas",
+      "club": "SC Schwyz"
+    },
+    {
+      "goals": 1,
       "name": "Lombo Enrique",
       "club": "Blau Weiss Zug"
+    },
+    {
+      "goals": 1,
+      "name": "Milosevic Damjan",
+      "club": "SC Steinhausen"
     },
     {
       "goals": 1,
@@ -2661,13 +2736,33 @@
     },
     {
       "goals": 1,
+      "name": "Schaub Christian",
+      "club": "FC Muotathal"
+    },
+    {
+      "goals": 1,
       "name": "Schelbert Simon",
       "club": "FC Muotathal"
     },
     {
       "goals": 1,
-      "name": "Ulrich Manuel",
-      "club": "SC Schwyz"
+      "name": "Schuler Andrin",
+      "club": "FC Ibach"
+    },
+    {
+      "goals": 1,
+      "name": "Schuler Ramon",
+      "club": "FC Ibach"
+    },
+    {
+      "goals": 1,
+      "name": "Siegenthaler Yannik",
+      "club": "FC Ibach"
+    },
+    {
+      "goals": 1,
+      "name": "Straub Alexander",
+      "club": "Weggiser SC"
     },
     {
       "goals": 1,
@@ -2681,6 +2776,535 @@
     }
   ],
   "dossiers": [
+    {
+      "team": "Blau Weiss Zug",
+      "clubPageId": 1141255,
+      "orgId": 7,
+      "teamId": 62306,
+      "teamLabel": "5. Liga",
+      "clubNumber": 2557,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2557.gif",
+      "clubTeams": [
+        {
+          "teamId": 62306,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 1141255
+        },
+        {
+          "teamId": 61595,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 1141255
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4378315,
+          "matchNo": 705480,
+          "status": null,
+          "date": "2026-08-08",
+          "time": "18:00",
+          "home": {
+            "name": "FC Hünenberg II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 6,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4337748,
+          "matchNo": 510261,
+          "status": null,
+          "date": "2026-08-18",
+          "time": "20:00",
+          "home": {
+            "name": "SC Steinhausen",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4328503,
+          "matchNo": 117550,
+          "status": null,
+          "date": "2026-08-22",
+          "time": "16:00",
+          "home": {
+            "name": "Weggiser SC",
+            "tier": null,
+            "own": false,
+            "clubPageId": 381,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4374818,
+          "matchNo": 512480,
+          "status": null,
+          "date": "2026-08-27",
+          "time": "19:45",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Altbüron-Grossdietwil",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 387,
+            "orgId": 7
+          },
+          "homeGoals": 5,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4328510,
+          "matchNo": 117557,
+          "status": null,
+          "date": "2026-08-29",
+          "time": "18:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "ESC Erstfeld II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 327,
+            "orgId": 7
+          },
+          "homeGoals": 6,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4328514,
+          "matchNo": 117561,
+          "status": null,
+          "date": "2026-09-04",
+          "time": "20:00",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": false,
+            "clubPageId": 329,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117566,
+          "status": null,
+          "date": "2026-09-13",
+          "time": "13:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Muotathal",
+            "tier": null,
+            "own": false,
+            "clubPageId": 335,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117572,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
+            "name": "FC Brunnen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117575,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "18:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Schwyz 23",
+            "tier": null,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117583,
+          "status": null,
+          "date": "2026-10-11",
+          "time": "15:00",
+          "home": {
+            "name": "FC Ibach IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117584,
+          "status": null,
+          "date": "2026-10-14",
+          "time": "20:00",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117593,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "18:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Flüelen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 328,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117595,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "18:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Weggiser SC",
+            "tier": null,
+            "own": false,
+            "clubPageId": 381,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117602,
+          "status": null,
+          "date": "2027-04-17",
+          "time": "18:00",
+          "home": {
+            "name": "ESC Erstfeld II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 327,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117606,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "18:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": false,
+            "clubPageId": 329,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117611,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "20:15",
+          "home": {
+            "name": "FC Muotathal",
+            "tier": null,
+            "own": false,
+            "clubPageId": 335,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117617,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "18:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Brunnen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117620,
+          "status": null,
+          "date": "2027-05-23",
+          "time": null,
+          "home": {
+            "name": "SC Schwyz 23",
+            "tier": null,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117628,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "18:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ibach IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117629,
+          "status": null,
+          "date": "2027-06-05",
+          "time": "18:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117638,
+          "status": null,
+          "date": "2027-06-12",
+          "time": "18:00",
+          "home": {
+            "name": "FC Flüelen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 328,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
     {
       "team": "FC Flüelen",
       "clubPageId": 328,
@@ -3247,535 +3871,6 @@
       ]
     },
     {
-      "team": "Blau Weiss Zug",
-      "clubPageId": 1141255,
-      "orgId": 7,
-      "teamId": 62306,
-      "teamLabel": "5. Liga",
-      "clubNumber": 2557,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2557.gif",
-      "clubTeams": [
-        {
-          "teamId": 62306,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 1141255
-        },
-        {
-          "teamId": 61595,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 1141255
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4378315,
-          "matchNo": 705480,
-          "status": null,
-          "date": "2026-08-08",
-          "time": "18:00",
-          "home": {
-            "name": "FC Hünenberg II",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 6,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": 4337748,
-          "matchNo": 510261,
-          "status": null,
-          "date": "2026-08-18",
-          "time": "20:00",
-          "home": {
-            "name": "SC Steinhausen",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": 4328503,
-          "matchNo": 117550,
-          "status": null,
-          "date": "2026-08-22",
-          "time": "16:00",
-          "home": {
-            "name": "Weggiser SC",
-            "tier": null,
-            "own": false,
-            "clubPageId": 381,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 0,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4374818,
-          "matchNo": 512480,
-          "status": null,
-          "date": "2026-08-27",
-          "time": "19:45",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Altbüron-Grossdietwil",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 387,
-            "orgId": 7
-          },
-          "homeGoals": 5,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4328510,
-          "matchNo": 117557,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "18:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "ESC Erstfeld II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 327,
-            "orgId": 7
-          },
-          "homeGoals": 6,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117561,
-          "status": null,
-          "date": "2026-09-04",
-          "time": "20:00",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": false,
-            "clubPageId": 329,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117566,
-          "status": null,
-          "date": "2026-09-13",
-          "time": "13:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Muotathal",
-            "tier": null,
-            "own": false,
-            "clubPageId": 335,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117572,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "FC Brunnen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117575,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "18:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Schwyz 23",
-            "tier": null,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117583,
-          "status": null,
-          "date": "2026-10-11",
-          "time": "15:00",
-          "home": {
-            "name": "FC Ibach IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117584,
-          "status": null,
-          "date": "2026-10-14",
-          "time": "20:00",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117593,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "18:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Flüelen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 328,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117595,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "18:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Weggiser SC",
-            "tier": null,
-            "own": false,
-            "clubPageId": 381,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117602,
-          "status": null,
-          "date": "2027-04-17",
-          "time": "18:00",
-          "home": {
-            "name": "ESC Erstfeld II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 327,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117606,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "18:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": false,
-            "clubPageId": 329,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117611,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "20:15",
-          "home": {
-            "name": "FC Muotathal",
-            "tier": null,
-            "own": false,
-            "clubPageId": 335,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117617,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "18:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Brunnen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117620,
-          "status": null,
-          "date": "2027-05-23",
-          "time": null,
-          "home": {
-            "name": "SC Schwyz 23",
-            "tier": null,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117628,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "18:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ibach IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117629,
-          "status": null,
-          "date": "2027-06-05",
-          "time": "18:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117638,
-          "status": null,
-          "date": "2027-06-12",
-          "time": "18:00",
-          "home": {
-            "name": "FC Flüelen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 328,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
       "team": "SC Schwyz 23",
       "clubPageId": 334,
       "orgId": 7,
@@ -4015,7 +4110,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328508,
           "matchNo": 117555,
           "status": null,
           "date": "2026-08-31",
@@ -5068,601 +5163,6 @@
       ]
     },
     {
-      "team": "FC Schattdorf",
-      "clubPageId": 329,
-      "orgId": 7,
-      "teamId": 58522,
-      "teamLabel": "5. Liga",
-      "clubNumber": 2137,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2137.gif",
-      "clubTeams": [
-        {
-          "teamId": 30614,
-          "label": "2. Liga",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 30617,
-          "label": "Youth League A",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 30615,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 58522,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 42180,
-          "label": "Junioren B 1. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 30618,
-          "label": "Junioren B 3. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 30619,
-          "label": "Junioren C 2. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 30620,
-          "label": "Junioren C 3. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 30616,
-          "label": "Senioren 30+ Promotion | Team Uri I",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 30622,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 30623,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 50554,
-          "label": "Junioren D-9 c",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 76735,
-          "label": "Junioren D-7 d",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 76734,
-          "label": "Junioren D-7 e",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 76737,
-          "label": "Juniorinnen E / FF-11 | Mädchen Team Uri 1 FF-11",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 30625,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 30626,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 47203,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 52702,
-          "label": "Junioren E d",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 54128,
-          "label": "Junioren E e",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 57684,
-          "label": "Junioren E f",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 71266,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 46556,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 50565,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 329
-        },
-        {
-          "teamId": 48899,
-          "label": "Junioren F d",
-          "orgId": 7,
-          "clubPageId": 329
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4328505,
-          "matchNo": 117552,
-          "status": null,
-          "date": "2026-08-22",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Schwyz 23",
-            "tier": null,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "homeGoals": 2,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": 4328509,
-          "matchNo": 117556,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "16:00",
-          "home": {
-            "name": "FC Ibach IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 1,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117561,
-          "status": null,
-          "date": "2026-09-04",
-          "time": "20:00",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": false,
-            "clubPageId": 1141255,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117567,
-          "status": null,
-          "date": "2026-09-11",
-          "time": "20:15",
-          "home": {
-            "name": "FC Flüelen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 328,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117570,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Weggiser SC",
-            "tier": null,
-            "own": false,
-            "clubPageId": 381,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117578,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "20:15",
-          "home": {
-            "name": "ESC Erstfeld II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 327,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117579,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117588,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Muotathal",
-            "tier": null,
-            "own": false,
-            "clubPageId": 335,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117590,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "20:00",
-          "home": {
-            "name": "FC Brunnen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117597,
-          "status": null,
-          "date": "2027-04-11",
-          "time": null,
-          "home": {
-            "name": "SC Schwyz 23",
-            "tier": null,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117601,
-          "status": null,
-          "date": "2027-04-17",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ibach IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117606,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "18:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": false,
-            "clubPageId": 1141255,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117612,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Flüelen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 328,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117615,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "20:15",
-          "home": {
-            "name": "Weggiser SC",
-            "tier": null,
-            "own": false,
-            "clubPageId": 381,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117623,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "ESC Erstfeld II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 327,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117624,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "19:30",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117633,
-          "status": null,
-          "date": "2027-06-05",
-          "time": "20:15",
-          "home": {
-            "name": "FC Muotathal",
-            "tier": null,
-            "own": false,
-            "clubPageId": 335,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117635,
-          "status": null,
-          "date": "2027-06-12",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Brunnen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
       "team": "ESC Erstfeld II",
       "clubPageId": 327,
       "orgId": 7,
@@ -6282,6 +5782,1292 @@
       ]
     },
     {
+      "team": "SC Steinhausen III",
+      "clubPageId": 401,
+      "orgId": 7,
+      "teamId": 31598,
+      "teamLabel": "5. Liga III",
+      "clubNumber": 2651,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2651.gif",
+      "clubTeams": [
+        {
+          "teamId": 31597,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 52650,
+          "label": "4. Liga IV",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 73490,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31598,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 76397,
+          "label": "Junioren B 3. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31603,
+          "label": "Junioren C 2. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31601,
+          "label": "Junioren C 3. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 68199,
+          "label": "Senioren 30+ Regional | Sen 30+",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 76438,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 76464,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 42258,
+          "label": "Junioren D-7 a",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 76465,
+          "label": "Junioren D-7 c",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31607,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31608,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31605,
+          "label": "Junioren E d",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 51684,
+          "label": "Junioren E e",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 42808,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 31609,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 46560,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 46558,
+          "label": "Junioren F d",
+          "orgId": 7,
+          "clubPageId": 401
+        },
+        {
+          "teamId": 70611,
+          "label": "Junioren G",
+          "orgId": 7,
+          "clubPageId": 401
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4344417,
+          "matchNo": 704390,
+          "status": null,
+          "date": "2026-07-29",
+          "time": "20:00",
+          "home": {
+            "name": "SC Menzingen II",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 5,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4308236,
+          "matchNo": 701388,
+          "status": null,
+          "date": "2026-08-10",
+          "time": "20:00",
+          "home": {
+            "name": "FC Gunzwil III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 353,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4309616,
+          "matchNo": 702330,
+          "status": null,
+          "date": "2026-08-14",
+          "time": "20:00",
+          "home": {
+            "name": "SC Steinhausen II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 4,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4328502,
+          "matchNo": 117549,
+          "status": null,
+          "date": "2026-08-21",
+          "time": "20:15",
+          "home": {
+            "name": "FC Flüelen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 328,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4374815,
+          "matchNo": 512477,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 358,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 6,
+          "awayGoals": 7,
+          "played": true
+        },
+        {
+          "telegramId": 4328507,
+          "matchNo": 117554,
+          "status": null,
+          "date": "2026-08-30",
+          "time": "14:30",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Brunnen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4328512,
+          "matchNo": 117559,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "19:00",
+          "home": {
+            "name": "Weggiser SC",
+            "tier": null,
+            "own": false,
+            "clubPageId": 381,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117564,
+          "status": null,
+          "date": "2026-09-13",
+          "time": "14:00",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Schwyz 23",
+            "tier": null,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 514430,
+          "status": null,
+          "date": "2026-09-15",
+          "time": "20:30",
+          "home": {
+            "name": "SC Buochs III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117569,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
+            "name": "ESC Erstfeld II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 327,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117574,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "19:30",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ibach IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117579,
+          "status": null,
+          "date": "2026-10-10",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": false,
+            "clubPageId": 329,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117584,
+          "status": null,
+          "date": "2026-10-14",
+          "time": "20:00",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": false,
+            "clubPageId": 1141255,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117589,
+          "status": null,
+          "date": "2026-10-21",
+          "time": "20:15",
+          "home": {
+            "name": "FC Muotathal",
+            "tier": null,
+            "own": false,
+            "clubPageId": 335,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117594,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "19:30",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Flüelen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 328,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117599,
+          "status": null,
+          "date": "2027-04-17",
+          "time": "20:00",
+          "home": {
+            "name": "FC Brunnen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117604,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "19:30",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Weggiser SC",
+            "tier": null,
+            "own": false,
+            "clubPageId": 381,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117609,
+          "status": null,
+          "date": "2027-05-02",
+          "time": null,
+          "home": {
+            "name": "SC Schwyz 23",
+            "tier": null,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117614,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "19:30",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "ESC Erstfeld II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 327,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117619,
+          "status": null,
+          "date": "2027-05-22",
+          "time": null,
+          "home": {
+            "name": "FC Ibach IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117624,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "19:30",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": false,
+            "clubPageId": 329,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117629,
+          "status": null,
+          "date": "2027-06-05",
+          "time": "18:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": false,
+            "clubPageId": 1141255,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117634,
+          "status": null,
+          "date": "2027-06-12",
+          "time": "19:30",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Muotathal",
+            "tier": null,
+            "own": false,
+            "clubPageId": 335,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "FC Schattdorf",
+      "clubPageId": 329,
+      "orgId": 7,
+      "teamId": 58522,
+      "teamLabel": "5. Liga",
+      "clubNumber": 2137,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2137.gif",
+      "clubTeams": [
+        {
+          "teamId": 30614,
+          "label": "2. Liga",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 30617,
+          "label": "Youth League A",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 30615,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 58522,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 42180,
+          "label": "Junioren B 1. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 30618,
+          "label": "Junioren B 3. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 30619,
+          "label": "Junioren C 2. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 30620,
+          "label": "Junioren C 3. Stärkeklasse b",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 30616,
+          "label": "Senioren 30+ Promotion | Team Uri I",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 30622,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 30623,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 50554,
+          "label": "Junioren D-9 c",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 76735,
+          "label": "Junioren D-7 d",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 76734,
+          "label": "Junioren D-7 e",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 76737,
+          "label": "Juniorinnen E / FF-11 | Mädchen Team Uri 1 FF-11",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 30625,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 30626,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 47203,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 52702,
+          "label": "Junioren E d",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 54128,
+          "label": "Junioren E e",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 57684,
+          "label": "Junioren E f",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 71266,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 46556,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 50565,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 329
+        },
+        {
+          "teamId": 48899,
+          "label": "Junioren F d",
+          "orgId": 7,
+          "clubPageId": 329
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4328505,
+          "matchNo": 117552,
+          "status": null,
+          "date": "2026-08-22",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Schwyz 23",
+            "tier": null,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": 4328509,
+          "matchNo": 117556,
+          "status": null,
+          "date": "2026-08-29",
+          "time": "16:00",
+          "home": {
+            "name": "FC Ibach IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4328514,
+          "matchNo": 117561,
+          "status": null,
+          "date": "2026-09-04",
+          "time": "20:00",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": false,
+            "clubPageId": 1141255,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117567,
+          "status": null,
+          "date": "2026-09-11",
+          "time": "20:15",
+          "home": {
+            "name": "FC Flüelen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 328,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117570,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Weggiser SC",
+            "tier": null,
+            "own": false,
+            "clubPageId": 381,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117578,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "20:15",
+          "home": {
+            "name": "ESC Erstfeld II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 327,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117579,
+          "status": null,
+          "date": "2026-10-10",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117588,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Muotathal",
+            "tier": null,
+            "own": false,
+            "clubPageId": 335,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117590,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "20:00",
+          "home": {
+            "name": "FC Brunnen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117597,
+          "status": null,
+          "date": "2027-04-11",
+          "time": null,
+          "home": {
+            "name": "SC Schwyz 23",
+            "tier": null,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117601,
+          "status": null,
+          "date": "2027-04-17",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ibach IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117606,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "18:00",
+          "home": {
+            "name": "Blau Weiss Zug",
+            "tier": null,
+            "own": false,
+            "clubPageId": 1141255,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117612,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Flüelen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 328,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117615,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "20:15",
+          "home": {
+            "name": "Weggiser SC",
+            "tier": null,
+            "own": false,
+            "clubPageId": 381,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117623,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "ESC Erstfeld II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 327,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117624,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "19:30",
+          "home": {
+            "name": "SC Steinhausen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117633,
+          "status": null,
+          "date": "2027-06-05",
+          "time": "20:15",
+          "home": {
+            "name": "FC Muotathal",
+            "tier": null,
+            "own": false,
+            "clubPageId": 335,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117635,
+          "status": null,
+          "date": "2027-06-12",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schattdorf",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Brunnen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
       "team": "FC Muotathal",
       "clubPageId": 335,
       "orgId": 7,
@@ -6413,7 +7199,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328508,
           "matchNo": 117555,
           "status": null,
           "date": "2026-08-31",
@@ -6437,7 +7223,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328515,
           "matchNo": 117562,
           "status": null,
           "date": "2026-09-05",
@@ -6456,9 +7242,9 @@
             "clubPageId": 332,
             "orgId": 4
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
         },
         {
           "telegramId": null,
@@ -6823,673 +7609,6 @@
       ]
     },
     {
-      "team": "SC Steinhausen III",
-      "clubPageId": 401,
-      "orgId": 7,
-      "teamId": 31598,
-      "teamLabel": "5. Liga III",
-      "clubNumber": 2651,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2651.gif",
-      "clubTeams": [
-        {
-          "teamId": 31597,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 52650,
-          "label": "4. Liga IV",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 73490,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31598,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 76397,
-          "label": "Junioren B 3. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31603,
-          "label": "Junioren C 2. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31601,
-          "label": "Junioren C 3. Stärkeklasse b",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 68199,
-          "label": "Senioren 30+ Regional | Sen 30+",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 76438,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 76464,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 42258,
-          "label": "Junioren D-7 a",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 76465,
-          "label": "Junioren D-7 c",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31607,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31608,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31605,
-          "label": "Junioren E d",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 51684,
-          "label": "Junioren E e",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 42808,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 31609,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 46560,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 46558,
-          "label": "Junioren F d",
-          "orgId": 7,
-          "clubPageId": 401
-        },
-        {
-          "teamId": 70611,
-          "label": "Junioren G",
-          "orgId": 7,
-          "clubPageId": 401
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4344417,
-          "matchNo": 704390,
-          "status": null,
-          "date": "2026-07-29",
-          "time": "20:00",
-          "home": {
-            "name": "SC Menzingen II",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 399,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 5,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4308236,
-          "matchNo": 701388,
-          "status": null,
-          "date": "2026-08-10",
-          "time": "20:00",
-          "home": {
-            "name": "FC Gunzwil III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 353,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 2,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4309616,
-          "matchNo": 702330,
-          "status": null,
-          "date": "2026-08-14",
-          "time": "20:00",
-          "home": {
-            "name": "SC Steinhausen II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 4,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4328502,
-          "matchNo": 117549,
-          "status": null,
-          "date": "2026-08-21",
-          "time": "20:15",
-          "home": {
-            "name": "FC Flüelen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 328,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 4,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4374815,
-          "matchNo": 512477,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 358,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 6,
-          "awayGoals": 7,
-          "played": true
-        },
-        {
-          "telegramId": 4328507,
-          "matchNo": 117554,
-          "status": null,
-          "date": "2026-08-30",
-          "time": "14:30",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Brunnen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "homeGoals": 2,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117559,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "19:00",
-          "home": {
-            "name": "Weggiser SC",
-            "tier": null,
-            "own": false,
-            "clubPageId": 381,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117564,
-          "status": null,
-          "date": "2026-09-13",
-          "time": "14:00",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Schwyz 23",
-            "tier": null,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117569,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "ESC Erstfeld II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 327,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117574,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "19:30",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ibach IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117579,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": false,
-            "clubPageId": 329,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117584,
-          "status": null,
-          "date": "2026-10-14",
-          "time": "20:00",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": false,
-            "clubPageId": 1141255,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117589,
-          "status": null,
-          "date": "2026-10-21",
-          "time": "20:15",
-          "home": {
-            "name": "FC Muotathal",
-            "tier": null,
-            "own": false,
-            "clubPageId": 335,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117594,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "19:30",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Flüelen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 328,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117599,
-          "status": null,
-          "date": "2027-04-17",
-          "time": "20:00",
-          "home": {
-            "name": "FC Brunnen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117604,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "19:30",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Weggiser SC",
-            "tier": null,
-            "own": false,
-            "clubPageId": 381,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117609,
-          "status": null,
-          "date": "2027-05-02",
-          "time": null,
-          "home": {
-            "name": "SC Schwyz 23",
-            "tier": null,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117614,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "19:30",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "ESC Erstfeld II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 327,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117619,
-          "status": null,
-          "date": "2027-05-22",
-          "time": null,
-          "home": {
-            "name": "FC Ibach IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117624,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "19:30",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Schattdorf",
-            "tier": null,
-            "own": false,
-            "clubPageId": 329,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117629,
-          "status": null,
-          "date": "2027-06-05",
-          "time": "18:00",
-          "home": {
-            "name": "Blau Weiss Zug",
-            "tier": null,
-            "own": false,
-            "clubPageId": 1141255,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117634,
-          "status": null,
-          "date": "2027-06-12",
-          "time": "19:30",
-          "home": {
-            "name": "SC Steinhausen III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Muotathal",
-            "tier": null,
-            "own": false,
-            "clubPageId": 335,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
       "team": "FC Ibach IV",
       "clubPageId": 332,
       "orgId": 7,
@@ -7729,7 +7848,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328515,
           "matchNo": 117562,
           "status": null,
           "date": "2026-09-05",
@@ -7748,9 +7867,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
         },
         {
           "telegramId": null,
@@ -8330,7 +8449,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328512,
           "matchNo": 117559,
           "status": null,
           "date": "2026-09-05",
@@ -8349,9 +8468,9 @@
             "clubPageId": 401,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 5,
+          "played": true
         },
         {
           "telegramId": null,
@@ -21474,8 +21593,279 @@
         "home": 11,
         "away": 2
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 7,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 931218,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 2,
+          "stoppage": 0,
+          "minuteRaw": "2'",
+          "label": "Tor Schwyz",
+          "detail": "1:0Torschütze Andreas Imhof",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Andreas Imhof"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1755057,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 5,
+          "stoppage": 0,
+          "minuteRaw": "5'",
+          "label": "Tor Schwyz",
+          "detail": "2:0Torschütze Constantino Mendes Teixeira",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Constantino Mendes Teixeira"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1755057,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 13,
+          "stoppage": 0,
+          "minuteRaw": "13'",
+          "label": "Tor Schwyz",
+          "detail": "3:0Torschütze Constantino Mendes Teixeira",
+          "runningScore": {
+            "home": 3,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Constantino Mendes Teixeira"
+        },
+        {
+          "eventId": 1,
+          "roleId": 703738,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 15,
+          "stoppage": 0,
+          "minuteRaw": "15'",
+          "label": "Tor Schwyz",
+          "detail": "4:0Torschütze Simon Ulrich",
+          "runningScore": {
+            "home": 4,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Simon Ulrich"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1346471,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 17,
+          "stoppage": 0,
+          "minuteRaw": "17'",
+          "label": "Tor Muotathal",
+          "detail": "4:1Torschütze Ivo Föhn",
+          "runningScore": {
+            "home": 4,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ivo Föhn"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1755057,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 20,
+          "stoppage": 0,
+          "minuteRaw": "20'",
+          "label": "Tor Schwyz",
+          "detail": "5:1Torschütze Constantino Mendes Teixeira",
+          "runningScore": {
+            "home": 5,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Constantino Mendes Teixeira"
+        },
+        {
+          "eventId": 1,
+          "roleId": 833006,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 23,
+          "stoppage": 0,
+          "minuteRaw": "23'",
+          "label": "Tor Schwyz",
+          "detail": "6:1Torschütze Manuel Ulrich",
+          "runningScore": {
+            "home": 6,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Manuel Ulrich"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1266946,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 35,
+          "stoppage": 0,
+          "minuteRaw": "35'",
+          "label": "Verwarnung Silas Maissen (Muotathal)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 703738,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 40,
+          "stoppage": 0,
+          "minuteRaw": "40'",
+          "label": "Tor Schwyz",
+          "detail": "7:1Torschütze Simon Ulrich",
+          "runningScore": {
+            "home": 7,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Simon Ulrich"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1128768,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 52,
+          "stoppage": 0,
+          "minuteRaw": "52'",
+          "label": "Tor Schwyz",
+          "detail": "8:1Torschütze Fadri Egloff",
+          "runningScore": {
+            "home": 8,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Fadri Egloff"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1042465,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Verwarnung Noah Bürgler (Schwyz)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 786343,
+          "type": "goal",
+          "icon": "tor_em.gif",
+          "minute": 71,
+          "stoppage": 0,
+          "minuteRaw": "71'",
+          "label": "Tor Muotathal",
+          "detail": "8:2Torschütze Christian Schaub (Penalty)",
+          "runningScore": {
+            "home": 8,
+            "away": 2
+          },
+          "penalty": true,
+          "ownGoal": false,
+          "scorer": "Christian Schaub"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1416387,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Verwarnung Claudio Föhn (Muotathal)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1053230,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 86,
+          "stoppage": 0,
+          "minuteRaw": "86'",
+          "label": "Tor Schwyz",
+          "detail": "9:2Torschütze Joel Gisler",
+          "runningScore": {
+            "home": 9,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Joel Gisler"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1223456,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 87,
+          "stoppage": 0,
+          "minuteRaw": "87'",
+          "label": "Tor Schwyz",
+          "detail": "10:2Torschütze Loris Shabani",
+          "runningScore": {
+            "home": 10,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Loris Shabani"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1223456,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Tor Schwyz",
+          "detail": "11:2Torschütze Loris Shabani",
+          "runningScore": {
+            "home": 11,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Loris Shabani"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "SC Schwyz 23",
@@ -21507,7 +21897,12 @@
               "name": "Joel Gisler",
               "captain": false,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "86'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -21517,7 +21912,16 @@
               "name": "Simon Ulrich",
               "captain": true,
               "position": "Innenverteidigung links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "40'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "15'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -21557,7 +21961,12 @@
               "name": "Manuel Ulrich",
               "captain": false,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "23'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -21577,7 +21986,12 @@
               "name": "Andreas Imhof",
               "captain": false,
               "position": "Hängende Spitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "2'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -21587,7 +22001,20 @@
               "name": "Constantino Mendes Teixeira",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "20'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "13'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "5'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -21599,7 +22026,12 @@
               "name": "Noah Bürgler",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "70'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -21639,7 +22071,12 @@
               "name": "Fadri Egloff",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "52'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -21649,7 +22086,16 @@
               "name": "Loris Shabani",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "87'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -21699,7 +22145,12 @@
               "name": "Claudio Föhn",
               "captain": false,
               "position": "Verteidigung links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "78'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -21719,7 +22170,12 @@
               "name": "Ivo Föhn",
               "captain": false,
               "position": "Mittelfeld defensiv rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "17'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -21729,7 +22185,12 @@
               "name": "Christian Schaub",
               "captain": true,
               "position": "Mittelfeld defensiv links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor_em.gif",
+                  "minute": "71'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -21739,7 +22200,12 @@
               "name": "Silas Maissen",
               "captain": false,
               "position": "Mittelfeld rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "35'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -23813,6 +24279,1746 @@
             }
           ],
           "absent": []
+        }
+      }
+    },
+    "4328512": {
+      "telegramId": 4328512,
+      "matchNo": 117559,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 1",
+      "date": "2026-09-05",
+      "time": "19:00",
+      "venue": "Black & White Arena, Weggis - Black & White Arena",
+      "home": {
+        "name": "Weggiser SC",
+        "teamId": 42234,
+        "clubId": 2543,
+        "logo": "https://blob.football.ch/logos/Verein/2543.gif"
+      },
+      "away": {
+        "name": "SC Steinhausen III",
+        "teamId": 31598,
+        "clubId": 2651,
+        "logo": "https://blob.football.ch/logos/Verein/2651.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 5
+      },
+      "halftime": {
+        "home": 1,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1044294,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 45,
+          "stoppage": 1,
+          "minuteRaw": "45'+1'",
+          "label": "Tor Weggis",
+          "detail": "1:0Torschütze Alexander Straub",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Alexander Straub"
+        },
+        {
+          "eventId": 1,
+          "roleId": 958622,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 48,
+          "stoppage": 0,
+          "minuteRaw": "48'",
+          "label": "Tor Steinhausen",
+          "detail": "1:1Torschütze Julian Buchmann",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Julian Buchmann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 617090,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 56,
+          "stoppage": 0,
+          "minuteRaw": "56'",
+          "label": "Tor Steinhausen",
+          "detail": "1:2Torschütze Nikola Brekalo",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Nikola Brekalo"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1423353,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 68,
+          "stoppage": 0,
+          "minuteRaw": "68'",
+          "label": "Tor Steinhausen",
+          "detail": "1:3Torschütze Damjan Milosevic",
+          "runningScore": {
+            "home": 1,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Damjan Milosevic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 907367,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 74,
+          "stoppage": 0,
+          "minuteRaw": "74'",
+          "label": "Tor Steinhausen",
+          "detail": "1:4Torschütze Ramon Beck",
+          "runningScore": {
+            "home": 1,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ramon Beck"
+        },
+        {
+          "eventId": 1,
+          "roleId": 907367,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 79,
+          "stoppage": 0,
+          "minuteRaw": "79'",
+          "label": "Tor Steinhausen",
+          "detail": "1:5Torschütze Ramon Beck",
+          "runningScore": {
+            "home": 1,
+            "away": 5
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ramon Beck"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "Weggiser SC",
+          "starters": [
+            {
+              "personId": 1161641,
+              "roleId": 1346570,
+              "number": 27,
+              "name": "Mario Fellmann",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 766723,
+              "roleId": 855805,
+              "number": 5,
+              "name": "Pascal Hofstetter",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1085114,
+              "roleId": 1251600,
+              "number": 6,
+              "name": "Hao Wang",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 848553,
+              "roleId": 958394,
+              "number": 7,
+              "name": "Matteo Zulli",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 962887,
+              "roleId": 1101363,
+              "number": 16,
+              "name": "Dario Kofmehl",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 908095,
+              "roleId": 1032368,
+              "number": 23,
+              "name": "Bernardo Monteiro Nobre Correia",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 920817,
+              "roleId": 1048539,
+              "number": 10,
+              "name": "Pablo Kofmehl",
+              "captain": true,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1347061,
+              "roleId": 1586540,
+              "number": 21,
+              "name": "Linus Stadler",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1279511,
+              "roleId": 1502750,
+              "number": 11,
+              "name": "Raphael Achermann",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 920818,
+              "roleId": 1048540,
+              "number": 15,
+              "name": "Pascal Gloggner",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 917432,
+              "roleId": 1044294,
+              "number": 22,
+              "name": "Alexander Straub",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "45'+1'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 780868,
+              "roleId": 873216,
+              "number": 4,
+              "name": "Lukas Lienert",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 892317,
+              "roleId": 1012980,
+              "number": 13,
+              "name": "Alain Steiger",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 920817,
+              "name": "Pablo Kofmehl"
+            },
+            {
+              "personId": 848553,
+              "name": "Matteo Zulli"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "SC Steinhausen III",
+          "starters": [
+            {
+              "personId": 808170,
+              "roleId": 907373,
+              "number": 27,
+              "name": "Joel Hausheer",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1338845,
+              "roleId": 1577208,
+              "number": 25,
+              "name": "Christopher Warnecke",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 582316,
+              "roleId": 613653,
+              "number": 18,
+              "name": "Ryan Müller",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1171351,
+              "roleId": 1359391,
+              "number": 19,
+              "name": "Nuno Miguel Levita Ramalho",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1535081,
+              "roleId": 1825645,
+              "number": 15,
+              "name": "Sajjad Bagheri",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 848754,
+              "roleId": 958622,
+              "number": 12,
+              "name": "Julian Buchmann",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "48'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 782917,
+              "roleId": 875899,
+              "number": 13,
+              "name": "Jonas Vonarburg",
+              "captain": true,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 846719,
+              "roleId": 955989,
+              "number": 7,
+              "name": "Joël Berli",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1220654,
+              "roleId": 1423353,
+              "number": 6,
+              "name": "Damjan Milosevic",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "68'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1531391,
+              "roleId": 1820800,
+              "number": 10,
+              "name": "Youssouf Diomande",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 585087,
+              "roleId": 617090,
+              "number": 11,
+              "name": "Nikola Brekalo",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "56'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 749109,
+              "roleId": 832404,
+              "number": 20,
+              "name": "Noah Elyes",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 808165,
+              "roleId": 907367,
+              "number": 5,
+              "name": "Ramon Beck",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "79'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "74'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1221086,
+              "roleId": 1423958,
+              "number": 8,
+              "name": "Aleksa Besinovic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 708127,
+              "name": "Patrick Hofmann"
+            },
+            {
+              "personId": 532104,
+              "name": "Jonas Hürlimann"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Patrick Hofmann"
+            },
+            {
+              "name": "Jonas Hürlimann"
+            },
+            {
+              "name": "Daniel Weltner"
+            },
+            {
+              "name": "Fabio Serpa"
+            },
+            {
+              "name": "Luca Riboni"
+            },
+            {
+              "name": "Silvio Palombella"
+            },
+            {
+              "name": "Antonio Mastroianni"
+            },
+            {
+              "name": "Lauro Hausheer"
+            },
+            {
+              "name": "Jann Gadmer"
+            },
+            {
+              "name": "Flavio Fruci"
+            },
+            {
+              "name": "Tullio de Boer"
+            },
+            {
+              "name": "Danijel Cvijanovic"
+            },
+            {
+              "name": "Lucas Casillo"
+            },
+            {
+              "name": "Tim Breuer"
+            },
+            {
+              "name": "Dario Bertoldo"
+            }
+          ]
+        }
+      }
+    },
+    "4328514": {
+      "telegramId": 4328514,
+      "matchNo": 117561,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 1",
+      "date": "2026-09-04",
+      "time": "20:00",
+      "venue": "Sportplatz Grüner Wald, Schattdorf - Grüner Wald (Kunststoffrasen)",
+      "home": {
+        "name": "FC Schattdorf",
+        "teamId": 58522,
+        "clubId": 2137,
+        "logo": "https://blob.football.ch/logos/Verein/2137.gif"
+      },
+      "away": {
+        "name": "Blau Weiss Zug",
+        "teamId": 62306,
+        "clubId": 2557,
+        "logo": "https://blob.football.ch/logos/Verein/2557.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 5
+      },
+      "halftime": {
+        "home": 0,
+        "away": 2
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1138297,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 32,
+          "stoppage": 0,
+          "minuteRaw": "32'",
+          "label": "Tor Blau Weiss Zug",
+          "detail": "0:1Torschütze Scharbel Hadodo",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Scharbel Hadodo"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1218144,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 40,
+          "stoppage": 0,
+          "minuteRaw": "40'",
+          "label": "Tor Blau Weiss Zug",
+          "detail": "0:2Torschütze Nikola Belic",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Nikola Belic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 659771,
+          "type": "goal",
+          "icon": "tor_em.gif",
+          "minute": 49,
+          "stoppage": 0,
+          "minuteRaw": "49'",
+          "label": "Tor Blau Weiss Zug",
+          "detail": "0:3Torschütze Paolo Gallo (Penalty)",
+          "runningScore": {
+            "home": 0,
+            "away": 3
+          },
+          "penalty": true,
+          "ownGoal": false,
+          "scorer": "Paolo Gallo"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1718168,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 57,
+          "stoppage": 0,
+          "minuteRaw": "57'",
+          "label": "Verwarnung Renato José Da Fonseca Sobreira (Schattdorf)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 963745,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 58,
+          "stoppage": 0,
+          "minuteRaw": "58'",
+          "label": "Tor Schattdorf",
+          "detail": "1:4Torschütze Silas Arnold",
+          "runningScore": {
+            "home": 1,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Silas Arnold"
+        },
+        {
+          "eventId": 1,
+          "roleId": 950061,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 58,
+          "stoppage": 0,
+          "minuteRaw": "58'",
+          "label": "Tor Blau Weiss Zug",
+          "detail": "0:4Torschütze Srdjan Mijatovic",
+          "runningScore": {
+            "home": 0,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Srdjan Mijatovic"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1111546,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 83,
+          "stoppage": 0,
+          "minuteRaw": "83'",
+          "label": "Verwarnung Ranadan Fragnito (Schattdorf)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 950061,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 86,
+          "stoppage": 0,
+          "minuteRaw": "86'",
+          "label": "Tor Blau Weiss Zug",
+          "detail": "1:5Torschütze Srdjan Mijatovic",
+          "runningScore": {
+            "home": 1,
+            "away": 5
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Srdjan Mijatovic"
+        },
+        {
+          "eventId": 4,
+          "roleId": 1718168,
+          "type": "secondYellow",
+          "icon": "gelbrot.gif",
+          "minute": 87,
+          "stoppage": 0,
+          "minuteRaw": "87'",
+          "label": "Ausschluss Renato José Da Fonseca Sobreira (Schattdorf)",
+          "detail": "2. Verwarnung"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Schattdorf",
+          "starters": [
+            {
+              "personId": 887575,
+              "roleId": 1006986,
+              "number": 1,
+              "name": "Claudio Pfyl",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 921945,
+              "roleId": 1050025,
+              "number": 5,
+              "name": "Matteo Zberg",
+              "captain": false,
+              "position": "Libero",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1065702,
+              "roleId": 1227259,
+              "number": 4,
+              "name": "Claudio Inderkum",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 781979,
+              "roleId": 874697,
+              "number": 2,
+              "name": "Gian Luca Furger",
+              "captain": false,
+              "position": "Verteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 955097,
+              "roleId": 1092221,
+              "number": 7,
+              "name": "Miguel Letra Moisés",
+              "captain": true,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 825283,
+              "roleId": 929063,
+              "number": 44,
+              "name": "Kay Schillig",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 781991,
+              "roleId": 874709,
+              "number": 9,
+              "name": "Livio Arnold",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1459431,
+              "roleId": 1726932,
+              "number": 11,
+              "name": "Robel Michael",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 951069,
+              "roleId": 1086637,
+              "number": 6,
+              "name": "Janis Arnold",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1451881,
+              "roleId": 1718168,
+              "number": 16,
+              "name": "Renato José Da Fonseca Sobreira",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [
+                {
+                  "icon": "gelbrot.gif",
+                  "minute": "87'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "57'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 853114,
+              "roleId": 963745,
+              "number": 10,
+              "name": "Silas Arnold",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "58'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 973053,
+              "roleId": 1112853,
+              "number": 19,
+              "name": "Ali Kocaslan",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 971856,
+              "roleId": 1111546,
+              "number": 17,
+              "name": "Ranadan Fragnito",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "83'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 759668,
+              "name": "Yannic Jäger"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "Blau Weiss Zug",
+          "starters": [
+            {
+              "personId": 565588,
+              "roleId": 593287,
+              "number": 1,
+              "name": "Alper Ak",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 827308,
+              "roleId": 931792,
+              "number": 16,
+              "name": "Ken Bernet",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 694868,
+              "roleId": 762148,
+              "number": 4,
+              "name": "Martin Masinov",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 734534,
+              "roleId": 814100,
+              "number": 6,
+              "name": "Claudio Michael Da Costa Silva",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 606840,
+              "roleId": 645660,
+              "number": 13,
+              "name": "Lukas Oberhänsli",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 58624,
+              "roleId": 58626,
+              "number": 2,
+              "name": "Adin Gutic",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 885246,
+              "roleId": 1004045,
+              "number": 20,
+              "name": "Enrique Gonzalez",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 994162,
+              "roleId": 1138297,
+              "number": 10,
+              "name": "Scharbel Hadodo",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "32'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1057823,
+              "roleId": 1218144,
+              "number": 17,
+              "name": "Nikola Belic",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "40'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1003159,
+              "roleId": 1149923,
+              "number": 11,
+              "name": "Jason Otogor",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 618093,
+              "roleId": 659771,
+              "number": 27,
+              "name": "Paolo Gallo",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [
+                {
+                  "icon": "tor_em.gif",
+                  "minute": "49'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1173009,
+              "roleId": 1361544,
+              "number": 15,
+              "name": "Ivan Jesus Padilla Cuenca",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 644916,
+              "roleId": 693881,
+              "number": 3,
+              "name": "Marco Fernandes Martins",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 831397,
+              "roleId": 936941,
+              "number": 8,
+              "name": "Noa Loretz",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1340495,
+              "roleId": 1579108,
+              "number": 19,
+              "name": "Lyubomir Panayotov",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 850913,
+              "roleId": 961161,
+              "number": 14,
+              "name": "Luis Filipe Freitas Da Fonseca",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 843138,
+              "roleId": 950061,
+              "number": 9,
+              "name": "Srdjan Mijatovic",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "86'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "58'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 588644,
+              "name": "Kenan Ibranovic"
+            },
+            {
+              "personId": 487089,
+              "name": "Michele Marano"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Alen Hadzic"
+            },
+            {
+              "name": "Leandro Faria"
+            },
+            {
+              "name": "Florian Zuka"
+            },
+            {
+              "name": "Diogo Ferreira"
+            },
+            {
+              "name": "Joel Otogor"
+            },
+            {
+              "name": "Enrique Lombao Wesley"
+            },
+            {
+              "name": "Kenan Mahovic"
+            },
+            {
+              "name": "Simon Khoury"
+            },
+            {
+              "name": "Andrei Emch"
+            },
+            {
+              "name": "Eduardo Raya Montesino"
+            }
+          ]
+        }
+      }
+    },
+    "4328515": {
+      "telegramId": 4328515,
+      "matchNo": 117562,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 1",
+      "date": "2026-09-05",
+      "time": "20:15",
+      "venue": "Fussballplatz Widmen, Muotathal - 1",
+      "home": {
+        "name": "FC Muotathal",
+        "teamId": 30711,
+        "clubId": 2241,
+        "logo": "https://blob.football.ch/logos/Verein/2241.gif"
+      },
+      "away": {
+        "name": "FC Ibach IV",
+        "teamId": 58464,
+        "clubId": 2217,
+        "logo": "https://blob.football.ch/logos/Verein/2217.gif"
+      },
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "halftime": {
+        "home": 3,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1324996,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 4,
+          "stoppage": 0,
+          "minuteRaw": "4'",
+          "label": "Tor Muotathal",
+          "detail": "1:0Torschütze Kimo Heinzer",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Kimo Heinzer"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1274000,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 11,
+          "stoppage": 0,
+          "minuteRaw": "11'",
+          "label": "Tor Muotathal",
+          "detail": "2:0Torschütze Marco Betschart",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marco Betschart"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1274000,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 27,
+          "stoppage": 0,
+          "minuteRaw": "27'",
+          "label": "Tor Muotathal",
+          "detail": "3:0Torschütze Marco Betschart",
+          "runningScore": {
+            "home": 3,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marco Betschart"
+        },
+        {
+          "eventId": 3,
+          "roleId": 978709,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 41,
+          "stoppage": 0,
+          "minuteRaw": "41'",
+          "label": "Verwarnung Andrin Thalmann (Ibach)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1056034,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 44,
+          "stoppage": 0,
+          "minuteRaw": "44'",
+          "label": "Tor Ibach",
+          "detail": "3:1Torschütze Ramon Schuler",
+          "runningScore": {
+            "home": 3,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ramon Schuler"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1056037,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 56,
+          "stoppage": 0,
+          "minuteRaw": "56'",
+          "label": "Tor Ibach",
+          "detail": "3:2Torschütze Andrin Schuler",
+          "runningScore": {
+            "home": 3,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Andrin Schuler"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1324996,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 69,
+          "stoppage": 0,
+          "minuteRaw": "69'",
+          "label": "Verwarnung Kimo Heinzer (Muotathal)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 786335,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 83,
+          "stoppage": 0,
+          "minuteRaw": "83'",
+          "label": "Tor Ibach",
+          "detail": "3:3Torschütze Yannik Siegenthaler",
+          "runningScore": {
+            "home": 3,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Yannik Siegenthaler"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Muotathal",
+          "starters": [
+            {
+              "personId": 1039215,
+              "roleId": 1195034,
+              "number": 1,
+              "name": "Aron Imhof",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1142066,
+              "roleId": 1322348,
+              "number": 2,
+              "name": "Mauro Heinzer",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1039208,
+              "roleId": 1195027,
+              "number": 18,
+              "name": "Stefan Steiner",
+              "captain": false,
+              "position": "Verteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1215796,
+              "roleId": 1416387,
+              "number": 4,
+              "name": "Claudio Föhn",
+              "captain": false,
+              "position": "Verteidigung mitte",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1142065,
+              "roleId": 1322347,
+              "number": 7,
+              "name": "Nick Suter",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 712932,
+              "roleId": 786343,
+              "number": 15,
+              "name": "Christian Schaub",
+              "captain": true,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1144169,
+              "roleId": 1324996,
+              "number": 3,
+              "name": "Kimo Heinzer",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "69'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "4'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1142063,
+              "roleId": 1322345,
+              "number": 16,
+              "name": "Pascal Steiner",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1142062,
+              "roleId": 1322344,
+              "number": 8,
+              "name": "Oliver Steiner",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1202189,
+              "roleId": 1399124,
+              "number": 11,
+              "name": "Julian Zehnder",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1103269,
+              "roleId": 1274000,
+              "number": 10,
+              "name": "Marco Betschart",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "27'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "11'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1097517,
+              "roleId": 1266946,
+              "number": 5,
+              "name": "Silas Maissen",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1214893,
+              "roleId": 1415223,
+              "number": 14,
+              "name": "Elias Suter",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1279228,
+              "roleId": 1502387,
+              "number": 13,
+              "name": "Paul Betschart",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1144171,
+              "roleId": 1325000,
+              "number": 17,
+              "name": "Kilian Betschart",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1285525,
+              "roleId": 1510336,
+              "number": 9,
+              "name": "Lieni Bösch",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 712932,
+              "name": "Christian Schaub"
+            },
+            {
+              "personId": 746317,
+              "name": "Thomas Betschart"
+            },
+            {
+              "personId": 731750,
+              "name": "Matthias Gwerder"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Kai Suter"
+            },
+            {
+              "name": "Remo Betschart"
+            },
+            {
+              "name": "Simon Betschart"
+            },
+            {
+              "name": "Gianluca Favata"
+            },
+            {
+              "name": "Morris Schmidig"
+            },
+            {
+              "name": "Luca Ulrich"
+            },
+            {
+              "name": "Marco Schelbert"
+            },
+            {
+              "name": "Reto Betschart"
+            },
+            {
+              "name": "Thomas Betschart"
+            },
+            {
+              "name": "Kevin Bürgler"
+            },
+            {
+              "name": "Mike Suter"
+            },
+            {
+              "name": "Simon Schelbert"
+            },
+            {
+              "name": "Matthias Gwerder"
+            },
+            {
+              "name": "Ivo Föhn"
+            },
+            {
+              "name": "Ruben Gwerder"
+            },
+            {
+              "name": "Arbin Arslani"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Ibach IV",
+          "starters": [
+            {
+              "personId": 161703,
+              "roleId": 161703,
+              "number": 1,
+              "name": "René Thalmann",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1026492,
+              "roleId": 1178416,
+              "number": 5,
+              "name": "Enrico Heinzer",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1076152,
+              "roleId": 1241226,
+              "number": 2,
+              "name": "Patrick von Euw",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 865026,
+              "roleId": 978709,
+              "number": 3,
+              "name": "Andrin Thalmann",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "41'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1099419,
+              "roleId": 1269158,
+              "number": 4,
+              "name": "Hannes Kündig",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 958113,
+              "roleId": 1096175,
+              "number": 6,
+              "name": "Patrick Steiner",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 943218,
+              "roleId": 1076576,
+              "number": 8,
+              "name": "Claudio von Euw",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 862252,
+              "roleId": 975010,
+              "number": 14,
+              "name": "Michel Jäggi",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 926608,
+              "roleId": 1056034,
+              "number": 9,
+              "name": "Ramon Schuler",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "44'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 870210,
+              "roleId": 985060,
+              "number": 11,
+              "name": "Dario Arioli",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1112475,
+              "roleId": 1285051,
+              "number": 10,
+              "name": "Valentin Kälin",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 892314,
+              "roleId": 1012977,
+              "number": 15,
+              "name": "Marco Büeler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 785252,
+              "roleId": 879014,
+              "number": 13,
+              "name": "Marco Anhorn",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 117673,
+              "roleId": 117675,
+              "number": 20,
+              "name": "Simon Schelbert",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 712925,
+              "roleId": 786335,
+              "number": 7,
+              "name": "Yannik Siegenthaler",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "83'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1109615,
+              "roleId": 1281714,
+              "number": 19,
+              "name": "Niklas Wiget",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 926609,
+              "roleId": 1056037,
+              "number": 16,
+              "name": "Andrin Schuler",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "56'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 785252,
+              "name": "Marco Anhorn"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Lian Stump"
+            },
+            {
+              "name": "Livio Gwerder"
+            },
+            {
+              "name": "Lieny Nideröst"
+            },
+            {
+              "name": "Christoph Suter"
+            },
+            {
+              "name": "Fabian Trummer"
+            },
+            {
+              "name": "Philipp Steiner"
+            },
+            {
+              "name": "Indigo Tobias Bruhin"
+            },
+            {
+              "name": "Manuel Ehrler"
+            }
+          ]
         }
       }
     },

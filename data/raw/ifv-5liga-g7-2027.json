@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70474&a=mrr",
-  "collectedAt": "2026-08-31T23:42:25.268Z",
+  "collectedAt": "2026-09-07T07:09:59.319Z",
   "matches": [
     {
       "telegramId": 4329008,
@@ -150,9 +150,9 @@
       "away": "FC Meggen II",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "played": true,
       "note": null,
       "date": "2026-09-01",
       "section": "5. Liga - Gruppe 7"
@@ -165,9 +165,9 @@
       "away": "FC Sins b",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 1,
+      "awayGoals": 7,
+      "played": true,
       "note": null,
       "date": "2026-09-02",
       "section": "5. Liga - Gruppe 7"
@@ -180,9 +180,9 @@
       "away": "FC Adligenswil lll",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 1,
+      "awayGoals": 3,
+      "played": true,
       "note": null,
       "date": "2026-09-05",
       "section": "5. Liga - Gruppe 7"
@@ -990,290 +990,18 @@
     },
     {
       "rank": 2,
-      "team": "FC Hünenberg III",
-      "withdrawn": false,
-      "clubPageId": 614975,
-      "played": 3,
-      "wins": 1,
-      "draws": 2,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 4,
-      "goalsAgainst": 1,
-      "goalDiff": 3,
-      "points": 3,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 48678,
-          "label": "4. Liga I",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 50307,
-          "label": "4. Liga II",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 78569,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 48869,
-          "label": "Frauen 4. Liga | SG Zugerland Frauen",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 57664,
-          "label": "Junioren B 3. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 48893,
-          "label": "Junioren C 2. Stärkeklasse a",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 51761,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 48905,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 48916,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 49429,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 50568,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 51649,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 50589,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 48920,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 614975
-        },
-        {
-          "teamId": 61824,
-          "label": "Junioren G a",
-          "orgId": 7,
-          "clubPageId": 614975
-        }
-      ]
-    },
-    {
-      "rank": 3,
-      "team": "FC Sins b",
-      "withdrawn": false,
-      "clubPageId": 378,
-      "played": 3,
-      "wins": 1,
-      "draws": 2,
-      "losses": 0,
-      "bonus": "(0)",
-      "goalsFor": 3,
-      "goalsAgainst": 1,
-      "goalDiff": 2,
-      "points": 3,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31298,
-          "label": "3. Liga I",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 31303,
-          "label": "Youth League B | /Dietwil a",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 31304,
-          "label": "Youth League C | /Dietwil a",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 31300,
-          "label": "4. Liga a",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 31299,
-          "label": "5. Liga b",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 51599,
-          "label": "Junioren B 3. Stärkeklasse | /Dietwil b",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 31301,
-          "label": "Senioren 30+ Meister | /Dietwil",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 31306,
-          "label": "Junioren D-9 | /Dietwil a",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 46974,
-          "label": "Junioren D-9 | /Dietwil b",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 56797,
-          "label": "Junioren D-9 | /Dietwil c",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 77355,
-          "label": "Junioren D-7 a",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 77356,
-          "label": "Junioren D-7 b",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 77357,
-          "label": "Junioren D-7 c",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 79197,
-          "label": "Juniorinnen FF-14 (7v7) | /Dietwil",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 76690,
-          "label": "Juniorinnen E / FF-11 | /Dietwil",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 31309,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 31310,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 31311,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 42807,
-          "label": "Junioren F a1",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 77516,
-          "label": "Junioren F a2",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 50892,
-          "label": "Junioren F b1",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 59586,
-          "label": "Junioren F b2",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 46557,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 378
-        },
-        {
-          "teamId": 74041,
-          "label": "Junioren G",
-          "orgId": 7,
-          "clubPageId": 378
-        }
-      ]
-    },
-    {
-      "rank": 4,
       "team": "FC Adligenswil lll",
       "withdrawn": false,
       "clubPageId": 346,
-      "played": 3,
-      "wins": 1,
+      "played": 4,
+      "wins": 2,
       "draws": 2,
       "losses": 0,
       "bonus": "(0)",
-      "goalsFor": 2,
-      "goalsAgainst": 0,
-      "goalDiff": 2,
-      "points": 3,
+      "goalsFor": 5,
+      "goalsAgainst": 1,
+      "goalDiff": 4,
+      "points": 6,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -1430,213 +1158,182 @@
       ]
     },
     {
-      "rank": 5,
-      "team": "FC Luzern I",
+      "rank": 3,
+      "team": "FC Sins b",
       "withdrawn": false,
-      "clubPageId": 363,
-      "played": 3,
-      "wins": 0,
+      "clubPageId": 378,
+      "played": 4,
+      "wins": 2,
       "draws": 2,
-      "losses": 1,
-      "bonus": "(0)",
-      "goalsFor": 2,
-      "goalsAgainst": 3,
-      "goalDiff": -1,
-      "points": 0,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 57644,
-          "label": "5. Liga I",
-          "orgId": 7,
-          "clubPageId": 363
-        },
-        {
-          "teamId": 31105,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 363
-        },
-        {
-          "teamId": 66382,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 363
-        },
-        {
-          "teamId": 31110,
-          "label": "Senioren 40+ Promotion | / Inter Altstadt",
-          "orgId": 7,
-          "clubPageId": 363
-        }
-      ]
-    },
-    {
-      "rank": 6,
-      "team": "SK Root II",
-      "withdrawn": false,
-      "clubPageId": 372,
-      "played": 3,
-      "wins": 0,
-      "draws": 2,
-      "losses": 1,
-      "bonus": "(0)",
-      "goalsFor": 0,
+      "losses": 0,
+      "bonus": "(1)",
+      "goalsFor": 10,
       "goalsAgainst": 2,
-      "goalDiff": -2,
-      "points": 0,
+      "goalDiff": 8,
+      "points": 6,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
         {
-          "teamId": 31229,
+          "teamId": 31298,
           "label": "3. Liga I",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 60469,
-          "label": "5. Liga II",
+          "teamId": 31303,
+          "label": "Youth League B | /Dietwil a",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 76223,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse | SG Root/Adligenswil",
+          "teamId": 31304,
+          "label": "Youth League C | /Dietwil a",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 47198,
-          "label": "Junioren C 3. Stärkeklasse",
+          "teamId": 31300,
+          "label": "4. Liga a",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 41431,
-          "label": "Senioren 30+ Meister",
+          "teamId": 31299,
+          "label": "5. Liga b",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 31233,
-          "label": "Junioren D-9 | D-Rot",
+          "teamId": 51599,
+          "label": "Junioren B 3. Stärkeklasse | /Dietwil b",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 76222,
-          "label": "Junioren D-9 | D-Schwarz",
+          "teamId": 31301,
+          "label": "Senioren 30+ Meister | /Dietwil",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 76224,
-          "label": "Juniorinnen FF-14 (9v9) | SG Root/Ebikon",
+          "teamId": 31306,
+          "label": "Junioren D-9 | /Dietwil a",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 78479,
-          "label": "Juniorinnen E / FF-11 | SG Root/Ebikon Team Grün",
+          "teamId": 46974,
+          "label": "Junioren D-9 | /Dietwil b",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 76225,
-          "label": "Juniorinnen E / FF-11 | SG Root/Ebikon Team Rot",
+          "teamId": 56797,
+          "label": "Junioren D-9 | /Dietwil c",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 31235,
-          "label": "Junioren E | E-Gelb",
+          "teamId": 77355,
+          "label": "Junioren D-7 a",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 53540,
-          "label": "Junioren E | E-Rot",
+          "teamId": 77356,
+          "label": "Junioren D-7 b",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 31236,
-          "label": "Junioren E | E-Schwarz",
+          "teamId": 77357,
+          "label": "Junioren D-7 c",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 31238,
-          "label": "Junioren F | F-Gelb",
+          "teamId": 79197,
+          "label": "Juniorinnen FF-14 (7v7) | /Dietwil",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 71775,
-          "label": "Junioren F | F-Orange",
+          "teamId": 76690,
+          "label": "Juniorinnen E / FF-11 | /Dietwil",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 49431,
-          "label": "Junioren F | F-Rot",
+          "teamId": 31309,
+          "label": "Junioren E a",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 49432,
-          "label": "Junioren F | F-Schwarz",
+          "teamId": 31310,
+          "label": "Junioren E b",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 61098,
-          "label": "Junioren F | F-Weiss",
+          "teamId": 31311,
+          "label": "Junioren E c",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 70095,
-          "label": "Junioren G | G-Gelb",
+          "teamId": 42807,
+          "label": "Junioren F a1",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 67463,
-          "label": "Junioren G | G-Rot",
+          "teamId": 77516,
+          "label": "Junioren F a2",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 67464,
-          "label": "Junioren G | G-Schwarz",
+          "teamId": 50892,
+          "label": "Junioren F b1",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
         },
         {
-          "teamId": 45331,
-          "label": "Team 97",
+          "teamId": 59586,
+          "label": "Junioren F b2",
           "orgId": 7,
-          "clubPageId": 372
+          "clubPageId": 378
+        },
+        {
+          "teamId": 46557,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 378
+        },
+        {
+          "teamId": 74041,
+          "label": "Junioren G",
+          "orgId": 7,
+          "clubPageId": 378
         }
       ]
     },
     {
-      "rank": 7,
+      "rank": 4,
       "team": "FC Meggen II",
       "withdrawn": false,
       "clubPageId": 368,
-      "played": 3,
-      "wins": 0,
+      "played": 4,
+      "wins": 1,
       "draws": 2,
       "losses": 1,
-      "bonus": "(0)",
-      "goalsFor": 1,
+      "bonus": "(3)",
+      "goalsFor": 3,
       "goalsAgainst": 4,
-      "goalDiff": -3,
-      "points": 0,
+      "goalDiff": -1,
+      "points": 3,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -1811,6 +1508,309 @@
       ]
     },
     {
+      "rank": 5,
+      "team": "FC Hünenberg III",
+      "withdrawn": false,
+      "clubPageId": 614975,
+      "played": 5,
+      "wins": 1,
+      "draws": 2,
+      "losses": 2,
+      "bonus": "(4)",
+      "goalsFor": 6,
+      "goalsAgainst": 11,
+      "goalDiff": -5,
+      "points": 3,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 48678,
+          "label": "4. Liga I",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 50307,
+          "label": "4. Liga II",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 78569,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 48869,
+          "label": "Frauen 4. Liga | SG Zugerland Frauen",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 57664,
+          "label": "Junioren B 3. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 48893,
+          "label": "Junioren C 2. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 51761,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 48905,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 48916,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 49429,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 50568,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 51649,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 50589,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 48920,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 61824,
+          "label": "Junioren G a",
+          "orgId": 7,
+          "clubPageId": 614975
+        }
+      ]
+    },
+    {
+      "rank": 6,
+      "team": "FC Luzern I",
+      "withdrawn": false,
+      "clubPageId": 363,
+      "played": 3,
+      "wins": 0,
+      "draws": 2,
+      "losses": 1,
+      "bonus": "(2)",
+      "goalsFor": 2,
+      "goalsAgainst": 3,
+      "goalDiff": -1,
+      "points": 0,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 57644,
+          "label": "5. Liga I",
+          "orgId": 7,
+          "clubPageId": 363
+        },
+        {
+          "teamId": 31105,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 363
+        },
+        {
+          "teamId": 66382,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 363
+        },
+        {
+          "teamId": 31110,
+          "label": "Senioren 40+ Promotion | / Inter Altstadt",
+          "orgId": 7,
+          "clubPageId": 363
+        }
+      ]
+    },
+    {
+      "rank": 7,
+      "team": "SK Root II",
+      "withdrawn": false,
+      "clubPageId": 372,
+      "played": 4,
+      "wins": 0,
+      "draws": 2,
+      "losses": 2,
+      "bonus": "(1)",
+      "goalsFor": 0,
+      "goalsAgainst": 4,
+      "goalDiff": -4,
+      "points": 0,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31229,
+          "label": "3. Liga I",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 60469,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 76223,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse | SG Root/Adligenswil",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 47198,
+          "label": "Junioren C 3. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 41431,
+          "label": "Senioren 30+ Meister",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 31233,
+          "label": "Junioren D-9 | D-Rot",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 76222,
+          "label": "Junioren D-9 | D-Schwarz",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 76224,
+          "label": "Juniorinnen FF-14 (9v9) | SG Root/Ebikon",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 78479,
+          "label": "Juniorinnen E / FF-11 | SG Root/Ebikon Team Grün",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 76225,
+          "label": "Juniorinnen E / FF-11 | SG Root/Ebikon Team Rot",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 31235,
+          "label": "Junioren E | E-Gelb",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 53540,
+          "label": "Junioren E | E-Rot",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 31236,
+          "label": "Junioren E | E-Schwarz",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 31238,
+          "label": "Junioren F | F-Gelb",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 71775,
+          "label": "Junioren F | F-Orange",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 49431,
+          "label": "Junioren F | F-Rot",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 49432,
+          "label": "Junioren F | F-Schwarz",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 61098,
+          "label": "Junioren F | F-Weiss",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 70095,
+          "label": "Junioren G | G-Gelb",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 67463,
+          "label": "Junioren G | G-Rot",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 67464,
+          "label": "Junioren G | G-Schwarz",
+          "orgId": 7,
+          "clubPageId": 372
+        },
+        {
+          "teamId": 45331,
+          "label": "Team 97",
+          "orgId": 7,
+          "clubPageId": 372
+        }
+      ]
+    },
+    {
       "rank": 8,
       "team": "FC Baar III",
       "withdrawn": false,
@@ -1819,7 +1819,7 @@
       "wins": 0,
       "draws": 2,
       "losses": 2,
-      "bonus": "(0)",
+      "bonus": "(1)",
       "goalsFor": 1,
       "goalsAgainst": 11,
       "goalDiff": -10,
@@ -2272,9 +2272,19 @@
   "rankingNote": null,
   "officialScorers": [
     {
+      "goals": 6,
+      "name": "Troxler Dario",
+      "club": "FC Sins"
+    },
+    {
       "goals": 3,
       "name": "Zurkirch Marco",
       "club": "FC Dietwil"
+    },
+    {
+      "goals": 2,
+      "name": "Ali Hussein Zakariya",
+      "club": "FC Hünenberg"
     },
     {
       "goals": 2,
@@ -2283,18 +2293,13 @@
     },
     {
       "goals": 2,
-      "name": "Rohmann Jonas",
-      "club": "FC Dietwil"
-    },
-    {
-      "goals": 2,
-      "name": "Troxler Dario",
+      "name": "Inglin Dario",
       "club": "FC Sins"
     },
     {
-      "goals": 1,
-      "name": "Ali Hussein Zakariya",
-      "club": "FC Hünenberg"
+      "goals": 2,
+      "name": "Rohmann Jonas",
+      "club": "FC Dietwil"
     },
     {
       "goals": 1,
@@ -2308,6 +2313,11 @@
     },
     {
       "goals": 1,
+      "name": "Arnold Dominik",
+      "club": "FC Adligenswil"
+    },
+    {
+      "goals": 1,
       "name": "Dione Abdoulaye",
       "club": "FC Luzern"
     },
@@ -2318,8 +2328,18 @@
     },
     {
       "goals": 1,
+      "name": "Fuchs Marco",
+      "club": "FC Sins"
+    },
+    {
+      "goals": 1,
       "name": "Hofstetter Lukas",
       "club": "FC Dietwil"
+    },
+    {
+      "goals": 1,
+      "name": "Huber Robin",
+      "club": "FC Adligenswil"
     },
     {
       "goals": 1,
@@ -2333,6 +2353,11 @@
     },
     {
       "goals": 1,
+      "name": "Lottenbach Lucien",
+      "club": "FC Adligenswil"
+    },
+    {
+      "goals": 1,
       "name": "Martins Rodrigues Christian",
       "club": "FC Baar"
     },
@@ -2340,6 +2365,11 @@
       "goals": 1,
       "name": "Micaletto Giuseppe",
       "club": "FC Hünenberg"
+    },
+    {
+      "goals": 1,
+      "name": "Micic David",
+      "club": "FC Meggen"
     },
     {
       "goals": 1,
@@ -2358,6 +2388,11 @@
     },
     {
       "goals": 1,
+      "name": "Stocker Fabian",
+      "club": "FC Hünenberg"
+    },
+    {
+      "goals": 1,
       "name": "Tondello Nico",
       "club": "FC Luzern"
     },
@@ -2365,6 +2400,11 @@
       "goals": 1,
       "name": "Viol Destan",
       "club": "FC Hünenberg"
+    },
+    {
+      "goals": 1,
+      "name": "Weibel Julian",
+      "club": "FC Meggen"
     }
   ],
   "dossiers": [
@@ -2584,7 +2624,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4374832,
           "matchNo": 512494,
           "status": null,
           "date": "2026-09-01",
@@ -2603,9 +2643,9 @@
             "clubPageId": 347,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "played": true
         },
         {
           "telegramId": null,
@@ -2922,252 +2962,240 @@
       ]
     },
     {
-      "team": "FC Hünenberg III",
-      "clubPageId": 614975,
+      "team": "FC Adligenswil lll",
+      "clubPageId": 346,
       "orgId": 7,
-      "teamId": 78569,
-      "teamLabel": "5. Liga III",
-      "clubNumber": 2652,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2652.gif",
+      "teamId": 55485,
+      "teamLabel": "5. Liga lll",
+      "clubNumber": 2501,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2501.gif",
       "clubTeams": [
         {
-          "teamId": 48678,
+          "teamId": 30830,
+          "label": "Youth League C | SV Adligenswil/Meggen a",
+          "orgId": 7,
+          "clubPageId": 346
+        },
+        {
+          "teamId": 30823,
           "label": "4. Liga I",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 50307,
-          "label": "4. Liga II",
+          "teamId": 46975,
+          "label": "4. Liga ll",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 78569,
-          "label": "5. Liga III",
+          "teamId": 76582,
+          "label": "Frauen 3. Liga | SG Root/Adligenswil",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 48869,
-          "label": "Frauen 4. Liga | SG Zugerland Frauen",
+          "teamId": 55485,
+          "label": "5. Liga lll",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 57664,
-          "label": "Junioren B 3. Stärkeklasse a",
+          "teamId": 30831,
+          "label": "Junioren C 2. Stärkeklasse | SV Adligenswil/Meggen b",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 48893,
-          "label": "Junioren C 2. Stärkeklasse a",
+          "teamId": 68206,
+          "label": "Junioren C 2. Stärkeklasse | SV Adligenswil/Meggen c",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 51761,
-          "label": "Junioren D-9 a",
+          "teamId": 56553,
+          "label": "Senioren 40+ Promotion",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 48905,
-          "label": "Junioren D-9 b",
+          "teamId": 30826,
+          "label": "Senioren 50+ II",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 48916,
-          "label": "Junioren E a",
+          "teamId": 75518,
+          "label": "Junioren D-9 | gelb",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 49429,
-          "label": "Junioren E b",
+          "teamId": 75519,
+          "label": "Junioren D-9 | schwarz",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 50568,
-          "label": "Junioren E c",
+          "teamId": 75521,
+          "label": "Junioren D-7 | gelb",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 51649,
-          "label": "Junioren F a",
+          "teamId": 78621,
+          "label": "Junioren D-7 | schwarz",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 50589,
-          "label": "Junioren F b",
+          "teamId": 79190,
+          "label": "Juniorinnen FF-14 (7v7) | SV Adligenswil/Meggen",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 48920,
-          "label": "Junioren F c",
+          "teamId": 30837,
+          "label": "Junioren E | gelb",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
         },
         {
-          "teamId": 61824,
+          "teamId": 30838,
+          "label": "Junioren E | schwarz",
+          "orgId": 7,
+          "clubPageId": 346
+        },
+        {
+          "teamId": 54934,
+          "label": "Junioren E | weiss",
+          "orgId": 7,
+          "clubPageId": 346
+        },
+        {
+          "teamId": 43487,
+          "label": "Junioren F | gelb",
+          "orgId": 7,
+          "clubPageId": 346
+        },
+        {
+          "teamId": 71239,
+          "label": "Junioren F | schwarz l",
+          "orgId": 7,
+          "clubPageId": 346
+        },
+        {
+          "teamId": 46976,
+          "label": "Junioren F | schwarz ll",
+          "orgId": 7,
+          "clubPageId": 346
+        },
+        {
+          "teamId": 73622,
+          "label": "Junioren F | weiss l",
+          "orgId": 7,
+          "clubPageId": 346
+        },
+        {
+          "teamId": 57156,
+          "label": "Junioren F | weiss ll",
+          "orgId": 7,
+          "clubPageId": 346
+        },
+        {
+          "teamId": 61836,
           "label": "Junioren G a",
           "orgId": 7,
-          "clubPageId": 614975
+          "clubPageId": 346
+        },
+        {
+          "teamId": 61837,
+          "label": "Junioren G b",
+          "orgId": 7,
+          "clubPageId": 346
+        },
+        {
+          "teamId": 62016,
+          "label": "Junioren G c",
+          "orgId": 7,
+          "clubPageId": 346
         }
       ],
       "matches": [
         {
-          "telegramId": 4381408,
-          "matchNo": 705693,
+          "telegramId": 4336341,
+          "matchNo": 703861,
           "status": null,
-          "date": "2026-08-04",
+          "date": "2026-08-13",
           "time": "20:00",
           "home": {
-            "name": "SC Steinhausen IV",
-            "tier": 4,
+            "name": "FC Eschenbach III",
+            "tier": 5,
             "own": false,
-            "clubPageId": 401,
+            "clubPageId": 352,
             "orgId": 7
           },
           "away": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": 5,
             "own": true,
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": 4,
+          "homeGoals": 10,
           "awayGoals": 1,
           "played": true
         },
         {
-          "telegramId": null,
-          "matchNo": 707261,
-          "status": "Spiel findet nicht statt (keine Neuansetzung)",
-          "date": "2026-08-09",
-          "time": "14:00",
+          "telegramId": 4374823,
+          "matchNo": 512485,
+          "status": null,
+          "date": "2026-08-26",
+          "time": "20:15",
           "home": {
-            "name": "Zug 94 III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 397,
-            "orgId": 3
-          },
-          "away": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": 5,
             "own": true,
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": 4345056,
-          "matchNo": 704413,
-          "status": null,
-          "date": "2026-08-14",
-          "time": "20:00",
-          "home": {
-            "name": "Blau Weiss Zug (Sen.30+/R)",
-            "tier": null,
+          "away": {
+            "name": "FC Luzern II",
+            "tier": 5,
             "own": false,
-            "clubPageId": 1141255,
+            "clubPageId": 363,
             "orgId": 7
           },
-          "away": {
-            "name": "FC Hünenberg III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 2,
-          "awayGoals": 5,
-          "played": true
-        },
-        {
-          "telegramId": 4374836,
-          "matchNo": 512498,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:00",
-          "home": {
-            "name": "FC Zell",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 384,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Hünenberg III",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 4,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4329012,
-          "matchNo": 118059,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "20:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Hünenberg III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 1,
+          "homeGoals": 6,
           "awayGoals": 4,
           "played": true
         },
         {
-          "telegramId": null,
-          "matchNo": 118054,
+          "telegramId": 4329013,
+          "matchNo": 118060,
           "status": null,
-          "date": "2026-09-02",
-          "time": "20:00",
+          "date": "2026-08-28",
+          "time": "20:15",
           "home": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
           },
           "away": {
-            "name": "FC Sins b",
+            "name": "SK Root II",
             "tier": null,
             "own": false,
-            "clubPageId": 378,
+            "clubPageId": 372,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 2,
+          "awayGoals": 0,
+          "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4329014,
           "matchNo": 118061,
           "status": null,
           "date": "2026-09-05",
@@ -3175,53 +3203,29 @@
           "home": {
             "name": "FC Hünenberg III",
             "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
           },
           "away": {
             "name": "FC Adligenswil lll",
             "tier": null,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118068,
-          "status": null,
-          "date": "2026-09-12",
-          "time": "18:00",
-          "home": {
-            "name": "SK Root II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Hünenberg III",
-            "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "played": true
         },
         {
           "telegramId": null,
-          "matchNo": 118076,
+          "matchNo": 118067,
           "status": null,
-          "date": "2026-10-04",
+          "date": "2026-09-13",
           "time": "14:00",
           "home": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -3240,10 +3244,10 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118077,
+          "matchNo": 118070,
           "status": "Nullwertung",
-          "date": "2026-10-11",
-          "time": "17:00",
+          "date": "2026-09-26",
+          "time": "18:00",
           "home": {
             "name": "FC Emmenbrücke IV",
             "tier": null,
@@ -3252,7 +3256,7 @@
             "orgId": 7
           },
           "away": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -3264,12 +3268,12 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118083,
+          "matchNo": 118074,
           "status": null,
-          "date": "2026-10-17",
-          "time": "20:15",
+          "date": "2026-10-04",
+          "time": "14:00",
           "home": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -3288,9 +3292,9 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118086,
+          "matchNo": 118079,
           "status": null,
-          "date": "2026-10-24",
+          "date": "2026-10-10",
           "time": "18:00",
           "home": {
             "name": "FC Dietwil",
@@ -3300,7 +3304,7 @@
             "orgId": 7
           },
           "away": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -3312,19 +3316,43 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118090,
+          "matchNo": 118081,
           "status": null,
-          "date": "2027-04-10",
-          "time": null,
+          "date": "2026-10-17",
+          "time": "17:00",
           "home": {
+            "name": "FC Adligenswil lll",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
             "name": "FC Sins b",
             "tier": null,
             "own": false,
             "clubPageId": 378,
             "orgId": 7
           },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118088,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "20:00",
+          "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
           "away": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -3336,23 +3364,23 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118095,
+          "matchNo": 118096,
           "status": null,
-          "date": "2027-04-18",
-          "time": "20:00",
+          "date": "2027-04-17",
+          "time": null,
           "home": {
-            "name": "FC Hünenberg III",
+            "name": "SK Root II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 372,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -3367,16 +3395,16 @@
           "home": {
             "name": "FC Adligenswil lll",
             "tier": null,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "away": {
             "name": "FC Hünenberg III",
             "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -3384,33 +3412,9 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118104,
+          "matchNo": 118103,
           "status": null,
           "date": "2027-05-02",
-          "time": "20:00",
-          "home": {
-            "name": "FC Hünenberg III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SK Root II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118112,
-          "status": null,
-          "date": "2027-05-23",
           "time": null,
           "home": {
             "name": "FC Baar III",
@@ -3420,7 +3424,7 @@
             "orgId": 7
           },
           "away": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -3432,12 +3436,12 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118113,
+          "matchNo": 118106,
           "status": "Nullwertung",
-          "date": "2027-05-30",
-          "time": "20:00",
+          "date": "2027-05-08",
+          "time": null,
           "home": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -3456,9 +3460,9 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118119,
+          "matchNo": 118110,
           "status": null,
-          "date": "2027-06-05",
+          "date": "2027-05-22",
           "time": "18:00",
           "home": {
             "name": "FC Luzern I",
@@ -3468,7 +3472,7 @@
             "orgId": 7
           },
           "away": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -3480,12 +3484,12 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118122,
+          "matchNo": 118115,
           "status": null,
-          "date": "2027-06-13",
-          "time": "20:00",
+          "date": "2027-05-29",
+          "time": null,
           "home": {
-            "name": "FC Hünenberg III",
+            "name": "FC Adligenswil lll",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -3496,6 +3500,54 @@
             "tier": null,
             "own": false,
             "clubPageId": 400,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118117,
+          "status": null,
+          "date": "2027-06-05",
+          "time": null,
+          "home": {
+            "name": "FC Sins b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Adligenswil lll",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118124,
+          "status": null,
+          "date": "2027-06-12",
+          "time": null,
+          "home": {
+            "name": "FC Adligenswil lll",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
             "orgId": 7
           },
           "homeGoals": null,
@@ -3804,7 +3856,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4329007,
           "matchNo": 118054,
           "status": null,
           "date": "2026-09-02",
@@ -3823,9 +3875,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 7,
+          "played": true
         },
         {
           "telegramId": null,
@@ -4166,305 +4218,323 @@
       ]
     },
     {
-      "team": "FC Adligenswil lll",
-      "clubPageId": 346,
+      "team": "FC Meggen II",
+      "clubPageId": 368,
       "orgId": 7,
-      "teamId": 55485,
-      "teamLabel": "5. Liga lll",
-      "clubNumber": 2501,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2501.gif",
+      "teamId": 57643,
+      "teamLabel": "5. Liga II",
+      "clubNumber": 2528,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2528.gif",
       "clubTeams": [
         {
-          "teamId": 30830,
-          "label": "Youth League C | SV Adligenswil/Meggen a",
+          "teamId": 51406,
+          "label": "Youth League B | SV Meggen/Adligenswil a",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 30823,
+          "teamId": 31178,
           "label": "4. Liga I",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 46975,
-          "label": "4. Liga ll",
+          "teamId": 57643,
+          "label": "5. Liga II",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 76582,
-          "label": "Frauen 3. Liga | SG Root/Adligenswil",
+          "teamId": 31180,
+          "label": "5. Liga III",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 55485,
-          "label": "5. Liga lll",
+          "teamId": 78603,
+          "label": "Junioren B 3. Stärkeklasse | SV Meggen/Adligenswil b",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 30831,
-          "label": "Junioren C 2. Stärkeklasse | SV Adligenswil/Meggen b",
+          "teamId": 76743,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse | SV Meggen/Adligenswil",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 68206,
-          "label": "Junioren C 2. Stärkeklasse | SV Adligenswil/Meggen c",
+          "teamId": 31181,
+          "label": "Senioren 30+ Regional",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 56553,
-          "label": "Senioren 40+ Promotion",
+          "teamId": 31186,
+          "label": "Junioren D-9 | Meggenhorn",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 30826,
-          "label": "Senioren 50+ II",
+          "teamId": 73561,
+          "label": "Junioren D-9 | Schloss",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 75518,
-          "label": "Junioren D-9 | gelb",
+          "teamId": 46203,
+          "label": "Junioren D-9 See",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 75519,
-          "label": "Junioren D-9 | schwarz",
+          "teamId": 65230,
+          "label": "Junioren D-9 | Tschädigen",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 75521,
-          "label": "Junioren D-7 | gelb",
+          "teamId": 76740,
+          "label": "Junioren D-7 | Schloss",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 78621,
-          "label": "Junioren D-7 | schwarz",
+          "teamId": 76739,
+          "label": "Junioren D-7 | Tschädigen",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 79190,
-          "label": "Juniorinnen FF-14 (7v7) | SV Adligenswil/Meggen",
+          "teamId": 76742,
+          "label": "Juniorinnen E / FF-11 | SV Meggen/Adligenswil",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 30837,
-          "label": "Junioren E | gelb",
+          "teamId": 31189,
+          "label": "Junioren E | Meggenhorn blau",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 30838,
-          "label": "Junioren E | schwarz",
+          "teamId": 71629,
+          "label": "Junioren E | Meggenhorn rot",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 54934,
-          "label": "Junioren E | weiss",
+          "teamId": 42224,
+          "label": "Junioren E | See blau",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 43487,
-          "label": "Junioren F | gelb",
+          "teamId": 42222,
+          "label": "Junioren E | See rot",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 71239,
-          "label": "Junioren F | schwarz l",
+          "teamId": 31188,
+          "label": "Junioren E | Tschädigen blau",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 46976,
-          "label": "Junioren F | schwarz ll",
+          "teamId": 61541,
+          "label": "Junioren E | Tschädigen rot",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 73622,
-          "label": "Junioren F | weiss l",
+          "teamId": 47192,
+          "label": "Junioren F | Meggenhorn blau",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 57156,
-          "label": "Junioren F | weiss ll",
+          "teamId": 47780,
+          "label": "Junioren F | Meggenhorn rot",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 61836,
+          "teamId": 60547,
+          "label": "Junioren F | See blau",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 60546,
+          "label": "Junioren F | See rot",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 31191,
+          "label": "Junioren F | See schwarz",
+          "orgId": 7,
+          "clubPageId": 368
+        },
+        {
+          "teamId": 62766,
           "label": "Junioren G a",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 61837,
+          "teamId": 64772,
           "label": "Junioren G b",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         },
         {
-          "teamId": 62016,
+          "teamId": 74436,
           "label": "Junioren G c",
           "orgId": 7,
-          "clubPageId": 346
+          "clubPageId": 368
         }
       ],
       "matches": [
         {
-          "telegramId": 4336341,
-          "matchNo": 703861,
-          "status": null,
-          "date": "2026-08-13",
-          "time": "20:00",
+          "telegramId": null,
+          "matchNo": 704513,
+          "status": "Spiel findet nicht statt (keine Neuansetzung)",
+          "date": "2026-08-03",
+          "time": "20:15",
           "home": {
-            "name": "FC Eschenbach III",
+            "name": "FC Malters a",
             "tier": 5,
             "own": false,
-            "clubPageId": 352,
+            "clubPageId": 367,
             "orgId": 7
           },
           "away": {
-            "name": "FC Adligenswil lll",
+            "name": "FC Meggen II",
             "tier": 5,
             "own": true,
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": 10,
-          "awayGoals": 1,
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": 4346444,
+          "matchNo": 704595,
+          "status": null,
+          "date": "2026-08-16",
+          "time": "12:30",
+          "home": {
+            "name": "FC Meggen II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Goldau III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 331,
+            "orgId": 4
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
           "played": true
         },
         {
-          "telegramId": 4374823,
-          "matchNo": 512485,
+          "telegramId": 4374830,
+          "matchNo": 512492,
           "status": null,
-          "date": "2026-08-26",
+          "date": "2026-08-25",
           "time": "20:15",
           "home": {
-            "name": "FC Adligenswil lll",
+            "name": "FC Meggen II",
             "tier": 5,
             "own": true,
             "clubPageId": null,
             "orgId": null
           },
           "away": {
-            "name": "FC Luzern II",
+            "name": "FC Escholzmatt-Marbach",
             "tier": 5,
             "own": false,
-            "clubPageId": 363,
+            "clubPageId": 351,
             "orgId": 7
           },
-          "homeGoals": 6,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": 4329013,
-          "matchNo": 118060,
-          "status": null,
-          "date": "2026-08-28",
-          "time": "20:15",
-          "home": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SK Root II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "homeGoals": 2,
+          "homeGoals": 5,
           "awayGoals": 0,
           "played": true
         },
         {
-          "telegramId": null,
-          "matchNo": 118061,
+          "telegramId": 4329012,
+          "matchNo": 118059,
           "status": null,
-          "date": "2026-09-05",
-          "time": "20:15",
+          "date": "2026-08-29",
+          "time": "20:00",
           "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
             "name": "FC Hünenberg III",
             "tier": null,
             "own": false,
             "clubPageId": 614975,
             "orgId": 7
           },
-          "away": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "played": true
         },
         {
-          "telegramId": null,
-          "matchNo": 118067,
+          "telegramId": 4329006,
+          "matchNo": 118053,
           "status": null,
-          "date": "2026-09-13",
-          "time": "14:00",
+          "date": "2026-09-01",
+          "time": "20:00",
           "home": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Baar III",
+            "name": "SK Root II",
             "tier": null,
             "own": false,
-            "clubPageId": 394,
+            "clubPageId": 372,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "played": true
         },
         {
           "telegramId": null,
-          "matchNo": 118070,
+          "matchNo": 118066,
           "status": "Nullwertung",
-          "date": "2026-09-26",
-          "time": "18:00",
+          "date": "2026-09-12",
+          "time": "20:00",
           "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
             "name": "FC Emmenbrücke IV",
             "tier": null,
             "own": false,
             "clubPageId": 350,
             "orgId": 7
-          },
-          "away": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
           },
           "homeGoals": 0,
           "awayGoals": 0,
@@ -4472,71 +4542,119 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118074,
+          "matchNo": 514429,
           "status": null,
-          "date": "2026-10-04",
-          "time": "14:00",
+          "date": "2026-09-15",
+          "time": null,
           "home": {
-            "name": "FC Adligenswil lll",
+            "name": "SC Menzingen II",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118062,
+          "status": null,
+          "date": "2026-09-19",
+          "time": "18:00",
+          "home": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 394,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen II",
             "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
           },
-          "away": {
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118071,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
             "name": "FC Luzern I",
             "tier": null,
             "own": false,
             "clubPageId": 363,
             "orgId": 7
           },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
           "homeGoals": null,
           "awayGoals": null,
           "played": false
         },
         {
           "telegramId": null,
-          "matchNo": 118079,
+          "matchNo": 118073,
           "status": null,
-          "date": "2026-10-10",
-          "time": "18:00",
+          "date": "2026-10-04",
+          "time": "13:00",
           "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
             "name": "FC Dietwil",
             "tier": null,
             "own": false,
             "clubPageId": 400,
             "orgId": 7
           },
-          "away": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
           "homeGoals": null,
           "awayGoals": null,
           "played": false
         },
         {
           "telegramId": null,
-          "matchNo": 118081,
+          "matchNo": 118080,
           "status": null,
-          "date": "2026-10-17",
-          "time": "17:00",
+          "date": "2026-10-11",
+          "time": "16:00",
           "home": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
             "name": "FC Sins b",
             "tier": null,
             "own": false,
             "clubPageId": 378,
             "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -4551,12 +4669,60 @@
           "home": {
             "name": "FC Meggen II",
             "tier": null,
-            "own": false,
-            "clubPageId": 368,
-            "orgId": 7
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "away": {
             "name": "FC Adligenswil lll",
+            "tier": null,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118089,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "20:00",
+          "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SK Root II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 372,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118095,
+          "status": null,
+          "date": "2027-04-18",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen II",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -4568,10 +4734,425 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118096,
+          "matchNo": 118098,
           "status": null,
-          "date": "2027-04-17",
+          "date": "2027-04-24",
+          "time": "20:00",
+          "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 394,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118102,
+          "status": "Nullwertung",
+          "date": "2027-05-02",
           "time": null,
+          "home": {
+            "name": "FC Emmenbrücke IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 350,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118107,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "20:00",
+          "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Luzern I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 363,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118109,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 400,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118116,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "20:00",
+          "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sins b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118124,
+          "status": null,
+          "date": "2027-06-12",
+          "time": null,
+          "home": {
+            "name": "FC Adligenswil lll",
+            "tier": null,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "FC Hünenberg III",
+      "clubPageId": 614975,
+      "orgId": 7,
+      "teamId": 78569,
+      "teamLabel": "5. Liga III",
+      "clubNumber": 2652,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2652.gif",
+      "clubTeams": [
+        {
+          "teamId": 48678,
+          "label": "4. Liga I",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 50307,
+          "label": "4. Liga II",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 78569,
+          "label": "5. Liga III",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 48869,
+          "label": "Frauen 4. Liga | SG Zugerland Frauen",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 57664,
+          "label": "Junioren B 3. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 48893,
+          "label": "Junioren C 2. Stärkeklasse a",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 51761,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 48905,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 48916,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 49429,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 50568,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 51649,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 50589,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 48920,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 614975
+        },
+        {
+          "teamId": 61824,
+          "label": "Junioren G a",
+          "orgId": 7,
+          "clubPageId": 614975
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4381408,
+          "matchNo": 705693,
+          "status": null,
+          "date": "2026-08-04",
+          "time": "20:00",
+          "home": {
+            "name": "SC Steinhausen IV",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 707261,
+          "status": "Spiel findet nicht statt (keine Neuansetzung)",
+          "date": "2026-08-09",
+          "time": "14:00",
+          "home": {
+            "name": "Zug 94 III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 397,
+            "orgId": 3
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": 4345056,
+          "matchNo": 704413,
+          "status": null,
+          "date": "2026-08-14",
+          "time": "20:00",
+          "home": {
+            "name": "Blau Weiss Zug (Sen.30+/R)",
+            "tier": null,
+            "own": false,
+            "clubPageId": 1141255,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": 4374836,
+          "matchNo": 512498,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:00",
+          "home": {
+            "name": "FC Zell",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 384,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4329012,
+          "matchNo": 118059,
+          "status": null,
+          "date": "2026-08-29",
+          "time": "20:00",
+          "home": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": 4329007,
+          "matchNo": 118054,
+          "status": null,
+          "date": "2026-09-02",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sins b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 7,
+          "played": true
+        },
+        {
+          "telegramId": 4329014,
+          "matchNo": 118061,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "20:15",
+          "home": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Adligenswil lll",
+            "tier": null,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118068,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "18:00",
           "home": {
             "name": "SK Root II",
             "tier": null,
@@ -4580,11 +5161,155 @@
             "orgId": 7
           },
           "away": {
-            "name": "FC Adligenswil lll",
+            "name": "FC Hünenberg III",
             "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118076,
+          "status": null,
+          "date": "2026-10-04",
+          "time": "14:00",
+          "home": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Baar III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 394,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118077,
+          "status": "Nullwertung",
+          "date": "2026-10-11",
+          "time": "17:00",
+          "home": {
+            "name": "FC Emmenbrücke IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 350,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118083,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "20:15",
+          "home": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Luzern I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 363,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118086,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "18:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 400,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118090,
+          "status": null,
+          "date": "2027-04-10",
+          "time": null,
+          "home": {
+            "name": "FC Sins b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118095,
+          "status": null,
+          "date": "2027-04-18",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Meggen II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 368,
+            "orgId": 7
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -4599,15 +5324,39 @@
           "home": {
             "name": "FC Adligenswil lll",
             "tier": null,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Hünenberg III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 118104,
+          "status": null,
+          "date": "2027-05-02",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hünenberg III",
+            "tier": null,
             "own": true,
             "clubPageId": null,
             "orgId": null
           },
           "away": {
-            "name": "FC Hünenberg III",
+            "name": "SK Root II",
             "tier": null,
             "own": false,
-            "clubPageId": 614975,
+            "clubPageId": 372,
             "orgId": 7
           },
           "homeGoals": null,
@@ -4616,9 +5365,9 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118103,
+          "matchNo": 118112,
           "status": null,
-          "date": "2027-05-02",
+          "date": "2027-05-23",
           "time": null,
           "home": {
             "name": "FC Baar III",
@@ -4628,7 +5377,7 @@
             "orgId": 7
           },
           "away": {
-            "name": "FC Adligenswil lll",
+            "name": "FC Hünenberg III",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -4640,12 +5389,12 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118106,
+          "matchNo": 118113,
           "status": "Nullwertung",
-          "date": "2027-05-08",
-          "time": null,
+          "date": "2027-05-30",
+          "time": "20:00",
           "home": {
-            "name": "FC Adligenswil lll",
+            "name": "FC Hünenberg III",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -4664,9 +5413,9 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118110,
+          "matchNo": 118119,
           "status": null,
-          "date": "2027-05-22",
+          "date": "2027-06-05",
           "time": "18:00",
           "home": {
             "name": "FC Luzern I",
@@ -4676,7 +5425,7 @@
             "orgId": 7
           },
           "away": {
-            "name": "FC Adligenswil lll",
+            "name": "FC Hünenberg III",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -4688,12 +5437,12 @@
         },
         {
           "telegramId": null,
-          "matchNo": 118115,
+          "matchNo": 118122,
           "status": null,
-          "date": "2027-05-29",
-          "time": null,
+          "date": "2027-06-13",
+          "time": "20:00",
           "home": {
-            "name": "FC Adligenswil lll",
+            "name": "FC Hünenberg III",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -4704,54 +5453,6 @@
             "tier": null,
             "own": false,
             "clubPageId": 400,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118117,
-          "status": null,
-          "date": "2027-06-05",
-          "time": null,
-          "home": {
-            "name": "FC Sins b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118124,
-          "status": null,
-          "date": "2027-06-12",
-          "time": null,
-          "home": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 368,
             "orgId": 7
           },
           "homeGoals": null,
@@ -5589,7 +6290,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4329006,
           "matchNo": 118053,
           "status": null,
           "date": "2026-09-01",
@@ -5608,9 +6309,9 @@
             "clubPageId": 368,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "played": true
         },
         {
           "telegramId": null,
@@ -5943,643 +6644,6 @@
             "own": false,
             "clubPageId": 378,
             "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "FC Meggen II",
-      "clubPageId": 368,
-      "orgId": 7,
-      "teamId": 57643,
-      "teamLabel": "5. Liga II",
-      "clubNumber": 2528,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2528.gif",
-      "clubTeams": [
-        {
-          "teamId": 51406,
-          "label": "Youth League B | SV Meggen/Adligenswil a",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31178,
-          "label": "4. Liga I",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 57643,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31180,
-          "label": "5. Liga III",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 78603,
-          "label": "Junioren B 3. Stärkeklasse | SV Meggen/Adligenswil b",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 76743,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse | SV Meggen/Adligenswil",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31181,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31186,
-          "label": "Junioren D-9 | Meggenhorn",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 73561,
-          "label": "Junioren D-9 | Schloss",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 46203,
-          "label": "Junioren D-9 See",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 65230,
-          "label": "Junioren D-9 | Tschädigen",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 76740,
-          "label": "Junioren D-7 | Schloss",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 76739,
-          "label": "Junioren D-7 | Tschädigen",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 76742,
-          "label": "Juniorinnen E / FF-11 | SV Meggen/Adligenswil",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31189,
-          "label": "Junioren E | Meggenhorn blau",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 71629,
-          "label": "Junioren E | Meggenhorn rot",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 42224,
-          "label": "Junioren E | See blau",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 42222,
-          "label": "Junioren E | See rot",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31188,
-          "label": "Junioren E | Tschädigen blau",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 61541,
-          "label": "Junioren E | Tschädigen rot",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 47192,
-          "label": "Junioren F | Meggenhorn blau",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 47780,
-          "label": "Junioren F | Meggenhorn rot",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 60547,
-          "label": "Junioren F | See blau",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 60546,
-          "label": "Junioren F | See rot",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 31191,
-          "label": "Junioren F | See schwarz",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 62766,
-          "label": "Junioren G a",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 64772,
-          "label": "Junioren G b",
-          "orgId": 7,
-          "clubPageId": 368
-        },
-        {
-          "teamId": 74436,
-          "label": "Junioren G c",
-          "orgId": 7,
-          "clubPageId": 368
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": null,
-          "matchNo": 704513,
-          "status": "Spiel findet nicht statt (keine Neuansetzung)",
-          "date": "2026-08-03",
-          "time": "20:15",
-          "home": {
-            "name": "FC Malters a",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 367,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": 4346444,
-          "matchNo": 704595,
-          "status": null,
-          "date": "2026-08-16",
-          "time": "12:30",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Goldau III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 331,
-            "orgId": 4
-          },
-          "homeGoals": 3,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4374830,
-          "matchNo": 512492,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:15",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Escholzmatt-Marbach",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 351,
-            "orgId": 7
-          },
-          "homeGoals": 5,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": 4329012,
-          "matchNo": 118059,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "20:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hünenberg III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118053,
-          "status": null,
-          "date": "2026-09-01",
-          "time": "20:00",
-          "home": {
-            "name": "SK Root II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118066,
-          "status": "Nullwertung",
-          "date": "2026-09-12",
-          "time": "20:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Emmenbrücke IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 350,
-            "orgId": 7
-          },
-          "homeGoals": 0,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118062,
-          "status": null,
-          "date": "2026-09-19",
-          "time": "18:00",
-          "home": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 394,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118071,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "FC Luzern I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 363,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118073,
-          "status": null,
-          "date": "2026-10-04",
-          "time": "13:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 400,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118080,
-          "status": null,
-          "date": "2026-10-11",
-          "time": "16:00",
-          "home": {
-            "name": "FC Sins b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118088,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "20:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118089,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "20:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SK Root II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 372,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118095,
-          "status": null,
-          "date": "2027-04-18",
-          "time": "20:00",
-          "home": {
-            "name": "FC Hünenberg III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118098,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "20:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Baar III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 394,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118102,
-          "status": "Nullwertung",
-          "date": "2027-05-02",
-          "time": null,
-          "home": {
-            "name": "FC Emmenbrücke IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 350,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 0,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118107,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "20:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Luzern I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 363,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118109,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "18:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 400,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118116,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "20:00",
-          "home": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Sins b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 118124,
-          "status": null,
-          "date": "2027-06-12",
-          "time": null,
-          "home": {
-            "name": "FC Adligenswil lll",
-            "tier": null,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Meggen II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -15601,6 +15665,1172 @@
         }
       }
     },
+    "4329006": {
+      "telegramId": 4329006,
+      "matchNo": 118053,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 7",
+      "date": "2026-09-01",
+      "time": "20:00",
+      "venue": "Unterallmend, Root - Unterallmend 1",
+      "home": {
+        "name": "SK Root II",
+        "teamId": 60469,
+        "clubId": 2532,
+        "logo": "https://blob.football.ch/logos/Verein/2532.gif"
+      },
+      "away": {
+        "name": "FC Meggen II",
+        "teamId": 57643,
+        "clubId": 2528,
+        "logo": "https://blob.football.ch/logos/Verein/2528.gif"
+      },
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "halftime": {
+        "home": 0,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1169330,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 40,
+          "stoppage": 0,
+          "minuteRaw": "40'",
+          "label": "Tor Meggen",
+          "detail": "0:1Torschütze David Micic",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "David Micic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 820971,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 62,
+          "stoppage": 0,
+          "minuteRaw": "62'",
+          "label": "Tor Meggen",
+          "detail": "0:2Torschütze Julian Weibel",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Julian Weibel"
+        },
+        {
+          "eventId": 3,
+          "roleId": 951274,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 4,
+          "minuteRaw": "90'+4'",
+          "label": "Verwarnung Andreas Bucher (Meggen)",
+          "detail": ""
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "SK Root II",
+          "starters": [
+            {
+              "personId": 1253470,
+              "roleId": 1468279,
+              "number": 93,
+              "name": "Valmir Etemaj",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1350023,
+              "roleId": 1589941,
+              "number": 16,
+              "name": "Carlo Grasso",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1051059,
+              "roleId": 1209993,
+              "number": 15,
+              "name": "Janik Laube",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 648180,
+              "roleId": 697948,
+              "number": 5,
+              "name": "Sandro Stalder",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 851781,
+              "roleId": 962185,
+              "number": 12,
+              "name": "Kevin Schöpfer",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 98860,
+              "roleId": 98860,
+              "number": 7,
+              "name": "Fabian Scherer",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1153257,
+              "roleId": 1336385,
+              "number": 17,
+              "name": "Pascal Blunschi",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 509189,
+              "roleId": 528430,
+              "number": 11,
+              "name": "Simon Staub",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1002854,
+              "roleId": 1149585,
+              "number": 13,
+              "name": "Noah Michel",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 694507,
+              "roleId": 761652,
+              "number": 8,
+              "name": "Timon Lang",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 793778,
+              "roleId": 890346,
+              "number": 9,
+              "name": "Dominik Huser",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 744590,
+              "roleId": 826491,
+              "number": 4,
+              "name": "Simon Luterbach",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 732392,
+              "roleId": 811290,
+              "number": 3,
+              "name": "Philippe Lienhard",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 828766,
+              "roleId": 933849,
+              "number": 6,
+              "name": "Finn Schürmann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1537740,
+              "roleId": 1829631,
+              "number": 2,
+              "name": "Lukas Mehr",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 560481,
+              "roleId": 587436,
+              "number": 14,
+              "name": "Fabian Christen",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 828756,
+              "roleId": 933839,
+              "number": 10,
+              "name": "Kevin Schwarzentruber",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 828758,
+              "roleId": 933841,
+              "number": 18,
+              "name": "Stefan Christen",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 719360,
+              "name": "Sven Sennrich"
+            },
+            {
+              "personId": 468873,
+              "name": "David Vazquez"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Marco Camardella"
+            },
+            {
+              "name": "Kilian Wigger"
+            },
+            {
+              "name": "Samuel Langenegger"
+            },
+            {
+              "name": "Pascal Kunz"
+            },
+            {
+              "name": "Nelson Strebel"
+            },
+            {
+              "name": "Adriano Fasan"
+            },
+            {
+              "name": "Aberan Sivalingam"
+            },
+            {
+              "name": "Vithuchanth Gopalakrishnan"
+            },
+            {
+              "name": "Sapeesan Indrasekaran"
+            },
+            {
+              "name": "Raphael Knüsel"
+            },
+            {
+              "name": "Joël Bircher"
+            },
+            {
+              "name": "Joel Braun"
+            },
+            {
+              "name": "Flavio Stalder"
+            },
+            {
+              "name": "Arno Kost"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Meggen II",
+          "starters": [
+            {
+              "personId": 960081,
+              "roleId": 1098944,
+              "number": 23,
+              "name": "Valentino Sisca",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1019832,
+              "roleId": 1170572,
+              "number": 5,
+              "name": "Alain Sidler",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 843948,
+              "roleId": 951274,
+              "number": 4,
+              "name": "Andreas Bucher",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+4'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 865057,
+              "roleId": 978741,
+              "number": 3,
+              "name": "Lars Arnold",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 861134,
+              "roleId": 973566,
+              "number": 2,
+              "name": "Jonathan Niggli",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1110782,
+              "roleId": 1283119,
+              "number": 7,
+              "name": "Jan Bucher",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 740292,
+              "roleId": 820971,
+              "number": 6,
+              "name": "Julian Weibel",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "62'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1475747,
+              "roleId": 1748207,
+              "number": 19,
+              "name": "Maurice Mivekannin",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 915775,
+              "roleId": 1042376,
+              "number": 8,
+              "name": "Luc Aerni",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1018720,
+              "roleId": 1169330,
+              "number": 11,
+              "name": "David Micic",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "40'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1202342,
+              "roleId": 1399321,
+              "number": 10,
+              "name": "Taddese Tewoldeberhan",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1016535,
+              "roleId": 1166809,
+              "number": 12,
+              "name": "Hugo Fabian Oliveira da Silva",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1161636,
+              "roleId": 1346565,
+              "number": 14,
+              "name": "Noah Bucher",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1223818,
+              "roleId": 1427815,
+              "number": 13,
+              "name": "Oliver Simon",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1340285,
+              "roleId": 1578871,
+              "number": 16,
+              "name": "Esrael Ftwi Tewelde",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1491978,
+              "roleId": 1770474,
+              "number": 21,
+              "name": "Hekmatyar Ahmadi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 1224936,
+              "name": "Mehdi Telikani"
+            },
+            {
+              "personId": 1471338,
+              "name": "Stefan Benjamin Buetzer"
+            }
+          ],
+          "absent": []
+        }
+      }
+    },
+    "4329007": {
+      "telegramId": 4329007,
+      "matchNo": 118054,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 7",
+      "date": "2026-09-02",
+      "time": "20:00",
+      "venue": "Ehret, Hünenberg - Ehret",
+      "home": {
+        "name": "FC Hünenberg III",
+        "teamId": 78569,
+        "clubId": 2652,
+        "logo": "https://blob.football.ch/logos/Verein/2652.gif"
+      },
+      "away": {
+        "name": "FC Sins b",
+        "teamId": 31299,
+        "clubId": 2540,
+        "logo": "https://blob.football.ch/logos/Verein/2540.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 7
+      },
+      "halftime": {
+        "home": 0,
+        "away": 6
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 814091,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 1,
+          "stoppage": 0,
+          "minuteRaw": "1'",
+          "label": "Tor Sins",
+          "detail": "0:1Torschütze Marco Fuchs",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marco Fuchs"
+        },
+        {
+          "eventId": 1,
+          "roleId": 672324,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 4,
+          "stoppage": 0,
+          "minuteRaw": "4'",
+          "label": "Tor Sins",
+          "detail": "0:2Torschütze Dario Troxler",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Troxler"
+        },
+        {
+          "eventId": 1,
+          "roleId": 672324,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 7,
+          "stoppage": 0,
+          "minuteRaw": "7'",
+          "label": "Tor Sins",
+          "detail": "0:3Torschütze Dario Troxler",
+          "runningScore": {
+            "home": 0,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Troxler"
+        },
+        {
+          "eventId": 1,
+          "roleId": 664683,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 22,
+          "stoppage": 0,
+          "minuteRaw": "22'",
+          "label": "Tor Sins",
+          "detail": "0:4Torschütze Dario Inglin",
+          "runningScore": {
+            "home": 0,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Inglin"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1199739,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 33,
+          "stoppage": 0,
+          "minuteRaw": "33'",
+          "label": "Verwarnung Vullnet Bulliqi (Hünenberg)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 672324,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 34,
+          "stoppage": 0,
+          "minuteRaw": "34'",
+          "label": "Tor Sins",
+          "detail": "0:5Torschütze Dario Troxler",
+          "runningScore": {
+            "home": 0,
+            "away": 5
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Troxler"
+        },
+        {
+          "eventId": 3,
+          "roleId": 814091,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 43,
+          "stoppage": 0,
+          "minuteRaw": "43'",
+          "label": "Verwarnung Marco Fuchs (Sins)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 664683,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 45,
+          "stoppage": 0,
+          "minuteRaw": "45'",
+          "label": "Tor Sins",
+          "detail": "0:6Torschütze Dario Inglin",
+          "runningScore": {
+            "home": 0,
+            "away": 6
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Inglin"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1128513,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 49,
+          "stoppage": 0,
+          "minuteRaw": "49'",
+          "label": "Tor Hünenberg",
+          "detail": "1:6Torschütze Zakariya Ali Hussein",
+          "runningScore": {
+            "home": 1,
+            "away": 6
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Zakariya Ali Hussein"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1138299,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 51,
+          "stoppage": 0,
+          "minuteRaw": "51'",
+          "label": "Verwarnung Giuseppe Micaletto (Hünenberg)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 672324,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 85,
+          "stoppage": 0,
+          "minuteRaw": "85'",
+          "label": "Tor Sins",
+          "detail": "1:7Torschütze Dario Troxler",
+          "runningScore": {
+            "home": 1,
+            "away": 7
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Troxler"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Hünenberg III",
+          "starters": [
+            {
+              "personId": 1042998,
+              "roleId": 1200298,
+              "number": 1,
+              "name": "Daniel Saltos Torres",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1096773,
+              "roleId": 1266001,
+              "number": 3,
+              "name": "Björn Hallerbach",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1042534,
+              "roleId": 1199739,
+              "number": 6,
+              "name": "Vullnet Bulliqi",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "33'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1402459,
+              "roleId": 1654046,
+              "number": 4,
+              "name": "Dominik Morgens",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1042531,
+              "roleId": 1199736,
+              "number": 14,
+              "name": "Manuel Unternährer",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1043006,
+              "roleId": 1200306,
+              "number": 17,
+              "name": "Kevin Bucher",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1056001,
+              "roleId": 1216026,
+              "number": 11,
+              "name": "Malik Rankwiler",
+              "captain": true,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1109583,
+              "roleId": 1281674,
+              "number": 8,
+              "name": "Nicolas Insa",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1090795,
+              "roleId": 1258660,
+              "number": 10,
+              "name": "Lenny Kayser",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 986426,
+              "roleId": 1128513,
+              "number": 18,
+              "name": "Zakariya Ali Hussein",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "49'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1072564,
+              "roleId": 1236047,
+              "number": 9,
+              "name": "Destan Viol",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1174452,
+              "roleId": 1363342,
+              "number": 5,
+              "name": "Thishaan Nanthakumar",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 855499,
+              "roleId": 966687,
+              "number": 2,
+              "name": "Fabian Stocker",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 994164,
+              "roleId": 1138299,
+              "number": 7,
+              "name": "Giuseppe Micaletto",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "51'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1044031,
+              "roleId": 1201729,
+              "number": 16,
+              "name": "Christian Perez Vega",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1183101,
+              "roleId": 1375408,
+              "number": 12,
+              "name": "Lundrim Gerbiqi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1045938,
+              "roleId": 1203836,
+              "number": 13,
+              "name": "Arlind Hoti",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 1303214,
+              "name": "Okan Topcu"
+            },
+            {
+              "personId": 22888,
+              "name": "Sajmir Medija"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "FC Sins b",
+          "starters": [
+            {
+              "personId": 857518,
+              "roleId": 969112,
+              "number": 21,
+              "name": "Julien Moser",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1039259,
+              "roleId": 1195079,
+              "number": 12,
+              "name": "Robin Fischer",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 784528,
+              "roleId": 877974,
+              "number": 17,
+              "name": "Dario Villiger",
+              "captain": false,
+              "position": "Verteidigung mitte",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 993621,
+              "roleId": 1137679,
+              "number": 8,
+              "name": "Joel Achermann",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 734526,
+              "roleId": 814092,
+              "number": 3,
+              "name": "Pascal Krebs",
+              "captain": true,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 927275,
+              "roleId": 1056970,
+              "number": 18,
+              "name": "Julian Stärkle",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 819284,
+              "roleId": 921508,
+              "number": 20,
+              "name": "Noah Strebel",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 734525,
+              "roleId": 814091,
+              "number": 10,
+              "name": "Marco Fuchs",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "43'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "1'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1037510,
+              "roleId": 1192828,
+              "number": 23,
+              "name": "Patrik Dodaj",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 621824,
+              "roleId": 664683,
+              "number": 14,
+              "name": "Dario Inglin",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "45'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "22'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 628409,
+              "roleId": 672324,
+              "number": 22,
+              "name": "Dario Troxler",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "85'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "34'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "7'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "4'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 642445,
+              "roleId": 690768,
+              "number": 6,
+              "name": "Marco Ruf",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 787955,
+              "roleId": 882337,
+              "number": 5,
+              "name": "Kenny Müller",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 819304,
+              "roleId": 921549,
+              "number": 9,
+              "name": "Fabio Amhof",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 712993,
+              "roleId": 786407,
+              "number": 15,
+              "name": "Cyril Troy",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 715066,
+              "roleId": 789135,
+              "number": 4,
+              "name": "Pascal Bütler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 784539,
+              "name": "Joel Krebs"
+            },
+            {
+              "personId": 517387,
+              "name": "Michael Stübi"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Andreas Burkard"
+            },
+            {
+              "name": "Michel Strebel"
+            },
+            {
+              "name": "Joel Krebs"
+            },
+            {
+              "name": "Jan Rüttimann"
+            },
+            {
+              "name": "Nico Wormstetter"
+            },
+            {
+              "name": "Michael Stübi"
+            },
+            {
+              "name": "Dario Steiner"
+            },
+            {
+              "name": "Luca Beck"
+            },
+            {
+              "name": "David Joe Amstutz"
+            }
+          ]
+        }
+      }
+    },
     "4329008": {
       "telegramId": 4329008,
       "matchNo": 118055,
@@ -17861,6 +19091,523 @@
               "name": "Arno Kost"
             }
           ]
+        }
+      }
+    },
+    "4329014": {
+      "telegramId": 4329014,
+      "matchNo": 118061,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 7",
+      "date": "2026-09-05",
+      "time": "20:15",
+      "venue": "Ehret, Hünenberg - Ehret",
+      "home": {
+        "name": "FC Hünenberg III",
+        "teamId": 78569,
+        "clubId": 2652,
+        "logo": "https://blob.football.ch/logos/Verein/2652.gif"
+      },
+      "away": {
+        "name": "FC Adligenswil lll",
+        "teamId": 55485,
+        "clubId": 2501,
+        "logo": "https://blob.football.ch/logos/Verein/2501.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 3
+      },
+      "halftime": {
+        "home": 0,
+        "away": 2
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 583919,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 3,
+          "stoppage": 0,
+          "minuteRaw": "3'",
+          "label": "Tor Adligenswil",
+          "detail": "0:1Torschütze Robin Huber",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Robin Huber"
+        },
+        {
+          "eventId": 1,
+          "roleId": 545189,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 14,
+          "stoppage": 0,
+          "minuteRaw": "14'",
+          "label": "Tor Adligenswil",
+          "detail": "0:2Torschütze Dominik Arnold",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dominik Arnold"
+        },
+        {
+          "eventId": 3,
+          "roleId": 973742,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 80,
+          "stoppage": 0,
+          "minuteRaw": "80'",
+          "label": "Verwarnung Maurice Lottenbach (Adligenswil)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 642678,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Verwarnung Dominik Wyser (Adligenswil)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 642197,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 4,
+          "minuteRaw": "90'+4'",
+          "label": "Tor Adligenswil",
+          "detail": "0:3Torschütze Lucien Lottenbach",
+          "runningScore": {
+            "home": 0,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Lucien Lottenbach"
+        },
+        {
+          "eventId": 1,
+          "roleId": 966687,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 5,
+          "minuteRaw": "90'+5'",
+          "label": "Tor Hünenberg",
+          "detail": "1:3Torschütze Fabian Stocker",
+          "runningScore": {
+            "home": 1,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Fabian Stocker"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Hünenberg III",
+          "starters": [
+            {
+              "personId": 1094451,
+              "roleId": 1263426,
+              "number": 1,
+              "name": "Yannick Bucher",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1193592,
+              "roleId": 1388151,
+              "number": 17,
+              "name": "Carlo Hauenstein",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1096773,
+              "roleId": 1266001,
+              "number": 3,
+              "name": "Björn Hallerbach",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1402459,
+              "roleId": 1654046,
+              "number": 4,
+              "name": "Dominik Morgens",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1042531,
+              "roleId": 1199736,
+              "number": 14,
+              "name": "Manuel Unternährer",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1042534,
+              "roleId": 1199739,
+              "number": 6,
+              "name": "Vullnet Bulliqi",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1056001,
+              "roleId": 1216026,
+              "number": 11,
+              "name": "Malik Rankwiler",
+              "captain": true,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 994164,
+              "roleId": 1138299,
+              "number": 15,
+              "name": "Giuseppe Micaletto",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1044031,
+              "roleId": 1201729,
+              "number": 16,
+              "name": "Christian Perez Vega",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1042551,
+              "roleId": 1199757,
+              "number": 7,
+              "name": "Antoine Jugnet",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1045938,
+              "roleId": 1203836,
+              "number": 9,
+              "name": "Arlind Hoti",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 696890,
+              "roleId": 764896,
+              "number": 5,
+              "name": "Timon Burkard",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1085603,
+              "roleId": 1252217,
+              "number": 13,
+              "name": "Sven Emanuel Fath",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 855499,
+              "roleId": 966687,
+              "number": 2,
+              "name": "Fabian Stocker",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'+5'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1183101,
+              "roleId": 1375408,
+              "number": 12,
+              "name": "Lundrim Gerbiqi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1085604,
+              "roleId": 1252218,
+              "number": 18,
+              "name": "Lucas Hörning",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 1303214,
+              "name": "Okan Topcu"
+            },
+            {
+              "personId": 22888,
+              "name": "Sajmir Medija"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Thishaan Nanthakumar"
+            },
+            {
+              "name": "Nicolas Insa"
+            },
+            {
+              "name": "Zakariya Ali Hussein"
+            },
+            {
+              "name": "Kevin Bucher"
+            },
+            {
+              "name": "Destan Viol"
+            },
+            {
+              "name": "Lenny Kayser"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Adligenswil lll",
+          "starters": [
+            {
+              "personId": 861285,
+              "roleId": 973742,
+              "number": 1,
+              "name": "Maurice Lottenbach",
+              "captain": false,
+              "position": "Tor",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "80'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 618004,
+              "roleId": 659677,
+              "number": 16,
+              "name": "Jonas Korner",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 529456,
+              "roleId": 551756,
+              "number": 17,
+              "name": "Tim Kesseli",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 618787,
+              "roleId": 660675,
+              "number": 3,
+              "name": "Fabio Everts",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 592732,
+              "roleId": 625913,
+              "number": 13,
+              "name": "Michael Koch",
+              "captain": true,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 557332,
+              "roleId": 583917,
+              "number": 19,
+              "name": "Luca Colleoni",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 621638,
+              "roleId": 664435,
+              "number": 7,
+              "name": "Sarankan Kandiah",
+              "captain": false,
+              "position": "Mittelfeld rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 523786,
+              "roleId": 545189,
+              "number": 6,
+              "name": "Dominik Arnold",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "14'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1248261,
+              "roleId": 1461418,
+              "number": 11,
+              "name": "Mergim Iseni",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 557334,
+              "roleId": 583919,
+              "number": 10,
+              "name": "Robin Huber",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "3'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 110499,
+              "roleId": 110500,
+              "number": 9,
+              "name": "Florian Rieder",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 604492,
+              "roleId": 642678,
+              "number": 5,
+              "name": "Dominik Wyser",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 604131,
+              "roleId": 642197,
+              "number": 20,
+              "name": "Lucien Lottenbach",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'+4'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 600616,
+              "roleId": 635618,
+              "number": 8,
+              "name": "Silvan Korner",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 10894,
+              "roleId": 10902,
+              "number": 12,
+              "name": "Mathieu Gutzwiller",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 523782,
+              "name": "Fabrizio Schmid"
+            }
+          ],
+          "absent": []
         }
       }
     },
@@ -25230,6 +26977,556 @@
               "name": "Luis Alejandro Burga Jimenez"
             }
           ]
+        }
+      }
+    },
+    "4374832": {
+      "telegramId": 4374832,
+      "matchNo": 512494,
+      "competition": "Cup - Liga Cup 5. Liga - Runde 1",
+      "date": "2026-09-01",
+      "time": "20:00",
+      "venue": "Schadhölzli, Dietwil - 1",
+      "home": {
+        "name": "FC Dietwil",
+        "teamId": 31587,
+        "clubId": 2650,
+        "logo": "https://blob.football.ch/logos/Verein/2650.gif"
+      },
+      "away": {
+        "name": "FC Dagmersellen",
+        "teamId": 30843,
+        "clubId": 2507,
+        "logo": "https://blob.football.ch/logos/Verein/2507.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 2
+      },
+      "halftime": {
+        "home": 0,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 967345,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 36,
+          "stoppage": 0,
+          "minuteRaw": "36'",
+          "label": "Tor Dagmersellen",
+          "detail": "0:1Torschütze Manuel Döös",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Manuel Döös"
+        },
+        {
+          "eventId": 1,
+          "roleId": 967350,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 52,
+          "stoppage": 0,
+          "minuteRaw": "52'",
+          "label": "Tor Dagmersellen",
+          "detail": "0:2Torschütze Can Schernberg",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Can Schernberg"
+        },
+        {
+          "eventId": 1,
+          "roleId": 921529,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 60,
+          "stoppage": 0,
+          "minuteRaw": "60'",
+          "label": "Tor Dietwil",
+          "detail": "1:2Torschütze Mattias Müller",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Mattias Müller"
+        },
+        {
+          "eventId": 3,
+          "roleId": 556344,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 66,
+          "stoppage": 0,
+          "minuteRaw": "66'",
+          "label": "Verwarnung Severin Marchon (Dietwil)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 967343,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 71,
+          "stoppage": 0,
+          "minuteRaw": "71'",
+          "label": "Verwarnung Sandro Döös (Dagmersellen)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 666494,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Verwarnung Jan Meier (Dietwil)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1621514,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 81,
+          "stoppage": 0,
+          "minuteRaw": "81'",
+          "label": "Verwarnung Drin Krasniqi (Dagmersellen)",
+          "detail": ""
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Dietwil",
+          "starters": [
+            {
+              "personId": 819302,
+              "roleId": 921547,
+              "number": 21,
+              "name": "Sandro Camenzind",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 590172,
+              "roleId": 622945,
+              "number": 23,
+              "name": "Raphael Kuchling",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 826448,
+              "roleId": 930615,
+              "number": 13,
+              "name": "Andrin Sjardijn",
+              "captain": true,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 743705,
+              "roleId": 825369,
+              "number": 4,
+              "name": "Vincent Bär",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 932142,
+              "roleId": 1062887,
+              "number": 14,
+              "name": "Gabriel Pilato",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 590861,
+              "roleId": 623772,
+              "number": 5,
+              "name": "Marco Zurkirch",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 621827,
+              "roleId": 664687,
+              "number": 6,
+              "name": "Stefan Huwiler",
+              "captain": false,
+              "position": "Mittelfeld links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 533736,
+              "roleId": 556344,
+              "number": 15,
+              "name": "Severin Marchon",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "66'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1097565,
+              "roleId": 1267009,
+              "number": 19,
+              "name": "Leonardo Ciccone",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 819292,
+              "roleId": 921529,
+              "number": 10,
+              "name": "Mattias Müller",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "60'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 528737,
+              "roleId": 550912,
+              "number": 22,
+              "name": "Pascal Kuchling",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 719047,
+              "roleId": 794302,
+              "number": 8,
+              "name": "Lukas Hofstetter",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 607529,
+              "roleId": 646455,
+              "number": 17,
+              "name": "Elias Schmid",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 590177,
+              "roleId": 622950,
+              "number": 3,
+              "name": "Remo Ulrich",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 623288,
+              "roleId": 666494,
+              "number": 11,
+              "name": "Jan Meier",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "78'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 997198,
+              "roleId": 1142117,
+              "number": 7,
+              "name": "Gael Müller",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 590861,
+              "name": "Marco Zurkirch"
+            },
+            {
+              "personId": 764189,
+              "name": "Nando Arnet"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Sebastian Schmid"
+            },
+            {
+              "name": "Nando Arnet"
+            },
+            {
+              "name": "Jonas Steinger"
+            },
+            {
+              "name": "Jory Sjardijn"
+            },
+            {
+              "name": "Joël Kaufmann"
+            },
+            {
+              "name": "Jonas Rohmann"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Dagmersellen",
+          "starters": [
+            {
+              "personId": 856075,
+              "roleId": 967348,
+              "number": 1,
+              "name": "Raffael Kunz",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1131161,
+              "roleId": 1308270,
+              "number": 3,
+              "name": "Ueli Vonmoos",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 803768,
+              "roleId": 902285,
+              "number": 77,
+              "name": "Marcelo da Cunha Rodrigues",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 820216,
+              "roleId": 922733,
+              "number": 8,
+              "name": "Simon Hunziker",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 995985,
+              "roleId": 1140542,
+              "number": 30,
+              "name": "Julian Huber",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 922600,
+              "roleId": 1050792,
+              "number": 7,
+              "name": "Jason Francisco Sousa Ribeiro",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1376495,
+              "roleId": 1621514,
+              "number": 6,
+              "name": "Drin Krasniqi",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "81'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 856072,
+              "roleId": 967345,
+              "number": 23,
+              "name": "Manuel Döös",
+              "captain": true,
+              "position": "Mittelfeld linksinnen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "36'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 929978,
+              "roleId": 1060350,
+              "number": 10,
+              "name": "Gian Blickisdorf",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1004863,
+              "roleId": 1152056,
+              "number": 18,
+              "name": "Janis Waltisperg",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 542258,
+              "roleId": 566005,
+              "number": 9,
+              "name": "Daniele Palermo",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 856070,
+              "roleId": 967343,
+              "number": 2,
+              "name": "Sandro Döös",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "71'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1070809,
+              "roleId": 1233755,
+              "number": 5,
+              "name": "Lean Berwert",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 708239,
+              "roleId": 780333,
+              "number": 4,
+              "name": "Stefan Lerch",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1143387,
+              "roleId": 1323950,
+              "number": 21,
+              "name": "Jonas Tim Huber",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 856077,
+              "roleId": 967350,
+              "number": 17,
+              "name": "Can Schernberg",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "52'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 696272,
+              "roleId": 764069,
+              "number": 96,
+              "name": "Davide Palermo",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 708239,
+              "name": "Stefan Lerch"
+            },
+            {
+              "personId": 542258,
+              "name": "Daniele Palermo"
+            }
+          ],
+          "absent": []
         }
       }
     },

@@ -58,7 +58,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13030&ls=25896&sg=70463&a=mrr",
-  "collectedAt": "2026-08-31T23:34:42.539Z",
+  "collectedAt": "2026-09-07T07:03:51.548Z",
   "matches": [
     {
       "telegramId": 4328051,
@@ -211,21 +211,6 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328063,
-      "matchNo": 117111,
-      "time": "18:00",
-      "home": "FC Ibach III",
-      "away": "FC Aegeri 2",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-09-05",
-      "section": "4. Liga - Gruppe 2"
-    },
-    {
       "telegramId": 4328065,
       "matchNo": 117113,
       "time": "18:00",
@@ -233,9 +218,24 @@
       "away": "FC Brunnen IV",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "played": true,
+      "note": null,
+      "date": "2026-09-05",
+      "section": "4. Liga - Gruppe 2"
+    },
+    {
+      "telegramId": 4328063,
+      "matchNo": 117111,
+      "time": "18:00",
+      "home": "FC Ibach III",
+      "away": "FC Aegeri 2",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": 1,
+      "awayGoals": 4,
+      "played": true,
       "note": null,
       "date": "2026-09-05",
       "section": "4. Liga - Gruppe 2"
@@ -248,9 +248,9 @@
       "away": "SC Menzingen I",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 1,
+      "awayGoals": 5,
+      "played": true,
       "note": null,
       "date": "2026-09-05",
       "section": "4. Liga - Gruppe 2"
@@ -263,9 +263,9 @@
       "away": "FC Walchwil",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 3,
+      "awayGoals": 2,
+      "played": true,
       "note": null,
       "date": "2026-09-06",
       "section": "4. Liga - Gruppe 2"
@@ -436,11 +436,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328078,
-      "matchNo": 117126,
+      "telegramId": 4328077,
+      "matchNo": 117125,
       "time": "18:00",
-      "home": "SC Menzingen I",
-      "away": "FC Hünenberg II",
+      "home": "FC Aegeri 2",
+      "away": "FC Brunnen IV",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -451,11 +451,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328077,
-      "matchNo": 117125,
+      "telegramId": 4328078,
+      "matchNo": 117126,
       "time": "18:00",
-      "home": "FC Aegeri 2",
-      "away": "FC Brunnen IV",
+      "home": "SC Menzingen I",
+      "away": "FC Hünenberg II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -586,6 +586,21 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
+      "telegramId": 4328088,
+      "matchNo": 117136,
+      "time": "20:00",
+      "home": "SC Cham III",
+      "away": "FC Brunnen IV",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-15",
+      "section": "4. Liga - Gruppe 2"
+    },
+    {
       "telegramId": 4328090,
       "matchNo": 117138,
       "time": "16:00",
@@ -631,21 +646,6 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328088,
-      "matchNo": 117136,
-      "time": "18:30",
-      "home": "SC Cham III",
-      "away": "FC Brunnen IV",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-17",
-      "section": "4. Liga - Gruppe 2"
-    },
-    {
       "telegramId": 4328089,
       "matchNo": 117137,
       "time": "19:30",
@@ -676,11 +676,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328094,
-      "matchNo": 117142,
+      "telegramId": 4328092,
+      "matchNo": 117140,
       "time": "18:00",
-      "home": "FC Walchwil",
-      "away": "SC Cham III",
+      "home": "FC Hünenberg II",
+      "away": "FC Ibach III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -706,11 +706,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328092,
-      "matchNo": 117140,
+      "telegramId": 4328094,
+      "matchNo": 117142,
       "time": "18:00",
-      "home": "FC Hünenberg II",
-      "away": "FC Ibach III",
+      "home": "FC Walchwil",
+      "away": "SC Cham III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -751,11 +751,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328097,
-      "matchNo": 117145,
+      "telegramId": 4328098,
+      "matchNo": 117146,
       "time": "18:00",
-      "home": "FC Aegeri 2",
-      "away": "SC Cham III",
+      "home": "FC Walchwil",
+      "away": "FC Perlen-Buchrain II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -766,11 +766,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328098,
-      "matchNo": 117146,
+      "telegramId": 4328097,
+      "matchNo": 117145,
       "time": "18:00",
-      "home": "FC Walchwil",
-      "away": "FC Perlen-Buchrain II",
+      "home": "FC Aegeri 2",
+      "away": "SC Cham III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -901,11 +901,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328109,
-      "matchNo": 117157,
+      "telegramId": 4328107,
+      "matchNo": 117155,
       "time": "18:00",
-      "home": "FC Walchwil",
-      "away": "Eibuselection CF",
+      "home": "SC Menzingen I",
+      "away": "FC Perlen-Buchrain II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -931,11 +931,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328107,
-      "matchNo": 117155,
+      "telegramId": 4328109,
+      "matchNo": 117157,
       "time": "18:00",
-      "home": "SC Menzingen I",
-      "away": "FC Perlen-Buchrain II",
+      "home": "FC Walchwil",
+      "away": "Eibuselection CF",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1036,11 +1036,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328117,
-      "matchNo": 117165,
+      "telegramId": 4328116,
+      "matchNo": 117164,
       "time": null,
-      "home": "SC Cham III",
-      "away": "FC Ibach III",
+      "home": "FC Sins a",
+      "away": "FC Perlen-Buchrain II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1051,11 +1051,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328116,
-      "matchNo": 117164,
+      "telegramId": 4328117,
+      "matchNo": 117165,
       "time": null,
-      "home": "FC Sins a",
-      "away": "FC Perlen-Buchrain II",
+      "home": "SC Cham III",
+      "away": "FC Ibach III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1336,41 +1336,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328136,
-      "matchNo": 117184,
+      "telegramId": 4328140,
+      "matchNo": 117188,
       "time": "14:00",
-      "home": "FC Sins a",
-      "away": "Eibuselection CF",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-06-06",
-      "section": "4. Liga - Gruppe 2"
-    },
-    {
-      "telegramId": 4328137,
-      "matchNo": 117185,
-      "time": "14:00",
-      "home": "FC Ibach III",
-      "away": "FC Hünenberg II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-06-06",
-      "section": "4. Liga - Gruppe 2"
-    },
-    {
-      "telegramId": 4328138,
-      "matchNo": 117186,
-      "time": "14:00",
-      "home": "FC Perlen-Buchrain II",
-      "away": "FC Brunnen IV",
+      "home": "SC Menzingen I",
+      "away": "FC Aegeri 2",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1396,11 +1366,41 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328140,
-      "matchNo": 117188,
+      "telegramId": 4328138,
+      "matchNo": 117186,
       "time": "14:00",
-      "home": "SC Menzingen I",
-      "away": "FC Aegeri 2",
+      "home": "FC Perlen-Buchrain II",
+      "away": "FC Brunnen IV",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-06-06",
+      "section": "4. Liga - Gruppe 2"
+    },
+    {
+      "telegramId": 4328137,
+      "matchNo": 117185,
+      "time": "14:00",
+      "home": "FC Ibach III",
+      "away": "FC Hünenberg II",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-06-06",
+      "section": "4. Liga - Gruppe 2"
+    },
+    {
+      "telegramId": 4328136,
+      "matchNo": 117184,
+      "time": "14:00",
+      "home": "FC Sins a",
+      "away": "Eibuselection CF",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1417,15 +1417,15 @@
       "team": "FC Hünenberg II",
       "withdrawn": false,
       "clubPageId": 614975,
-      "played": 2,
-      "wins": 2,
+      "played": 3,
+      "wins": 3,
       "draws": 0,
       "losses": 0,
-      "bonus": "(2)",
-      "goalsFor": 8,
-      "goalsAgainst": 4,
-      "goalDiff": 4,
-      "points": 6,
+      "bonus": "(6)",
+      "goalsFor": 12,
+      "goalsAgainst": 5,
+      "goalDiff": 7,
+      "points": 9,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -1523,6 +1523,303 @@
     },
     {
       "rank": 2,
+      "team": "SC Menzingen I",
+      "withdrawn": false,
+      "clubPageId": 399,
+      "played": 3,
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "bonus": "(2)",
+      "goalsFor": 13,
+      "goalsAgainst": 9,
+      "goalDiff": 4,
+      "points": 6,
+      "remark": null,
+      "lineBelow": true,
+      "_clubTeams": [
+        {
+          "teamId": 31576,
+          "label": "4. Liga I",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 56723,
+          "label": "Frauen 3. Liga | TEAM Menzingen / Aegeri",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 31577,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 31580,
+          "label": "Junioren B 2. Stärkeklasse | Futuro B",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 31581,
+          "label": "Junioren C 2. Stärkeklasse | Futuro C",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 76791,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 76790,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 76630,
+          "label": "Junioren D-7 c",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 78451,
+          "label": "Junioren D-7 Dd",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 31584,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 50567,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 50933,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 57676,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 399
+        }
+      ]
+    },
+    {
+      "rank": 3,
+      "team": "Eibuselection CF",
+      "withdrawn": false,
+      "clubPageId": 1088583,
+      "played": 3,
+      "wins": 2,
+      "draws": 0,
+      "losses": 1,
+      "bonus": "(3)",
+      "goalsFor": 10,
+      "goalsAgainst": 6,
+      "goalDiff": 4,
+      "points": 6,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 60791,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 1088583
+        }
+      ]
+    },
+    {
+      "rank": 4,
+      "team": "FC Aegeri 2",
+      "withdrawn": false,
+      "clubPageId": 393,
+      "played": 3,
+      "wins": 1,
+      "draws": 2,
+      "losses": 0,
+      "bonus": "(1)",
+      "goalsFor": 8,
+      "goalsAgainst": 5,
+      "goalDiff": 3,
+      "points": 5,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31474,
+          "label": "3. Liga 1",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31475,
+          "label": "4. Liga 2",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31476,
+          "label": "5. Liga 3",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31480,
+          "label": "Junioren B 1. Stärkeklasse Ba",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 76012,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse | C-FF17",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31481,
+          "label": "Junioren C 1. Stärkeklasse Ca",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 47054,
+          "label": "Junioren C 3. Stärkeklasse Cb",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31477,
+          "label": "Senioren 30+ Promotion | Sen. 30",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 67764,
+          "label": "Senioren 40+ Promotion | Sen. 40",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 78630,
+          "label": "Seniorinnen (7/7) | TAM Seniorinnen",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 76491,
+          "label": "Junioren D-9 | D9-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31483,
+          "label": "Junioren D-9 | D9-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75868,
+          "label": "Juniorinnen FF-14 (9v9) | D9-FF14",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75856,
+          "label": "Junioren D-7 | D7-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75862,
+          "label": "Junioren D-7 | D7-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75863,
+          "label": "Junioren D-7 | D7-c",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75864,
+          "label": "Junioren D-7 | D7-d",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75870,
+          "label": "Juniorinnen FF-14 (7v7) | D7-FF14",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 76014,
+          "label": "Juniorinnen E / FF-11 | E6-FF11",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 67156,
+          "label": "Junioren E | E6-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 71773,
+          "label": "Junioren E | E6-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 71774,
+          "label": "Junioren E | E6-c",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31487,
+          "label": "Junioren F | F4-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 69608,
+          "label": "Junioren F | F4-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 69609,
+          "label": "Junioren F | F4-c",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 78300,
+          "label": "Junioren G | G3-Minis",
+          "orgId": 7,
+          "clubPageId": 393
+        }
+      ]
+    },
+    {
+      "rank": 5,
       "team": "SC Cham III",
       "withdrawn": false,
       "clubPageId": 395,
@@ -1536,7 +1833,7 @@
       "goalDiff": 1,
       "points": 4,
       "remark": null,
-      "lineBelow": true,
+      "lineBelow": false,
       "_clubTeams": [
         {
           "teamId": 31507,
@@ -1775,18 +2072,18 @@
       ]
     },
     {
-      "rank": 3,
+      "rank": 6,
       "team": "FC Perlen-Buchrain II",
       "withdrawn": false,
       "clubPageId": 370,
-      "played": 2,
+      "played": 3,
       "wins": 1,
       "draws": 1,
-      "losses": 0,
+      "losses": 1,
       "bonus": "(1)",
-      "goalsFor": 4,
-      "goalsAgainst": 1,
-      "goalDiff": 3,
+      "goalsFor": 5,
+      "goalsAgainst": 6,
+      "goalDiff": -1,
       "points": 4,
       "remark": null,
       "lineBelow": false,
@@ -1932,140 +2229,18 @@
       ]
     },
     {
-      "rank": 4,
-      "team": "Eibuselection CF",
-      "withdrawn": false,
-      "clubPageId": 1088583,
-      "played": 2,
-      "wins": 1,
-      "draws": 0,
-      "losses": 1,
-      "bonus": "(2)",
-      "goalsFor": 7,
-      "goalsAgainst": 4,
-      "goalDiff": 3,
-      "points": 3,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 60791,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 1088583
-        }
-      ]
-    },
-    {
-      "rank": 5,
-      "team": "SC Menzingen I",
-      "withdrawn": false,
-      "clubPageId": 399,
-      "played": 2,
-      "wins": 1,
-      "draws": 0,
-      "losses": 1,
-      "bonus": "(2)",
-      "goalsFor": 8,
-      "goalsAgainst": 8,
-      "goalDiff": 0,
-      "points": 3,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31576,
-          "label": "4. Liga I",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 56723,
-          "label": "Frauen 3. Liga | TEAM Menzingen / Aegeri",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 31577,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 31580,
-          "label": "Junioren B 2. Stärkeklasse | Futuro B",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 31581,
-          "label": "Junioren C 2. Stärkeklasse | Futuro C",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 76791,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 76790,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 76630,
-          "label": "Junioren D-7 c",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 78451,
-          "label": "Junioren D-7 Dd",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 31584,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 50567,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 50933,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 57676,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 399
-        }
-      ]
-    },
-    {
-      "rank": 6,
+      "rank": 7,
       "team": "FC Ibach III",
       "withdrawn": false,
       "clubPageId": 332,
-      "played": 2,
+      "played": 3,
       "wins": 1,
       "draws": 0,
-      "losses": 1,
+      "losses": 2,
       "bonus": "(2)",
-      "goalsFor": 6,
-      "goalsAgainst": 7,
-      "goalDiff": -1,
+      "goalsFor": 7,
+      "goalsAgainst": 11,
+      "goalDiff": -4,
       "points": 3,
       "remark": null,
       "lineBelow": false,
@@ -2205,21 +2380,21 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "team": "FC Walchwil",
       "withdrawn": false,
       "clubPageId": 512938,
-      "played": 2,
+      "played": 3,
       "wins": 1,
       "draws": 0,
-      "losses": 1,
+      "losses": 2,
       "bonus": "(13)",
-      "goalsFor": 7,
-      "goalsAgainst": 4,
-      "goalDiff": 3,
+      "goalsFor": 9,
+      "goalsAgainst": 7,
+      "goalDiff": 2,
       "points": 3,
       "remark": null,
-      "lineBelow": false,
+      "lineBelow": true,
       "_clubTeams": [
         {
           "teamId": 52623,
@@ -2278,181 +2453,6 @@
       ]
     },
     {
-      "rank": 8,
-      "team": "FC Aegeri 2",
-      "withdrawn": false,
-      "clubPageId": 393,
-      "played": 2,
-      "wins": 0,
-      "draws": 2,
-      "losses": 0,
-      "bonus": "(1)",
-      "goalsFor": 4,
-      "goalsAgainst": 4,
-      "goalDiff": 0,
-      "points": 2,
-      "remark": null,
-      "lineBelow": true,
-      "_clubTeams": [
-        {
-          "teamId": 31474,
-          "label": "3. Liga 1",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31475,
-          "label": "4. Liga 2",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31476,
-          "label": "5. Liga 3",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31480,
-          "label": "Junioren B 1. Stärkeklasse Ba",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 76012,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse | C-FF17",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31481,
-          "label": "Junioren C 1. Stärkeklasse Ca",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 47054,
-          "label": "Junioren C 3. Stärkeklasse Cb",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31477,
-          "label": "Senioren 30+ Promotion | Sen. 30",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 67764,
-          "label": "Senioren 40+ Promotion | Sen. 40",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 78630,
-          "label": "Seniorinnen (7/7) | TAM Seniorinnen",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 76491,
-          "label": "Junioren D-9 | D9-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31483,
-          "label": "Junioren D-9 | D9-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75868,
-          "label": "Juniorinnen FF-14 (9v9) | D9-FF14",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75856,
-          "label": "Junioren D-7 | D7-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75862,
-          "label": "Junioren D-7 | D7-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75863,
-          "label": "Junioren D-7 | D7-c",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75864,
-          "label": "Junioren D-7 | D7-d",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75870,
-          "label": "Juniorinnen FF-14 (7v7) | D7-FF14",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 76014,
-          "label": "Juniorinnen E / FF-11 | E6-FF11",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 67156,
-          "label": "Junioren E | E6-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 71773,
-          "label": "Junioren E | E6-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 71774,
-          "label": "Junioren E | E6-c",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31487,
-          "label": "Junioren F | F4-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 69608,
-          "label": "Junioren F | F4-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 69609,
-          "label": "Junioren F | F4-c",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 78300,
-          "label": "Junioren G | G3-Minis",
-          "orgId": 7,
-          "clubPageId": 393
-        }
-      ]
-    },
-    {
       "rank": 9,
       "team": "FC Sins a",
       "withdrawn": false,
@@ -2461,7 +2461,7 @@
       "wins": 0,
       "draws": 0,
       "losses": 2,
-      "bonus": "(1)",
+      "bonus": "(3)",
       "goalsFor": 4,
       "goalsAgainst": 7,
       "goalDiff": -3,
@@ -2620,14 +2620,14 @@
       "team": "FC Brunnen IV",
       "withdrawn": false,
       "clubPageId": 330,
-      "played": 2,
+      "played": 3,
       "wins": 0,
       "draws": 0,
-      "losses": 2,
-      "bonus": "(4)",
-      "goalsFor": 0,
-      "goalsAgainst": 10,
-      "goalDiff": -10,
+      "losses": 3,
+      "bonus": "(7)",
+      "goalsFor": 1,
+      "goalsAgainst": 14,
+      "goalDiff": -13,
       "points": 0,
       "remark": null,
       "lineBelow": false,
@@ -2764,9 +2764,24 @@
   "rankingNote": null,
   "officialScorers": [
     {
+      "goals": 5,
+      "name": "Weber Tim",
+      "club": "SC Menzingen"
+    },
+    {
+      "goals": 4,
+      "name": "Müller Lukas",
+      "club": "Eibuselection CF"
+    },
+    {
       "goals": 3,
       "name": "Beran Mazlum",
       "club": "SC Menzingen"
+    },
+    {
+      "goals": 3,
+      "name": "Bretscher Rino",
+      "club": "FC Aegeri"
     },
     {
       "goals": 3,
@@ -2780,13 +2795,13 @@
     },
     {
       "goals": 3,
-      "name": "Truttmann Martin",
-      "club": "FC Walchwil"
+      "name": "Reichlin Samuel",
+      "club": "FC Ibach"
     },
     {
-      "goals": 2,
-      "name": "Bretscher Rino",
-      "club": "FC Aegeri"
+      "goals": 3,
+      "name": "Truttmann Martin",
+      "club": "FC Walchwil"
     },
     {
       "goals": 2,
@@ -2795,8 +2810,8 @@
     },
     {
       "goals": 2,
-      "name": "Müller Lukas",
-      "club": "Eibuselection CF"
+      "name": "Mehmedovic Emir",
+      "club": "FC Hünenberg"
     },
     {
       "goals": 2,
@@ -2810,13 +2825,13 @@
     },
     {
       "goals": 2,
-      "name": "Reichlin Samuel",
-      "club": "FC Ibach"
+      "name": "Rust Jonathan",
+      "club": "FC Sins"
     },
     {
       "goals": 2,
-      "name": "Rust Jonathan",
-      "club": "FC Sins"
+      "name": "Uster Manuel",
+      "club": "FC Aegeri"
     },
     {
       "goals": 2,
@@ -2824,9 +2839,9 @@
       "club": "SC Cham"
     },
     {
-      "goals": 2,
-      "name": "Weber Tim",
-      "club": "SC Menzingen"
+      "goals": 1,
+      "name": "Bekiri Ardi",
+      "club": "FC Perlen-Buchrain"
     },
     {
       "goals": 1,
@@ -2845,6 +2860,26 @@
     },
     {
       "goals": 1,
+      "name": "Cocca Flavio",
+      "club": "SC Menzingen"
+    },
+    {
+      "goals": 1,
+      "name": "Damljanovic Danijel",
+      "club": "FC Hünenberg"
+    },
+    {
+      "goals": 1,
+      "name": "Damljanovic Nikola",
+      "club": "FC Hünenberg"
+    },
+    {
+      "goals": 1,
+      "name": "De Nardo Alessio",
+      "club": "FC Aegeri"
+    },
+    {
+      "goals": 1,
       "name": "Dosic Zoran",
       "club": "FC Hünenberg"
     },
@@ -2860,8 +2895,23 @@
     },
     {
       "goals": 1,
+      "name": "Gashi Agon",
+      "club": "Eibuselection CF"
+    },
+    {
+      "goals": 1,
+      "name": "Goriunov Egor",
+      "club": "FC Walchwil"
+    },
+    {
+      "goals": 1,
       "name": "Graishta Ardon",
       "club": "FC Perlen-Buchrain"
+    },
+    {
+      "goals": 1,
+      "name": "Hager Neil",
+      "club": "FC Walchwil"
     },
     {
       "goals": 1,
@@ -2875,6 +2925,16 @@
     },
     {
       "goals": 1,
+      "name": "Kurtaran Enis",
+      "club": "SC Menzingen"
+    },
+    {
+      "goals": 1,
+      "name": "Lekic Vehbo",
+      "club": "FC Brunnen"
+    },
+    {
+      "goals": 1,
       "name": "Lüthi Kris",
       "club": "SC Cham"
     },
@@ -2882,11 +2942,6 @@
       "goals": 1,
       "name": "Matter Sascha",
       "club": "Eibuselection CF"
-    },
-    {
-      "goals": 1,
-      "name": "Mehmedovic Emir",
-      "club": "FC Hünenberg"
     },
     {
       "goals": 1,
@@ -2902,6 +2957,11 @@
       "goals": 1,
       "name": "Müller Pascal",
       "club": "SC Cham"
+    },
+    {
+      "goals": 1,
+      "name": "Nasufovic Adin",
+      "club": "FC Hünenberg"
     },
     {
       "goals": 1,
@@ -3110,30 +3170,6 @@
           "played": true
         },
         {
-          "telegramId": null,
-          "matchNo": 702156,
-          "status": "Spiel findet nicht statt (keine Neuansetzung)",
-          "date": "2026-08-15",
-          "time": "18:00",
-          "home": {
-            "name": "FC Hünenberg II",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Baar II",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 394,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
           "telegramId": 4309627,
           "matchNo": 702341,
           "status": null,
@@ -3156,6 +3192,30 @@
           "homeGoals": 1,
           "awayGoals": 4,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 702156,
+          "status": "Spiel findet nicht statt (keine Neuansetzung)",
+          "date": "2026-08-15",
+          "time": "18:00",
+          "home": {
+            "name": "FC Hünenberg II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Baar II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 394,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,
@@ -3230,7 +3290,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328065,
           "matchNo": 117113,
           "status": null,
           "date": "2026-09-05",
@@ -3249,9 +3309,9 @@
             "clubPageId": 330,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "played": true
         },
         {
           "telegramId": null,
@@ -3604,6 +3664,1869 @@
           },
           "away": {
             "name": "FC Hünenberg II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "SC Menzingen I",
+      "clubPageId": 399,
+      "orgId": 7,
+      "teamId": 31576,
+      "teamLabel": "4. Liga I",
+      "clubNumber": 2649,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2649.gif",
+      "clubTeams": [
+        {
+          "teamId": 31576,
+          "label": "4. Liga I",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 56723,
+          "label": "Frauen 3. Liga | TEAM Menzingen / Aegeri",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 31577,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 31580,
+          "label": "Junioren B 2. Stärkeklasse | Futuro B",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 31581,
+          "label": "Junioren C 2. Stärkeklasse | Futuro C",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 76791,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 76790,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 76630,
+          "label": "Junioren D-7 c",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 78451,
+          "label": "Junioren D-7 Dd",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 31584,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 50567,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 50933,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 399
+        },
+        {
+          "teamId": 57676,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 399
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": null,
+          "matchNo": 700568,
+          "status": "Nicht gespielt (Gegner)",
+          "date": "2026-07-11",
+          "time": "17:00",
+          "home": {
+            "name": "FC Hochdorf",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": 4308442,
+          "matchNo": 701515,
+          "status": null,
+          "date": "2026-07-18",
+          "time": "17:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Baar",
+            "tier": 2,
+            "own": false,
+            "clubPageId": 394,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": 4307278,
+          "matchNo": 700797,
+          "status": null,
+          "date": "2026-07-25",
+          "time": "16:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Emmenbrücke a",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 350,
+            "orgId": 7
+          },
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4307633,
+          "matchNo": 700967,
+          "status": null,
+          "date": "2026-08-08",
+          "time": "17:00",
+          "home": {
+            "name": "Hildisrieder SV",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 360,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 5,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4337747,
+          "matchNo": 510260,
+          "status": null,
+          "date": "2026-08-16",
+          "time": "19:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hochdorf",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "homeGoals": 5,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4328051,
+          "matchNo": 117099,
+          "status": null,
+          "date": "2026-08-22",
+          "time": "18:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sins a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4328060,
+          "matchNo": 117108,
+          "status": null,
+          "date": "2026-08-30",
+          "time": "16:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Cham III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 395,
+            "orgId": 3
+          },
+          "homeGoals": 5,
+          "awayGoals": 6,
+          "played": true
+        },
+        {
+          "telegramId": 4328062,
+          "matchNo": 117110,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "19:30",
+          "home": {
+            "name": "FC Perlen-Buchrain II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 370,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117117,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "18:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ibach III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117121,
+          "status": null,
+          "date": "2026-09-27",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": false,
+            "clubPageId": 1088583,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117126,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "18:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hünenberg II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117132,
+          "status": null,
+          "date": "2026-10-11",
+          "time": "14:00",
+          "home": {
+            "name": "FC Brunnen IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117135,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "18:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Walchwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 512938,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117143,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "18:30",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": false,
+            "clubPageId": 393,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117144,
+          "status": null,
+          "date": "2027-04-03",
+          "time": null,
+          "home": {
+            "name": "FC Sins a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117153,
+          "status": null,
+          "date": "2027-04-10",
+          "time": null,
+          "home": {
+            "name": "SC Cham III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 395,
+            "orgId": 3
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117155,
+          "status": null,
+          "date": "2027-04-17",
+          "time": "18:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Perlen-Buchrain II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 370,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117162,
+          "status": null,
+          "date": "2027-04-24",
+          "time": null,
+          "home": {
+            "name": "FC Ibach III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117166,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "18:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": false,
+            "clubPageId": 1088583,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117171,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "20:15",
+          "home": {
+            "name": "FC Hünenberg II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117177,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "18:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Brunnen IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117180,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "18:00",
+          "home": {
+            "name": "FC Walchwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 512938,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117188,
+          "status": null,
+          "date": "2027-06-06",
+          "time": "14:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": false,
+            "clubPageId": 393,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "Eibuselection CF",
+      "clubPageId": 1088583,
+      "orgId": 7,
+      "teamId": 60791,
+      "teamLabel": "4. Liga",
+      "clubNumber": 2556,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2556.gif",
+      "clubTeams": [
+        {
+          "teamId": 60791,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 1088583
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4307717,
+          "matchNo": 701026,
+          "status": null,
+          "date": "2026-07-21",
+          "time": "20:00",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Adligenswil I",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 346,
+            "orgId": 7
+          },
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4307718,
+          "matchNo": 701027,
+          "status": null,
+          "date": "2026-07-28",
+          "time": "20:00",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Luzern I",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 363,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4337742,
+          "matchNo": 510255,
+          "status": null,
+          "date": "2026-08-16",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sempach",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 379,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 8,
+          "played": true
+        },
+        {
+          "telegramId": 4328055,
+          "matchNo": 117103,
+          "status": null,
+          "date": "2026-08-23",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hünenberg II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": 4328057,
+          "matchNo": 117105,
+          "status": null,
+          "date": "2026-08-30",
+          "time": "14:00",
+          "home": {
+            "name": "FC Brunnen IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": 4328064,
+          "matchNo": 117112,
+          "status": null,
+          "date": "2026-09-06",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Walchwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 512938,
+            "orgId": 7
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117116,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "20:15",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": false,
+            "clubPageId": 393,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117121,
+          "status": null,
+          "date": "2026-09-27",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117127,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "18:30",
+          "home": {
+            "name": "SC Cham III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 395,
+            "orgId": 3
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117130,
+          "status": null,
+          "date": "2026-10-11",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Perlen-Buchrain II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 370,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117138,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "16:00",
+          "home": {
+            "name": "FC Ibach III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117139,
+          "status": null,
+          "date": "2026-10-23",
+          "time": "20:15",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sins a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117148,
+          "status": null,
+          "date": "2027-04-03",
+          "time": "20:15",
+          "home": {
+            "name": "FC Hünenberg II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117150,
+          "status": null,
+          "date": "2027-04-11",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Brunnen IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117157,
+          "status": null,
+          "date": "2027-04-17",
+          "time": "18:00",
+          "home": {
+            "name": "FC Walchwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 512938,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117161,
+          "status": null,
+          "date": "2027-04-25",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": false,
+            "clubPageId": 393,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117166,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "18:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117172,
+          "status": null,
+          "date": "2027-05-09",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Cham III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 395,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117175,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "19:30",
+          "home": {
+            "name": "FC Perlen-Buchrain II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 370,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117183,
+          "status": null,
+          "date": "2027-05-30",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ibach III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117184,
+          "status": null,
+          "date": "2027-06-06",
+          "time": "14:00",
+          "home": {
+            "name": "FC Sins a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "FC Aegeri 2",
+      "clubPageId": 393,
+      "orgId": 7,
+      "teamId": 31475,
+      "teamLabel": "4. Liga 2",
+      "clubNumber": 2601,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2601.gif",
+      "clubTeams": [
+        {
+          "teamId": 31474,
+          "label": "3. Liga 1",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31475,
+          "label": "4. Liga 2",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31476,
+          "label": "5. Liga 3",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31480,
+          "label": "Junioren B 1. Stärkeklasse Ba",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 76012,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse | C-FF17",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31481,
+          "label": "Junioren C 1. Stärkeklasse Ca",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 47054,
+          "label": "Junioren C 3. Stärkeklasse Cb",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31477,
+          "label": "Senioren 30+ Promotion | Sen. 30",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 67764,
+          "label": "Senioren 40+ Promotion | Sen. 40",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 78630,
+          "label": "Seniorinnen (7/7) | TAM Seniorinnen",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 76491,
+          "label": "Junioren D-9 | D9-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31483,
+          "label": "Junioren D-9 | D9-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75868,
+          "label": "Juniorinnen FF-14 (9v9) | D9-FF14",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75856,
+          "label": "Junioren D-7 | D7-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75862,
+          "label": "Junioren D-7 | D7-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75863,
+          "label": "Junioren D-7 | D7-c",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75864,
+          "label": "Junioren D-7 | D7-d",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 75870,
+          "label": "Juniorinnen FF-14 (7v7) | D7-FF14",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 76014,
+          "label": "Juniorinnen E / FF-11 | E6-FF11",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 67156,
+          "label": "Junioren E | E6-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 71773,
+          "label": "Junioren E | E6-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 71774,
+          "label": "Junioren E | E6-c",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 31487,
+          "label": "Junioren F | F4-a",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 69608,
+          "label": "Junioren F | F4-b",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 69609,
+          "label": "Junioren F | F4-c",
+          "orgId": 7,
+          "clubPageId": 393
+        },
+        {
+          "teamId": 78300,
+          "label": "Junioren G | G3-Minis",
+          "orgId": 7,
+          "clubPageId": 393
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4307311,
+          "matchNo": 700816,
+          "status": null,
+          "date": "2026-07-24",
+          "time": "20:15",
+          "home": {
+            "name": "FC Buttikon 1",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 1634,
+            "orgId": 11
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4306278,
+          "matchNo": 700635,
+          "status": null,
+          "date": "2026-07-31",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hünenberg II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4307632,
+          "matchNo": 700966,
+          "status": null,
+          "date": "2026-08-07",
+          "time": "20:00",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Walchwil",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 512938,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 700749,
+          "status": "Spiel findet nicht statt (keine Neuansetzung)",
+          "date": "2026-08-14",
+          "time": "20:00",
+          "home": {
+            "name": "FC Perlen-Buchrain II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 370,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": 4328052,
+          "matchNo": 117100,
+          "status": null,
+          "date": "2026-08-22",
+          "time": "19:45",
+          "home": {
+            "name": "SC Cham III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 395,
+            "orgId": 3
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4328059,
+          "matchNo": 117107,
+          "status": null,
+          "date": "2026-08-30",
+          "time": "15:00",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Perlen-Buchrain II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 370,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4328063,
+          "matchNo": 117111,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "18:00",
+          "home": {
+            "name": "FC Ibach III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117116,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "20:15",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": false,
+            "clubPageId": 1088583,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117122,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
+            "name": "FC Hünenberg II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117125,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "18:00",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Brunnen IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117133,
+          "status": null,
+          "date": "2026-10-11",
+          "time": "15:00",
+          "home": {
+            "name": "FC Walchwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 512938,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117134,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "17:00",
+          "home": {
+            "name": "FC Sins a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117143,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "18:30",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117145,
+          "status": null,
+          "date": "2027-04-03",
+          "time": "18:00",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Cham III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 395,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117152,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "19:30",
+          "home": {
+            "name": "FC Perlen-Buchrain II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 370,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117156,
+          "status": null,
+          "date": "2027-04-17",
+          "time": "18:00",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ibach III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 332,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117161,
+          "status": null,
+          "date": "2027-04-25",
+          "time": "13:30",
+          "home": {
+            "name": "Eibuselection CF",
+            "tier": null,
+            "own": false,
+            "clubPageId": 1088583,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117167,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "18:00",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hünenberg II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 614975,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117170,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "20:00",
+          "home": {
+            "name": "FC Brunnen IV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 330,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117178,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "18:00",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Walchwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 512938,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117179,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "18:00",
+          "home": {
+            "name": "FC Aegeri 2",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sins a",
+            "tier": null,
+            "own": false,
+            "clubPageId": 378,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117188,
+          "status": null,
+          "date": "2027-06-06",
+          "time": "14:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": null,
+            "own": false,
+            "clubPageId": 399,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Aegeri 2",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -4152,8 +6075,8 @@
           "telegramId": null,
           "matchNo": 117136,
           "status": null,
-          "date": "2026-10-17",
-          "time": "18:30",
+          "date": "2026-10-15",
+          "time": "20:00",
           "home": {
             "name": "SC Cham III",
             "tier": null,
@@ -4756,7 +6679,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328062,
           "matchNo": 117110,
           "status": null,
           "date": "2026-09-05",
@@ -4775,9 +6698,9 @@
             "clubPageId": 399,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 5,
+          "played": true
         },
         {
           "telegramId": null,
@@ -5142,1172 +7065,6 @@
       ]
     },
     {
-      "team": "Eibuselection CF",
-      "clubPageId": 1088583,
-      "orgId": 7,
-      "teamId": 60791,
-      "teamLabel": "4. Liga",
-      "clubNumber": 2556,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2556.gif",
-      "clubTeams": [
-        {
-          "teamId": 60791,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 1088583
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4307717,
-          "matchNo": 701026,
-          "status": null,
-          "date": "2026-07-21",
-          "time": "20:00",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Adligenswil I",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 346,
-            "orgId": 7
-          },
-          "homeGoals": 3,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4307718,
-          "matchNo": 701027,
-          "status": null,
-          "date": "2026-07-28",
-          "time": "20:00",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Luzern I",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 363,
-            "orgId": 7
-          },
-          "homeGoals": 2,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4337742,
-          "matchNo": 510255,
-          "status": null,
-          "date": "2026-08-16",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Sempach",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 379,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 8,
-          "played": true
-        },
-        {
-          "telegramId": 4328055,
-          "matchNo": 117103,
-          "status": null,
-          "date": "2026-08-23",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hünenberg II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "homeGoals": 2,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": 4328057,
-          "matchNo": 117105,
-          "status": null,
-          "date": "2026-08-30",
-          "time": "14:00",
-          "home": {
-            "name": "FC Brunnen IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 0,
-          "awayGoals": 5,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117112,
-          "status": null,
-          "date": "2026-09-06",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Walchwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 512938,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117116,
-          "status": null,
-          "date": "2026-09-12",
-          "time": "20:15",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": false,
-            "clubPageId": 393,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117121,
-          "status": null,
-          "date": "2026-09-27",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 399,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117127,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "18:30",
-          "home": {
-            "name": "SC Cham III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 395,
-            "orgId": 3
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117130,
-          "status": null,
-          "date": "2026-10-11",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Perlen-Buchrain II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 370,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117138,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "16:00",
-          "home": {
-            "name": "FC Ibach III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117139,
-          "status": null,
-          "date": "2026-10-23",
-          "time": "20:15",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Sins a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117148,
-          "status": null,
-          "date": "2027-04-03",
-          "time": "20:15",
-          "home": {
-            "name": "FC Hünenberg II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117150,
-          "status": null,
-          "date": "2027-04-11",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Brunnen IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117157,
-          "status": null,
-          "date": "2027-04-17",
-          "time": "18:00",
-          "home": {
-            "name": "FC Walchwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 512938,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117161,
-          "status": null,
-          "date": "2027-04-25",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": false,
-            "clubPageId": 393,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117166,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "18:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 399,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117172,
-          "status": null,
-          "date": "2027-05-09",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Cham III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 395,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117175,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "19:30",
-          "home": {
-            "name": "FC Perlen-Buchrain II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 370,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117183,
-          "status": null,
-          "date": "2027-05-30",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ibach III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117184,
-          "status": null,
-          "date": "2027-06-06",
-          "time": "14:00",
-          "home": {
-            "name": "FC Sins a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "SC Menzingen I",
-      "clubPageId": 399,
-      "orgId": 7,
-      "teamId": 31576,
-      "teamLabel": "4. Liga I",
-      "clubNumber": 2649,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2649.gif",
-      "clubTeams": [
-        {
-          "teamId": 31576,
-          "label": "4. Liga I",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 56723,
-          "label": "Frauen 3. Liga | TEAM Menzingen / Aegeri",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 31577,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 31580,
-          "label": "Junioren B 2. Stärkeklasse | Futuro B",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 31581,
-          "label": "Junioren C 2. Stärkeklasse | Futuro C",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 76791,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 76790,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 76630,
-          "label": "Junioren D-7 c",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 78451,
-          "label": "Junioren D-7 Dd",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 31584,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 50567,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 50933,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 399
-        },
-        {
-          "teamId": 57676,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 399
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": null,
-          "matchNo": 700568,
-          "status": "Nicht gespielt (Gegner)",
-          "date": "2026-07-11",
-          "time": "17:00",
-          "home": {
-            "name": "FC Hochdorf",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": 4308442,
-          "matchNo": 701515,
-          "status": null,
-          "date": "2026-07-18",
-          "time": "17:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Baar",
-            "tier": 2,
-            "own": false,
-            "clubPageId": 394,
-            "orgId": 7
-          },
-          "homeGoals": 2,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": 4307278,
-          "matchNo": 700797,
-          "status": null,
-          "date": "2026-07-25",
-          "time": "16:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Emmenbrücke a",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 350,
-            "orgId": 7
-          },
-          "homeGoals": 4,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4307633,
-          "matchNo": 700967,
-          "status": null,
-          "date": "2026-08-08",
-          "time": "17:00",
-          "home": {
-            "name": "Hildisrieder SV",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 360,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 5,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4337747,
-          "matchNo": 510260,
-          "status": null,
-          "date": "2026-08-16",
-          "time": "19:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hochdorf",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "homeGoals": 5,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4328051,
-          "matchNo": 117099,
-          "status": null,
-          "date": "2026-08-22",
-          "time": "18:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Sins a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "homeGoals": 3,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4328060,
-          "matchNo": 117108,
-          "status": null,
-          "date": "2026-08-30",
-          "time": "16:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Cham III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 395,
-            "orgId": 3
-          },
-          "homeGoals": 5,
-          "awayGoals": 6,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117110,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "19:30",
-          "home": {
-            "name": "FC Perlen-Buchrain II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 370,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117117,
-          "status": null,
-          "date": "2026-09-12",
-          "time": "18:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ibach III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117121,
-          "status": null,
-          "date": "2026-09-27",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": false,
-            "clubPageId": 1088583,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117126,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "18:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hünenberg II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117132,
-          "status": null,
-          "date": "2026-10-11",
-          "time": "14:00",
-          "home": {
-            "name": "FC Brunnen IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117135,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "18:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Walchwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 512938,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117143,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "18:30",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": false,
-            "clubPageId": 393,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117144,
-          "status": null,
-          "date": "2027-04-03",
-          "time": null,
-          "home": {
-            "name": "FC Sins a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117153,
-          "status": null,
-          "date": "2027-04-10",
-          "time": null,
-          "home": {
-            "name": "SC Cham III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 395,
-            "orgId": 3
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117155,
-          "status": null,
-          "date": "2027-04-17",
-          "time": "18:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Perlen-Buchrain II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 370,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117162,
-          "status": null,
-          "date": "2027-04-24",
-          "time": null,
-          "home": {
-            "name": "FC Ibach III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117166,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "18:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": false,
-            "clubPageId": 1088583,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117171,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "20:15",
-          "home": {
-            "name": "FC Hünenberg II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117177,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "18:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Brunnen IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117180,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "18:00",
-          "home": {
-            "name": "FC Walchwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 512938,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117188,
-          "status": null,
-          "date": "2027-06-06",
-          "time": "14:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": false,
-            "clubPageId": 393,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
       "team": "FC Ibach III",
       "clubPageId": 332,
       "orgId": 7,
@@ -6595,7 +7352,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328063,
           "matchNo": 117111,
           "status": null,
           "date": "2026-09-05",
@@ -6614,9 +7371,9 @@
             "clubPageId": 393,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "played": true
         },
         {
           "telegramId": null,
@@ -7214,7 +7971,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328064,
           "matchNo": 117112,
           "status": null,
           "date": "2026-09-06",
@@ -7233,9 +7990,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "played": true
         },
         {
           "telegramId": null,
@@ -7588,703 +8345,6 @@
           },
           "away": {
             "name": "FC Walchwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "FC Aegeri 2",
-      "clubPageId": 393,
-      "orgId": 7,
-      "teamId": 31475,
-      "teamLabel": "4. Liga 2",
-      "clubNumber": 2601,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2601.gif",
-      "clubTeams": [
-        {
-          "teamId": 31474,
-          "label": "3. Liga 1",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31475,
-          "label": "4. Liga 2",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31476,
-          "label": "5. Liga 3",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31480,
-          "label": "Junioren B 1. Stärkeklasse Ba",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 76012,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse | C-FF17",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31481,
-          "label": "Junioren C 1. Stärkeklasse Ca",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 47054,
-          "label": "Junioren C 3. Stärkeklasse Cb",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31477,
-          "label": "Senioren 30+ Promotion | Sen. 30",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 67764,
-          "label": "Senioren 40+ Promotion | Sen. 40",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 78630,
-          "label": "Seniorinnen (7/7) | TAM Seniorinnen",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 76491,
-          "label": "Junioren D-9 | D9-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31483,
-          "label": "Junioren D-9 | D9-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75868,
-          "label": "Juniorinnen FF-14 (9v9) | D9-FF14",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75856,
-          "label": "Junioren D-7 | D7-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75862,
-          "label": "Junioren D-7 | D7-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75863,
-          "label": "Junioren D-7 | D7-c",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75864,
-          "label": "Junioren D-7 | D7-d",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 75870,
-          "label": "Juniorinnen FF-14 (7v7) | D7-FF14",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 76014,
-          "label": "Juniorinnen E / FF-11 | E6-FF11",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 67156,
-          "label": "Junioren E | E6-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 71773,
-          "label": "Junioren E | E6-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 71774,
-          "label": "Junioren E | E6-c",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 31487,
-          "label": "Junioren F | F4-a",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 69608,
-          "label": "Junioren F | F4-b",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 69609,
-          "label": "Junioren F | F4-c",
-          "orgId": 7,
-          "clubPageId": 393
-        },
-        {
-          "teamId": 78300,
-          "label": "Junioren G | G3-Minis",
-          "orgId": 7,
-          "clubPageId": 393
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4307311,
-          "matchNo": 700816,
-          "status": null,
-          "date": "2026-07-24",
-          "time": "20:15",
-          "home": {
-            "name": "FC Buttikon 1",
-            "tier": 3,
-            "own": false,
-            "clubPageId": 1634,
-            "orgId": 11
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4306278,
-          "matchNo": 700635,
-          "status": null,
-          "date": "2026-07-31",
-          "time": "20:00",
-          "home": {
-            "name": "FC Hünenberg II",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 2,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4307632,
-          "matchNo": 700966,
-          "status": null,
-          "date": "2026-08-07",
-          "time": "20:00",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Walchwil",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 512938,
-            "orgId": 7
-          },
-          "homeGoals": 2,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 700749,
-          "status": "Spiel findet nicht statt (keine Neuansetzung)",
-          "date": "2026-08-14",
-          "time": "20:00",
-          "home": {
-            "name": "FC Perlen-Buchrain II",
-            "tier": 4,
-            "own": false,
-            "clubPageId": 370,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": 4,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": 4328052,
-          "matchNo": 117100,
-          "status": null,
-          "date": "2026-08-22",
-          "time": "19:45",
-          "home": {
-            "name": "SC Cham III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 395,
-            "orgId": 3
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4328059,
-          "matchNo": 117107,
-          "status": null,
-          "date": "2026-08-30",
-          "time": "15:00",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Perlen-Buchrain II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 370,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117111,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "18:00",
-          "home": {
-            "name": "FC Ibach III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117116,
-          "status": null,
-          "date": "2026-09-12",
-          "time": "20:15",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": false,
-            "clubPageId": 1088583,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117122,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "FC Hünenberg II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117125,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "18:00",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Brunnen IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117133,
-          "status": null,
-          "date": "2026-10-11",
-          "time": "15:00",
-          "home": {
-            "name": "FC Walchwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 512938,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117134,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "17:00",
-          "home": {
-            "name": "FC Sins a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117143,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "18:30",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 399,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117145,
-          "status": null,
-          "date": "2027-04-03",
-          "time": "18:00",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Cham III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 395,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117152,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "19:30",
-          "home": {
-            "name": "FC Perlen-Buchrain II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 370,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117156,
-          "status": null,
-          "date": "2027-04-17",
-          "time": "18:00",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ibach III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 332,
-            "orgId": 4
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117161,
-          "status": null,
-          "date": "2027-04-25",
-          "time": "13:30",
-          "home": {
-            "name": "Eibuselection CF",
-            "tier": null,
-            "own": false,
-            "clubPageId": 1088583,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117167,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "18:00",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hünenberg II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 614975,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117170,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "20:00",
-          "home": {
-            "name": "FC Brunnen IV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 330,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117178,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "18:00",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Walchwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 512938,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117179,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "18:00",
-          "home": {
-            "name": "FC Aegeri 2",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Sins a",
-            "tier": null,
-            "own": false,
-            "clubPageId": 378,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117188,
-          "status": null,
-          "date": "2027-06-06",
-          "time": "14:00",
-          "home": {
-            "name": "SC Menzingen I",
-            "tier": null,
-            "own": false,
-            "clubPageId": 399,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Aegeri 2",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -9191,7 +9251,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328065,
           "matchNo": 117113,
           "status": null,
           "date": "2026-09-05",
@@ -9210,9 +9270,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "played": true
         },
         {
           "telegramId": null,
@@ -9314,8 +9374,8 @@
           "telegramId": null,
           "matchNo": 117136,
           "status": null,
-          "date": "2026-10-17",
-          "time": "18:30",
+          "date": "2026-10-15",
+          "time": "20:00",
           "home": {
             "name": "SC Cham III",
             "tier": null,
@@ -10797,15 +10857,15 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4158955,
-        "matchNo": 109945,
+        "telegramId": 4158959,
+        "matchNo": 109949,
         "time": "18:00",
-        "home": "FC Rotkreuz II",
-        "away": "FC Sins I",
+        "home": "SC Buochs II",
+        "away": "SC Goldau II",
         "homeTier": null,
         "awayTier": null,
         "homeGoals": 1,
-        "awayGoals": 1,
+        "awayGoals": 0,
         "played": true,
         "note": null,
         "date": "2025-11-01",
@@ -10831,15 +10891,15 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4158959,
-        "matchNo": 109949,
+        "telegramId": 4158955,
+        "matchNo": 109945,
         "time": "18:00",
-        "home": "SC Buochs II",
-        "away": "SC Goldau II",
+        "home": "FC Rotkreuz II",
+        "away": "FC Sins I",
         "homeTier": null,
         "awayTier": null,
         "homeGoals": 1,
-        "awayGoals": 0,
+        "awayGoals": 1,
         "played": true,
         "note": null,
         "date": "2025-11-01",
@@ -11103,23 +11163,6 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4158977,
-        "matchNo": 109967,
-        "time": "18:00",
-        "home": "ESC Erstfeld",
-        "away": "FC Rotkreuz II",
-        "homeTier": null,
-        "awayTier": null,
-        "homeGoals": 1,
-        "awayGoals": 2,
-        "played": true,
-        "note": null,
-        "date": "2026-03-28",
-        "section": "3. Liga - Gruppe 1",
-        "league": "3. Liga",
-        "group": "Gruppe 1"
-      },
-      {
         "telegramId": 4158976,
         "matchNo": 109966,
         "time": "18:00",
@@ -11129,6 +11172,23 @@
         "awayTier": null,
         "homeGoals": 5,
         "awayGoals": 1,
+        "played": true,
+        "note": null,
+        "date": "2026-03-28",
+        "section": "3. Liga - Gruppe 1",
+        "league": "3. Liga",
+        "group": "Gruppe 1"
+      },
+      {
+        "telegramId": 4158977,
+        "matchNo": 109967,
+        "time": "18:00",
+        "home": "ESC Erstfeld",
+        "away": "FC Rotkreuz II",
+        "homeTier": null,
+        "awayTier": null,
+        "homeGoals": 1,
+        "awayGoals": 2,
         "played": true,
         "note": null,
         "date": "2026-03-28",
@@ -33700,6 +33760,2283 @@
               "name": "Jessy Ineichen"
             }
           ]
+        }
+      }
+    },
+    "4328062": {
+      "telegramId": 4328062,
+      "matchNo": 117110,
+      "competition": "Meisterschaft - 4. Liga / Gruppe 2",
+      "date": "2026-09-05",
+      "time": "19:30",
+      "venue": "Hinterleisibach, Buchrain - 1",
+      "home": {
+        "name": "FC Perlen-Buchrain II",
+        "teamId": 31204,
+        "clubId": 2530,
+        "logo": "https://blob.football.ch/logos/Verein/2530.gif"
+      },
+      "away": {
+        "name": "SC Menzingen I",
+        "teamId": 31576,
+        "clubId": 2649,
+        "logo": "https://blob.football.ch/logos/Verein/2649.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 5
+      },
+      "halftime": {
+        "home": 0,
+        "away": 2
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 528434,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 12,
+          "stoppage": 0,
+          "minuteRaw": "12'",
+          "label": "Tor Menzingen",
+          "detail": "0:1Torschütze Enis Kurtaran",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Enis Kurtaran"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1026185,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 17,
+          "stoppage": 0,
+          "minuteRaw": "17'",
+          "label": "Tor Menzingen",
+          "detail": "0:2Torschütze Tim Weber",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Tim Weber"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1193693,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 49,
+          "stoppage": 0,
+          "minuteRaw": "49'",
+          "label": "Tor Menzingen",
+          "detail": "0:3Torschütze Flavio Cocca",
+          "runningScore": {
+            "home": 0,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Flavio Cocca"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1022123,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 51,
+          "stoppage": 0,
+          "minuteRaw": "51'",
+          "label": "Verwarnung Nemanja Dinic (Perlen)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1146315,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 54,
+          "stoppage": 0,
+          "minuteRaw": "54'",
+          "label": "Verwarnung Noah Sutter (Perlen)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1026185,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 57,
+          "stoppage": 0,
+          "minuteRaw": "57'",
+          "label": "Tor Menzingen",
+          "detail": "0:4Torschütze Tim Weber",
+          "runningScore": {
+            "home": 0,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Tim Weber"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1026185,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 58,
+          "stoppage": 0,
+          "minuteRaw": "58'",
+          "label": "Tor Menzingen",
+          "detail": "0:5Torschütze Tim Weber",
+          "runningScore": {
+            "home": 0,
+            "away": 5
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Tim Weber"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1000231,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 62,
+          "stoppage": 0,
+          "minuteRaw": "62'",
+          "label": "Verwarnung Patrick Funk (Perlen)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 586443,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 69,
+          "stoppage": 0,
+          "minuteRaw": "69'",
+          "label": "Verwarnung Endrit Morina (Menzingen)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 839629,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Verwarnung Ogün Saygili (Menzingen)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 942437,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 81,
+          "stoppage": 0,
+          "minuteRaw": "81'",
+          "label": "Tor Perlen",
+          "detail": "1:5Torschütze Ardi Bekiri",
+          "runningScore": {
+            "home": 1,
+            "away": 5
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ardi Bekiri"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Perlen-Buchrain II",
+          "starters": [
+            {
+              "personId": 1000275,
+              "roleId": 1146315,
+              "number": 22,
+              "name": "Noah Sutter",
+              "captain": false,
+              "position": "Tor",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "54'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 616892,
+              "roleId": 658341,
+              "number": 9,
+              "name": "Ardian Gjokaj",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 899352,
+              "roleId": 1022123,
+              "number": 16,
+              "name": "Nemanja Dinic",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "51'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 602012,
+              "roleId": 638205,
+              "number": 8,
+              "name": "Mateo Peric",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 893714,
+              "roleId": 1014854,
+              "number": 3,
+              "name": "Robin Krummenacher",
+              "captain": true,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1094301,
+              "roleId": 1263257,
+              "number": 5,
+              "name": "Nevio Bachmann",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 958125,
+              "roleId": 1096190,
+              "number": 6,
+              "name": "Cedric Lanz",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 523584,
+              "roleId": 544953,
+              "number": 21,
+              "name": "Leotrim Nesimi",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1047558,
+              "roleId": 1205570,
+              "number": 20,
+              "name": "Dario Brunner",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1047559,
+              "roleId": 1205571,
+              "number": 10,
+              "name": "Marc Berset",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 881918,
+              "roleId": 1000231,
+              "number": 11,
+              "name": "Patrick Funk",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "62'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 864756,
+              "roleId": 978365,
+              "number": 99,
+              "name": "Janik Müller",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 836303,
+              "roleId": 942437,
+              "number": 4,
+              "name": "Ardi Bekiri",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "81'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 919550,
+              "roleId": 1046852,
+              "number": 15,
+              "name": "Nicola Sutter",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 801673,
+              "roleId": 899591,
+              "number": 14,
+              "name": "Ylli Shabani",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 921453,
+              "roleId": 1049331,
+              "number": 7,
+              "name": "Eduard Gashi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1071719,
+              "roleId": 1234958,
+              "number": 23,
+              "name": "Ardon Graishta",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 807669,
+              "roleId": 906755,
+              "number": 19,
+              "name": "Muamer Zoronjic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 73198,
+              "name": "Xhevat Shabani"
+            },
+            {
+              "personId": 792507,
+              "name": "Asmir Jukovic"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Leon Shehi"
+            },
+            {
+              "name": "Tobias Jenni"
+            },
+            {
+              "name": "Emin Agovic"
+            },
+            {
+              "name": "Kai Bachmann"
+            },
+            {
+              "name": "Kimi Bachmann"
+            },
+            {
+              "name": "Julian Brun"
+            },
+            {
+              "name": "Jaan Peters"
+            },
+            {
+              "name": "Maurice Reist"
+            },
+            {
+              "name": "Fabrice Schacher"
+            },
+            {
+              "name": "Tim Wicki"
+            },
+            {
+              "name": "Marc Seifert"
+            },
+            {
+              "name": "Jeromy Selm"
+            },
+            {
+              "name": "Jérôme Marvin Vernay"
+            },
+            {
+              "name": "Peter Zihlmann"
+            }
+          ]
+        },
+        "away": {
+          "team": "SC Menzingen I",
+          "starters": [
+            {
+              "personId": 788281,
+              "roleId": 882745,
+              "number": 1,
+              "name": "Claudio Grob",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 754760,
+              "roleId": 839629,
+              "number": 24,
+              "name": "Ogün Saygili",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "70'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 831072,
+              "roleId": 936595,
+              "number": 14,
+              "name": "Samuel Pfister",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 559602,
+              "roleId": 586443,
+              "number": 4,
+              "name": "Endrit Morina",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "69'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1015086,
+              "roleId": 1165154,
+              "number": 8,
+              "name": "Flávio Gonçalves Soares",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 858872,
+              "roleId": 970777,
+              "number": 27,
+              "name": "Yasir Al Nakeeb",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 809393,
+              "roleId": 909049,
+              "number": 34,
+              "name": "Ümit Celik",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 820732,
+              "roleId": 923353,
+              "number": 70,
+              "name": "Sefkan Beran",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 902809,
+              "roleId": 1026185,
+              "number": 9,
+              "name": "Tim Weber",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "58'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "57'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "17'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 509193,
+              "roleId": 528434,
+              "number": 77,
+              "name": "Enis Kurtaran",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "12'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 467113,
+              "roleId": 477929,
+              "number": 23,
+              "name": "Mike Gino Meuli",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 559802,
+              "roleId": 586682,
+              "number": 10,
+              "name": "Salvatore Viola",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 711699,
+              "roleId": 784795,
+              "number": 22,
+              "name": "Lukas Berchtold",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 817410,
+              "roleId": 919153,
+              "number": 20,
+              "name": "Besart Beka",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 868234,
+              "roleId": 982823,
+              "number": 21,
+              "name": "Artem Bokov",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1038194,
+              "roleId": 1193693,
+              "number": 19,
+              "name": "Flavio Cocca",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "49'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 809393,
+              "name": "Ümit Celik"
+            },
+            {
+              "personId": 193408,
+              "name": "Daniel Zurbrügg"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Akaran Suthagar"
+            },
+            {
+              "name": "Matija Maric"
+            },
+            {
+              "name": "Yann Tokossi"
+            },
+            {
+              "name": "Mensur Salihi"
+            },
+            {
+              "name": "Rodi Simsek"
+            },
+            {
+              "name": "Zoubair Driouch"
+            },
+            {
+              "name": "Luis Diogo Miranda"
+            },
+            {
+              "name": "Mazlum Beran"
+            },
+            {
+              "name": "Nikola Eric"
+            }
+          ]
+        }
+      }
+    },
+    "4328063": {
+      "telegramId": 4328063,
+      "matchNo": 117111,
+      "competition": "Meisterschaft - 4. Liga / Gruppe 2",
+      "date": "2026-09-05",
+      "time": "18:00",
+      "venue": "Gerbihof, Ibach - 1",
+      "home": {
+        "name": "FC Ibach III",
+        "teamId": 30663,
+        "clubId": 2217,
+        "logo": "https://blob.football.ch/logos/Verein/2217.gif"
+      },
+      "away": {
+        "name": "FC Aegeri 2",
+        "teamId": 31475,
+        "clubId": 2601,
+        "logo": "https://blob.football.ch/logos/Verein/2601.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "halftime": {
+        "home": 1,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1082425,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 41,
+          "stoppage": 0,
+          "minuteRaw": "41'",
+          "label": "Tor Aegeri",
+          "detail": "0:1Torschütze Rino Bretscher",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Rino Bretscher"
+        },
+        {
+          "eventId": 1,
+          "roleId": 627189,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 45,
+          "stoppage": 1,
+          "minuteRaw": "45'+1'",
+          "label": "Tor Ibach",
+          "detail": "1:1Torschütze Samuel Reichlin",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Samuel Reichlin"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1034482,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 76,
+          "stoppage": 0,
+          "minuteRaw": "76'",
+          "label": "Tor Aegeri",
+          "detail": "1:2Torschütze Manuel Uster",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Manuel Uster"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1034482,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 80,
+          "stoppage": 0,
+          "minuteRaw": "80'",
+          "label": "Tor Aegeri",
+          "detail": "1:3Torschütze Manuel Uster",
+          "runningScore": {
+            "home": 1,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Manuel Uster"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1312694,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 1,
+          "minuteRaw": "90'+1'",
+          "label": "Tor Aegeri",
+          "detail": "1:4Torschütze Alessio De Nardo",
+          "runningScore": {
+            "home": 1,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Alessio De Nardo"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Ibach III",
+          "starters": [
+            {
+              "personId": 888887,
+              "roleId": 1008535,
+              "number": 1,
+              "name": "Kilian Auf der Maur",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1107451,
+              "roleId": 1279252,
+              "number": 4,
+              "name": "Marco Rüegg",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 785237,
+              "roleId": 878999,
+              "number": 5,
+              "name": "Raphael Trummer",
+              "captain": false,
+              "position": "Verteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 865033,
+              "roleId": 978717,
+              "number": 6,
+              "name": "Ramon Föhn",
+              "captain": false,
+              "position": "Verteidigung mitte",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 501512,
+              "roleId": 520199,
+              "number": 21,
+              "name": "Thomas Planzer",
+              "captain": true,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 869526,
+              "roleId": 984285,
+              "number": 18,
+              "name": "Nico Langenegger",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1494517,
+              "roleId": 1773820,
+              "number": 8,
+              "name": "Candido Filipe De Sousa Moreira Barbosa",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1024091,
+              "roleId": 1186741,
+              "number": 17,
+              "name": "Emanuel Da Silva Fonte",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 496587,
+              "roleId": 514874,
+              "number": 11,
+              "name": "Marco Zaccone",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 588474,
+              "roleId": 620990,
+              "number": 14,
+              "name": "Lukas Tschümperlin",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 593816,
+              "roleId": 627189,
+              "number": 7,
+              "name": "Samuel Reichlin",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "45'+1'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1026436,
+              "roleId": 1178345,
+              "number": 2,
+              "name": "Maurice Föhn",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 888886,
+              "roleId": 1008534,
+              "number": 10,
+              "name": "Roman Bürgler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 619537,
+              "roleId": 661569,
+              "number": 26,
+              "name": "Patrick Mettler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 712928,
+              "roleId": 786338,
+              "number": 19,
+              "name": "Davide Zaccone",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 785260,
+              "roleId": 879023,
+              "number": 22,
+              "name": "Luca Iale",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 829764,
+              "roleId": 935052,
+              "number": 16,
+              "name": "Ennio Di Clemente",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 888886,
+              "name": "Roman Bürgler"
+            },
+            {
+              "personId": 712928,
+              "name": "Davide Zaccone"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "FC Aegeri 2",
+          "starters": [
+            {
+              "personId": 1151465,
+              "roleId": 1334367,
+              "number": 21,
+              "name": "Ruben Duijn",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1022968,
+              "roleId": 1174071,
+              "number": 5,
+              "name": "Dean Rogenmoser",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1089017,
+              "roleId": 1256221,
+              "number": 20,
+              "name": "Ivan Kuznetsov",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 993627,
+              "roleId": 1137688,
+              "number": 2,
+              "name": "Flurin Iten",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 946388,
+              "roleId": 1080484,
+              "number": 3,
+              "name": "Tobias Lüde",
+              "captain": true,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 909580,
+              "roleId": 1034485,
+              "number": 8,
+              "name": "Jan Schuler",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1122507,
+              "roleId": 1297449,
+              "number": 19,
+              "name": "Livio Huber",
+              "captain": false,
+              "position": "Mittelfeld rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1134999,
+              "roleId": 1312694,
+              "number": 10,
+              "name": "Alessio De Nardo",
+              "captain": false,
+              "position": "Mittelfeld links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'+1'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 909577,
+              "roleId": 1034482,
+              "number": 12,
+              "name": "Manuel Uster",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "80'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "76'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1202187,
+              "roleId": 1399122,
+              "number": 11,
+              "name": "Hermon Berhe",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 948094,
+              "roleId": 1082425,
+              "number": 7,
+              "name": "Rino Bretscher",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "41'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 915961,
+              "roleId": 1042590,
+              "number": 14,
+              "name": "Lars Müller",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1246054,
+              "roleId": 1458281,
+              "number": 17,
+              "name": "Tekleweyni Berhe",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1528193,
+              "roleId": 1816881,
+              "number": 16,
+              "name": "Lionel Vonmooos",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1090770,
+              "roleId": 1258630,
+              "number": 13,
+              "name": "Elio Baumgartner",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 298634,
+              "name": "Mirash Gojani"
+            },
+            {
+              "personId": 845103,
+              "name": "Heinz Schuler"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Markos Kasapidis"
+            },
+            {
+              "name": "Kimy Hegner"
+            },
+            {
+              "name": "Fabian Riedmann"
+            },
+            {
+              "name": "Dario Schuler"
+            },
+            {
+              "name": "Laurin Attinger"
+            }
+          ]
+        }
+      }
+    },
+    "4328064": {
+      "telegramId": 4328064,
+      "matchNo": 117112,
+      "competition": "Meisterschaft - 4. Liga / Gruppe 2",
+      "date": "2026-09-06",
+      "time": "13:30",
+      "venue": "Schadhölzli, Dietwil - 1",
+      "home": {
+        "name": "Eibuselection CF",
+        "teamId": 60791,
+        "clubId": 2556,
+        "logo": "https://blob.football.ch/logos/Verein/2556.gif"
+      },
+      "away": {
+        "name": "FC Walchwil",
+        "teamId": 43659,
+        "clubId": 2646,
+        "logo": "https://blob.football.ch/logos/Verein/2646.gif"
+      },
+      "score": {
+        "home": 3,
+        "away": 2
+      },
+      "halftime": {
+        "home": 1,
+        "away": 2
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 912461,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 11,
+          "stoppage": 0,
+          "minuteRaw": "11'",
+          "label": "Tor Walchwil",
+          "detail": "0:1Torschütze Neil Hager",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Neil Hager"
+        },
+        {
+          "eventId": 1,
+          "roleId": 603804,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 23,
+          "stoppage": 0,
+          "minuteRaw": "23'",
+          "label": "Tor Eibuselection CF",
+          "detail": "1:1Torschütze Lukas Müller",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Lukas Müller"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1280521,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 34,
+          "stoppage": 0,
+          "minuteRaw": "34'",
+          "label": "Tor Walchwil",
+          "detail": "1:2Torschütze Egor Goriunov",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Egor Goriunov"
+        },
+        {
+          "eventId": 1,
+          "roleId": 603804,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 63,
+          "stoppage": 0,
+          "minuteRaw": "63'",
+          "label": "Tor Eibuselection CF",
+          "detail": "2:2Torschütze Lukas Müller",
+          "runningScore": {
+            "home": 2,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Lukas Müller"
+        },
+        {
+          "eventId": 1,
+          "roleId": 919334,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Tor Eibuselection CF",
+          "detail": "3:2Torschütze Agon Gashi",
+          "runningScore": {
+            "home": 3,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Agon Gashi"
+        },
+        {
+          "eventId": 3,
+          "roleId": 837765,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 84,
+          "stoppage": 0,
+          "minuteRaw": "84'",
+          "label": "Verwarnung Sven Truttmann (Walchwil)",
+          "detail": ""
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "Eibuselection CF",
+          "starters": [
+            {
+              "personId": 790274,
+              "roleId": 885388,
+              "number": 99,
+              "name": "Michael Rieder",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 741783,
+              "roleId": 823024,
+              "number": 3,
+              "name": "Levin Peter",
+              "captain": true,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 853454,
+              "roleId": 964163,
+              "number": 21,
+              "name": "Jean Marc Niederberger",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 921553,
+              "roleId": 1049456,
+              "number": 95,
+              "name": "Patrick Lang",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 582878,
+              "roleId": 614480,
+              "number": 8,
+              "name": "Enea Nosetti",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 719660,
+              "roleId": 795041,
+              "number": 96,
+              "name": "Marco Schnüriger",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 817583,
+              "roleId": 919334,
+              "number": 10,
+              "name": "Agon Gashi",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "70'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 917704,
+              "roleId": 1044617,
+              "number": 28,
+              "name": "Roger Müller",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1140935,
+              "roleId": 1320904,
+              "number": 23,
+              "name": "Dario Röösli",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 573915,
+              "roleId": 603804,
+              "number": 2,
+              "name": "Lukas Müller",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "63'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "23'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 767731,
+              "roleId": 856988,
+              "number": 30,
+              "name": "Fabio Földes",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 558672,
+              "roleId": 585421,
+              "number": 1,
+              "name": "Joel Lang",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 783924,
+              "roleId": 877169,
+              "number": 22,
+              "name": "Olivier Laborgne",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1045880,
+              "roleId": 1203749,
+              "number": 32,
+              "name": "Maurice Dober",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 824060,
+              "roleId": 927454,
+              "number": 7,
+              "name": "Cédric Jenni",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 863186,
+              "name": "Yanic Beetschen"
+            },
+            {
+              "personId": 300551,
+              "name": "Sascha Frey"
+            },
+            {
+              "personId": 719660,
+              "name": "Marco Schnüriger"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "FC Walchwil",
+          "starters": [
+            {
+              "personId": 749653,
+              "roleId": 833150,
+              "number": 1,
+              "name": "Dale Hager",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1010472,
+              "roleId": 1159586,
+              "number": 19,
+              "name": "Gian Pietro Peyer",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 890128,
+              "roleId": 1010101,
+              "number": 5,
+              "name": "Elias Hürlimann",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 898157,
+              "roleId": 1020652,
+              "number": 4,
+              "name": "Silvan Kamer",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 726786,
+              "roleId": 803361,
+              "number": 11,
+              "name": "Simon Fuchs",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1239741,
+              "roleId": 1449325,
+              "number": 14,
+              "name": "Yaroslav Panov",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1550415,
+              "roleId": 1845933,
+              "number": 21,
+              "name": "Jonas Schillig",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 776533,
+              "roleId": 912461,
+              "number": 10,
+              "name": "Neil Hager",
+              "captain": false,
+              "position": "Mittelfeld links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "11'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 822491,
+              "roleId": 925574,
+              "number": 20,
+              "name": "Martin Truttmann",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 876713,
+              "roleId": 992968,
+              "number": 12,
+              "name": "Bartu Cambel",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 812061,
+              "roleId": 912462,
+              "number": 9,
+              "name": "Remo Hürlimann",
+              "captain": true,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1524074,
+              "roleId": 1811880,
+              "number": 3,
+              "name": "Mathias Camenzind",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 723256,
+              "roleId": 799176,
+              "number": 15,
+              "name": "David Hürlimann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 753114,
+              "roleId": 837765,
+              "number": 22,
+              "name": "Sven Truttmann",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "84'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1108565,
+              "roleId": 1280521,
+              "number": 16,
+              "name": "Egor Goriunov",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "34'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 308338,
+              "name": "Vilson Simoni"
+            },
+            {
+              "personId": 964205,
+              "name": "Elia Meier"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Jonas Hürlimann"
+            },
+            {
+              "name": "Gregor Rust"
+            },
+            {
+              "name": "Hansruedi Nideröst"
+            },
+            {
+              "name": "Jonas Odermatt"
+            },
+            {
+              "name": "Robin Holzmann"
+            },
+            {
+              "name": "Max Winkelmann"
+            },
+            {
+              "name": "Frano Cubela"
+            }
+          ]
+        }
+      }
+    },
+    "4328065": {
+      "telegramId": 4328065,
+      "matchNo": 117113,
+      "competition": "Meisterschaft - 4. Liga / Gruppe 2",
+      "date": "2026-09-05",
+      "time": "18:00",
+      "venue": "Ehret, Hünenberg - Ehret",
+      "home": {
+        "name": "FC Hünenberg II",
+        "teamId": 50307,
+        "clubId": 2652,
+        "logo": "https://blob.football.ch/logos/Verein/2652.gif"
+      },
+      "away": {
+        "name": "FC Brunnen IV",
+        "teamId": 51023,
+        "clubId": 2205,
+        "logo": "https://blob.football.ch/logos/Verein/2205.gif"
+      },
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "halftime": {
+        "home": 2,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1369871,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 5,
+          "stoppage": 0,
+          "minuteRaw": "5'",
+          "label": "Tor Brunnen",
+          "detail": "0:1Torschütze Vehbo Lekic",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Vehbo Lekic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 693205,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 20,
+          "stoppage": 0,
+          "minuteRaw": "20'",
+          "label": "Tor Hünenberg",
+          "detail": "1:1Torschütze Danijel Damljanovic",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Danijel Damljanovic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1327737,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 25,
+          "stoppage": 0,
+          "minuteRaw": "25'",
+          "label": "Tor Hünenberg",
+          "detail": "2:1Torschütze Adin Nasufovic",
+          "runningScore": {
+            "home": 2,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Adin Nasufovic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 646440,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 62,
+          "stoppage": 0,
+          "minuteRaw": "62'",
+          "label": "Tor Hünenberg",
+          "detail": "3:1Torschütze Emir Mehmedovic",
+          "runningScore": {
+            "home": 3,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Emir Mehmedovic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1200295,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 89,
+          "stoppage": 0,
+          "minuteRaw": "89'",
+          "label": "Tor Hünenberg",
+          "detail": "4:1Torschütze Nikola Damljanovic",
+          "runningScore": {
+            "home": 4,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Nikola Damljanovic"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Hünenberg II",
+          "starters": [
+            {
+              "personId": 1049953,
+              "roleId": 1208586,
+              "number": 1,
+              "name": "Noah Schwegler",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 607514,
+              "roleId": 646440,
+              "number": 18,
+              "name": "Emir Mehmedovic",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "62'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 922058,
+              "roleId": 1050153,
+              "number": 3,
+              "name": "Marvin Halter",
+              "captain": false,
+              "position": "Verteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 48408,
+              "roleId": 48410,
+              "number": 17,
+              "name": "Alen Rako",
+              "captain": false,
+              "position": "Verteidigung mitte",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 902331,
+              "roleId": 1025605,
+              "number": 6,
+              "name": "Rino Mohanathas",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1146221,
+              "roleId": 1327737,
+              "number": 10,
+              "name": "Adin Nasufovic",
+              "captain": true,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "25'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1038372,
+              "roleId": 1193890,
+              "number": 16,
+              "name": "Marc Brogli",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1356590,
+              "roleId": 1597807,
+              "number": 7,
+              "name": "Tobias Unternährer",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 84327,
+              "roleId": 84327,
+              "number": 14,
+              "name": "Mathias Eisenegger",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 644347,
+              "roleId": 693205,
+              "number": 13,
+              "name": "Danijel Damljanovic",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "20'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 881377,
+              "roleId": 999600,
+              "number": 9,
+              "name": "Sebastian Meister",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1072559,
+              "roleId": 1236040,
+              "number": 20,
+              "name": "Arlind Krasniqi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 855501,
+              "roleId": 966689,
+              "number": 4,
+              "name": "Joschua Schwizer",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1042995,
+              "roleId": 1200295,
+              "number": 5,
+              "name": "Nikola Damljanovic",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "89'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1044031,
+              "roleId": 1201729,
+              "number": 11,
+              "name": "Christian Perez Vega",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 48408,
+              "name": "Alen Rako"
+            },
+            {
+              "personId": 83669,
+              "name": "Anto Barac"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Nikola Damljanovic"
+            },
+            {
+              "name": "Aurel Baumann"
+            },
+            {
+              "name": "Kevin Candinas"
+            },
+            {
+              "name": "Zoran Dosic"
+            },
+            {
+              "name": "Tim Benjamin Schwizer"
+            },
+            {
+              "name": "Livio Stocker"
+            },
+            {
+              "name": "Marvin Walker"
+            },
+            {
+              "name": "Michael Werder"
+            },
+            {
+              "name": "Gjejson Ndrecaj"
+            },
+            {
+              "name": "Djan Luca Huwyler"
+            },
+            {
+              "name": "David Dubovac"
+            },
+            {
+              "name": "Milos Andelovic"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Brunnen IV",
+          "starters": [
+            {
+              "personId": 924133,
+              "roleId": 1052710,
+              "number": 73,
+              "name": "Daris Celic",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 973609,
+              "roleId": 1113477,
+              "number": 21,
+              "name": "Ivan Milardovic",
+              "captain": false,
+              "position": "Verteidigung vorne",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1549379,
+              "roleId": 1844724,
+              "number": 17,
+              "name": "Maithem Abd Al Sada",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1133090,
+              "roleId": 1310496,
+              "number": 5,
+              "name": "Belmin Lekic",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1042961,
+              "roleId": 1200252,
+              "number": 3,
+              "name": "Aldin Lekikj",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1133094,
+              "roleId": 1310500,
+              "number": 12,
+              "name": "Haris Maloski",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 951070,
+              "roleId": 1086638,
+              "number": 8,
+              "name": "Nikola Kojic",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 868137,
+              "roleId": 982711,
+              "number": 14,
+              "name": "Stiv Jovanovic",
+              "captain": true,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 888883,
+              "roleId": 1008531,
+              "number": 10,
+              "name": "Tarik Jusufovic",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1091452,
+              "roleId": 1259542,
+              "number": 77,
+              "name": "Neris Shkrijelj",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1178854,
+              "roleId": 1369871,
+              "number": 9,
+              "name": "Vehbo Lekic",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "5'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1348157,
+              "roleId": 1587787,
+              "number": 26,
+              "name": "Filip Lozic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 990217,
+              "roleId": 1133720,
+              "number": 18,
+              "name": "Lejs Dacic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1549373,
+              "roleId": 1844716,
+              "number": 13,
+              "name": "Bilal Lepenica",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1076398,
+              "roleId": 1241495,
+              "number": 64,
+              "name": "Fernando Mehmeti",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 939631,
+              "roleId": 1071827,
+              "number": 25,
+              "name": "Ensar Halilovic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1373503,
+              "roleId": 1617939,
+              "number": 19,
+              "name": "Vedad Neradin",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 899631,
+              "name": "Enis Seen"
+            },
+            {
+              "personId": 989226,
+              "name": "Zeljko Mraovic"
+            }
+          ],
+          "absent": []
         }
       }
     },
