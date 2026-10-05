@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70472&a=mrr",
-  "collectedAt": "2026-09-28T12:38:19.927Z",
+  "collectedAt": "2026-10-05T07:10:17.839Z",
   "matches": [
     {
       "telegramId": 4328848,
@@ -143,21 +143,6 @@
       "section": "5. Liga - Gruppe 5"
     },
     {
-      "telegramId": 4328849,
-      "matchNo": 117896,
-      "time": "18:00",
-      "home": "FC Luzern II",
-      "away": "FC Horw III",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": 1,
-      "awayGoals": 7,
-      "played": true,
-      "note": null,
-      "date": "2026-08-29",
-      "section": "5. Liga - Gruppe 5"
-    },
-    {
       "telegramId": 4328850,
       "matchNo": 117897,
       "time": "18:00",
@@ -167,6 +152,21 @@
       "awayTier": null,
       "homeGoals": 2,
       "awayGoals": 2,
+      "played": true,
+      "note": null,
+      "date": "2026-08-29",
+      "section": "5. Liga - Gruppe 5"
+    },
+    {
+      "telegramId": 4328849,
+      "matchNo": 117896,
+      "time": "18:00",
+      "home": "FC Luzern II",
+      "away": "FC Horw III",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": 1,
+      "awayGoals": 7,
       "played": true,
       "note": null,
       "date": "2026-08-29",
@@ -233,21 +233,6 @@
       "section": "5. Liga - Gruppe 5"
     },
     {
-      "telegramId": 4328854,
-      "matchNo": 117901,
-      "time": "17:00",
-      "home": "FC Rothenburg III",
-      "away": "FC Luzern II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": 2,
-      "awayGoals": 1,
-      "played": true,
-      "note": null,
-      "date": "2026-09-06",
-      "section": "5. Liga - Gruppe 5"
-    },
-    {
       "telegramId": 4328856,
       "matchNo": 117903,
       "time": "17:00",
@@ -256,6 +241,21 @@
       "homeTier": null,
       "awayTier": null,
       "homeGoals": 1,
+      "awayGoals": 1,
+      "played": true,
+      "note": null,
+      "date": "2026-09-06",
+      "section": "5. Liga - Gruppe 5"
+    },
+    {
+      "telegramId": 4328854,
+      "matchNo": 117901,
+      "time": "17:00",
+      "home": "FC Rothenburg III",
+      "away": "FC Luzern II",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": 2,
       "awayGoals": 1,
       "played": true,
       "note": null,
@@ -428,21 +428,6 @@
       "section": "5. Liga - Gruppe 5"
     },
     {
-      "telegramId": 4328873,
-      "matchNo": 117920,
-      "time": "20:00",
-      "home": "FC Eschenbach III",
-      "away": "Hildisrieder SV",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-02",
-      "section": "5. Liga - Gruppe 5"
-    },
-    {
       "telegramId": 4328871,
       "matchNo": 117918,
       "time": "18:00",
@@ -450,9 +435,9 @@
       "away": "FC Horw III",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "played": true,
       "note": null,
       "date": "2026-10-03",
       "section": "5. Liga - Gruppe 5"
@@ -465,9 +450,9 @@
       "away": "SC Eich",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 1,
+      "awayGoals": 4,
+      "played": true,
       "note": null,
       "date": "2026-10-04",
       "section": "5. Liga - Gruppe 5"
@@ -728,11 +713,11 @@
       "section": "5. Liga - Gruppe 5"
     },
     {
-      "telegramId": 4328891,
-      "matchNo": 117938,
+      "telegramId": 4328893,
+      "matchNo": 117940,
       "time": null,
-      "home": "FC Malters b",
-      "away": "FC Eschenbach III",
+      "home": "FC Horw III",
+      "away": "FC Gunzwil III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -743,11 +728,11 @@
       "section": "5. Liga - Gruppe 5"
     },
     {
-      "telegramId": 4328893,
-      "matchNo": 117940,
+      "telegramId": 4328891,
+      "matchNo": 117938,
       "time": null,
-      "home": "FC Horw III",
-      "away": "FC Gunzwil III",
+      "home": "FC Malters b",
+      "away": "FC Eschenbach III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -953,11 +938,11 @@
       "section": "5. Liga - Gruppe 5"
     },
     {
-      "telegramId": 4328908,
-      "matchNo": 117955,
+      "telegramId": 4328905,
+      "matchNo": 117952,
       "time": null,
-      "home": "FC Eschenbach III",
-      "away": "FC Rothenburg III",
+      "home": "FC Horw III",
+      "away": "FC Malters b",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -983,11 +968,11 @@
       "section": "5. Liga - Gruppe 5"
     },
     {
-      "telegramId": 4328905,
-      "matchNo": 117952,
+      "telegramId": 4328908,
+      "matchNo": 117955,
       "time": null,
-      "home": "FC Horw III",
-      "away": "FC Malters b",
+      "home": "FC Eschenbach III",
+      "away": "FC Rothenburg III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1253,11 +1238,11 @@
       "section": "5. Liga - Gruppe 5"
     },
     {
-      "telegramId": 4328925,
-      "matchNo": 117972,
+      "telegramId": 4328927,
+      "matchNo": 117974,
       "time": null,
-      "home": "FC Malters b",
-      "away": "FC Alpnach b",
+      "home": "FC Horw III",
+      "away": "FC Eschenbach III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1268,11 +1253,11 @@
       "section": "5. Liga - Gruppe 5"
     },
     {
-      "telegramId": 4328927,
-      "matchNo": 117974,
+      "telegramId": 4328925,
+      "matchNo": 117972,
       "time": null,
-      "home": "FC Horw III",
-      "away": "FC Eschenbach III",
+      "home": "FC Malters b",
+      "away": "FC Alpnach b",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1409,15 +1394,15 @@
       "team": "FC Eschenbach III",
       "withdrawn": false,
       "clubPageId": 352,
-      "played": 5,
-      "wins": 5,
+      "played": 6,
+      "wins": 6,
       "draws": 0,
       "losses": 0,
       "bonus": "(3)",
-      "goalsFor": 26,
+      "goalsFor": 29,
       "goalsAgainst": 7,
-      "goalDiff": 19,
-      "points": 15,
+      "goalDiff": 22,
+      "points": 18,
       "remark": null,
       "lineBelow": true,
       "_clubTeams": [
@@ -1801,15 +1786,15 @@
       "team": "FC Horw III",
       "withdrawn": false,
       "clubPageId": 356,
-      "played": 5,
+      "played": 6,
       "wins": 4,
-      "draws": 0,
+      "draws": 1,
       "losses": 1,
       "bonus": "(2)",
-      "goalsFor": 27,
-      "goalsAgainst": 11,
+      "goalsFor": 30,
+      "goalsAgainst": 14,
       "goalDiff": 16,
-      "points": 12,
+      "points": 13,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -2066,15 +2051,15 @@
       "team": "SC Eich",
       "withdrawn": false,
       "clubPageId": 390,
-      "played": 5,
-      "wins": 3,
+      "played": 6,
+      "wins": 4,
       "draws": 1,
       "losses": 1,
       "bonus": "(2)",
-      "goalsFor": 18,
-      "goalsAgainst": 12,
-      "goalDiff": 6,
-      "points": 10,
+      "goalsFor": 22,
+      "goalsAgainst": 13,
+      "goalDiff": 9,
+      "points": 13,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -2167,7 +2152,7 @@
       "wins": 3,
       "draws": 0,
       "losses": 2,
-      "bonus": "(7)",
+      "bonus": "(8)",
       "goalsFor": 13,
       "goalsAgainst": 5,
       "goalDiff": 8,
@@ -2419,17 +2404,126 @@
     },
     {
       "rank": 6,
+      "team": "FC Alpnach b",
+      "withdrawn": false,
+      "clubPageId": 336,
+      "played": 6,
+      "wins": 1,
+      "draws": 1,
+      "losses": 4,
+      "bonus": "(8)",
+      "goalsFor": 9,
+      "goalsAgainst": 26,
+      "goalDiff": -17,
+      "points": 4,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 60449,
+          "label": "Frauen 2. Liga | SG Obwalden I",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30719,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30717,
+          "label": "5. Liga a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30718,
+          "label": "5. Liga b",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 65301,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 45900,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30727,
+          "label": "Juniorinnen FF-14 (9v9) | SG Obwalden FF -14",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 78624,
+          "label": "Junioren D-7",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 56602,
+          "label": "Junioren D-7 | Team Obwalden UN 12",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30725,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 58111,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30728,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 71610,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 71099,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 56603,
+          "label": "Junioren G",
+          "orgId": 7,
+          "clubPageId": 336
+        }
+      ]
+    },
+    {
+      "rank": 7,
       "team": "Hildisrieder SV",
       "withdrawn": false,
       "clubPageId": 360,
-      "played": 5,
+      "played": 6,
       "wins": 1,
       "draws": 1,
-      "losses": 3,
-      "bonus": "(14)",
+      "losses": 4,
+      "bonus": "(15)",
       "goalsFor": 8,
-      "goalsAgainst": 18,
-      "goalDiff": -10,
+      "goalsAgainst": 21,
+      "goalDiff": -13,
       "points": 4,
       "remark": null,
       "lineBelow": false,
@@ -2539,7 +2633,7 @@
       ]
     },
     {
-      "rank": 7,
+      "rank": 8,
       "team": "FC Luzern II",
       "withdrawn": false,
       "clubPageId": 363,
@@ -2582,7 +2676,7 @@
       ]
     },
     {
-      "rank": 8,
+      "rank": 9,
       "team": "FC Malters b",
       "withdrawn": false,
       "clubPageId": 367,
@@ -2781,127 +2875,18 @@
       ]
     },
     {
-      "rank": 9,
-      "team": "FC Alpnach b",
-      "withdrawn": false,
-      "clubPageId": 336,
-      "played": 5,
-      "wins": 1,
-      "draws": 0,
-      "losses": 4,
-      "bonus": "(8)",
-      "goalsFor": 6,
-      "goalsAgainst": 23,
-      "goalDiff": -17,
-      "points": 3,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 60449,
-          "label": "Frauen 2. Liga | SG Obwalden I",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30719,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30717,
-          "label": "5. Liga a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30718,
-          "label": "5. Liga b",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 65301,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 45900,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30727,
-          "label": "Juniorinnen FF-14 (9v9) | SG Obwalden FF -14",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 78624,
-          "label": "Junioren D-7",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 56602,
-          "label": "Junioren D-7 | Team Obwalden UN 12",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30725,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 58111,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30728,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 71610,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 71099,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 56603,
-          "label": "Junioren G",
-          "orgId": 7,
-          "clubPageId": 336
-        }
-      ]
-    },
-    {
       "rank": 10,
       "team": "SC Emmen III",
       "withdrawn": false,
       "clubPageId": 349,
-      "played": 5,
+      "played": 6,
       "wins": 0,
       "draws": 1,
-      "losses": 4,
+      "losses": 5,
       "bonus": "(13)",
-      "goalsFor": 5,
-      "goalsAgainst": 23,
-      "goalDiff": -18,
+      "goalsFor": 6,
+      "goalsAgainst": 27,
+      "goalDiff": -21,
       "points": 1,
       "remark": null,
       "lineBelow": false,
@@ -3133,7 +3118,7 @@
       "club": "FC Horw"
     },
     {
-      "goals": 7,
+      "goals": 8,
       "name": "Haldi Roger",
       "club": "FC Eschenbach"
     },
@@ -3154,8 +3139,18 @@
     },
     {
       "goals": 4,
+      "name": "Ineichen Yanick",
+      "club": "FC Eschenbach"
+    },
+    {
+      "goals": 4,
       "name": "Kasper Kevin",
       "club": "FC Horw"
+    },
+    {
+      "goals": 4,
+      "name": "Marfurt Janis",
+      "club": "SC Eich"
     },
     {
       "goals": 4,
@@ -3174,18 +3169,8 @@
     },
     {
       "goals": 3,
-      "name": "Ineichen Yanick",
-      "club": "FC Eschenbach"
-    },
-    {
-      "goals": 3,
       "name": "Lisebach Simon",
       "club": "FC Gunzwil"
-    },
-    {
-      "goals": 3,
-      "name": "Marfurt Janis",
-      "club": "SC Eich"
     },
     {
       "goals": 3,
@@ -3201,6 +3186,11 @@
       "goals": 2,
       "name": "Ballazhi Jeton",
       "club": "FC Malters"
+    },
+    {
+      "goals": 2,
+      "name": "Bremgartner Jan",
+      "club": "SC Eich"
     },
     {
       "goals": 2,
@@ -3276,6 +3266,11 @@
       "goals": 1,
       "name": "Awuor Kevin",
       "club": "FC Alpnach"
+    },
+    {
+      "goals": 1,
+      "name": "Bijorac Dragan",
+      "club": "SC Emmen"
     },
     {
       "goals": 1,
@@ -3479,6 +3474,11 @@
     },
     {
       "goals": 1,
+      "name": "Siegrist Janik",
+      "club": "SC Eich"
+    },
+    {
+      "goals": 1,
       "name": "Spiess Simon",
       "club": "FC Rothenburg"
     },
@@ -3511,6 +3511,11 @@
       "goals": 1,
       "name": "Wiget mischa",
       "club": "SC Emmen"
+    },
+    {
+      "goals": 1,
+      "name": "Zemp Nevio",
+      "club": "FC Eschenbach"
     }
   ],
   "dossiers": [
@@ -3862,7 +3867,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328864,
           "matchNo": 117911,
           "status": null,
           "date": "2026-09-25",
@@ -3888,7 +3893,7 @@
         {
           "telegramId": null,
           "matchNo": 117920,
-          "status": null,
+          "status": "Forfait",
           "date": "2026-10-02",
           "time": "20:00",
           "home": {
@@ -3905,9 +3910,9 @@
             "clubPageId": 360,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "played": true
         },
         {
           "telegramId": null,
@@ -3997,6 +4002,30 @@
           "away": {
             "name": "FC Eschenbach III",
             "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 710868,
+          "status": null,
+          "date": "2027-03-12",
+          "time": "20:30",
+          "home": {
+            "name": "SC Buochs III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "away": {
+            "name": "FC Eschenbach III",
+            "tier": 5,
             "own": true,
             "clubPageId": null,
             "orgId": null
@@ -5448,7 +5477,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4405887,
           "matchNo": 515114,
           "status": null,
           "date": "2026-09-30",
@@ -5467,9 +5496,9 @@
             "clubPageId": 383,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 7,
+          "awayGoals": 5,
+          "played": true
         },
         {
           "telegramId": null,
@@ -5491,9 +5520,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
         },
         {
           "telegramId": null,
@@ -6062,9 +6091,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "played": true
         },
         {
           "telegramId": null,
@@ -6896,7 +6925,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4405894,
           "matchNo": 515121,
           "status": null,
           "date": "2026-09-30",
@@ -6915,9 +6944,9 @@
             "clubPageId": 334,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 6,
+          "played": true
         },
         {
           "telegramId": null,
@@ -7234,6 +7263,565 @@
       ]
     },
     {
+      "team": "FC Alpnach b",
+      "clubPageId": 336,
+      "orgId": 7,
+      "teamId": 30718,
+      "teamLabel": "5. Liga b",
+      "clubNumber": 2302,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2302.gif",
+      "clubTeams": [
+        {
+          "teamId": 60449,
+          "label": "Frauen 2. Liga | SG Obwalden I",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30719,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30717,
+          "label": "5. Liga a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30718,
+          "label": "5. Liga b",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 65301,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 45900,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30727,
+          "label": "Juniorinnen FF-14 (9v9) | SG Obwalden FF -14",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 78624,
+          "label": "Junioren D-7",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 56602,
+          "label": "Junioren D-7 | Team Obwalden UN 12",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30725,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 58111,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 30728,
+          "label": "Junioren F a",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 71610,
+          "label": "Junioren F b",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 71099,
+          "label": "Junioren F c",
+          "orgId": 7,
+          "clubPageId": 336
+        },
+        {
+          "teamId": 56603,
+          "label": "Junioren G",
+          "orgId": 7,
+          "clubPageId": 336
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4328844,
+          "matchNo": 117891,
+          "status": null,
+          "date": "2026-08-22",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Luzern II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 363,
+            "orgId": 7
+          },
+          "homeGoals": 0,
+          "awayGoals": 6,
+          "played": true
+        },
+        {
+          "telegramId": 4374826,
+          "matchNo": 512488,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:15",
+          "home": {
+            "name": "FC Alpnach b",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Schwyz II",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 334,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4328853,
+          "matchNo": 117900,
+          "status": null,
+          "date": "2026-08-29",
+          "time": "20:15",
+          "home": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Rothenburg III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 373,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4328855,
+          "matchNo": 117902,
+          "status": null,
+          "date": "2026-09-06",
+          "time": "16:00",
+          "home": {
+            "name": "FC Eschenbach III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 352,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 9,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4328862,
+          "matchNo": 117909,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Hildisrieder SV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 360,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 4,
+          "played": true
+        },
+        {
+          "telegramId": 4328866,
+          "matchNo": 117913,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "20:00",
+          "home": {
+            "name": "FC Gunzwil III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 353,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 4,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117918,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Horw III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117924,
+          "status": null,
+          "date": "2026-10-10",
+          "time": "19:30",
+          "home": {
+            "name": "SC Eich",
+            "tier": null,
+            "own": false,
+            "clubPageId": 390,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117927,
+          "status": null,
+          "date": "2026-10-17",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Malters b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 367,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117935,
+          "status": null,
+          "date": "2026-10-25",
+          "time": "16:30",
+          "home": {
+            "name": "SC Emmen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 349,
+            "orgId": 4
+          },
+          "away": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117936,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "18:00",
+          "home": {
+            "name": "FC Luzern II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 363,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117945,
+          "status": null,
+          "date": "2027-04-17",
+          "time": "20:15",
+          "home": {
+            "name": "FC Rothenburg III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 373,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117947,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Eschenbach III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 352,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117954,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "20:00",
+          "home": {
+            "name": "Hildisrieder SV",
+            "tier": null,
+            "own": false,
+            "clubPageId": 360,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117958,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Gunzwil III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 353,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117963,
+          "status": null,
+          "date": "2027-05-22",
+          "time": null,
+          "home": {
+            "name": "FC Horw III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117969,
+          "status": null,
+          "date": "2027-05-29",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Eich",
+            "tier": null,
+            "own": false,
+            "clubPageId": 390,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117972,
+          "status": null,
+          "date": "2027-06-05",
+          "time": null,
+          "home": {
+            "name": "FC Malters b",
+            "tier": null,
+            "own": false,
+            "clubPageId": 367,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117980,
+          "status": null,
+          "date": "2027-06-12",
+          "time": "18:00",
+          "home": {
+            "name": "FC Alpnach b",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Emmen III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 349,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
       "team": "Hildisrieder SV",
       "clubPageId": 360,
       "orgId": 7,
@@ -7515,7 +8103,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4405886,
           "matchNo": 515113,
           "status": null,
           "date": "2026-09-29",
@@ -7534,14 +8122,14 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "played": true
         },
         {
           "telegramId": null,
           "matchNo": 117920,
-          "status": null,
+          "status": "Forfait",
           "date": "2026-10-02",
           "time": "20:00",
           "home": {
@@ -7558,9 +8146,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "played": true
         },
         {
           "telegramId": null,
@@ -8032,7 +8620,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328864,
           "matchNo": 117911,
           "status": null,
           "date": "2026-09-25",
@@ -8729,7 +9317,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4405888,
           "matchNo": 515115,
           "status": null,
           "date": "2026-09-29",
@@ -8748,9 +9336,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 6,
+          "played": true
         },
         {
           "telegramId": null,
@@ -9059,565 +9647,6 @@
             "own": true,
             "clubPageId": null,
             "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "FC Alpnach b",
-      "clubPageId": 336,
-      "orgId": 7,
-      "teamId": 30718,
-      "teamLabel": "5. Liga b",
-      "clubNumber": 2302,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2302.gif",
-      "clubTeams": [
-        {
-          "teamId": 60449,
-          "label": "Frauen 2. Liga | SG Obwalden I",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30719,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30717,
-          "label": "5. Liga a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30718,
-          "label": "5. Liga b",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 65301,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 45900,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30727,
-          "label": "Juniorinnen FF-14 (9v9) | SG Obwalden FF -14",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 78624,
-          "label": "Junioren D-7",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 56602,
-          "label": "Junioren D-7 | Team Obwalden UN 12",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30725,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 58111,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 30728,
-          "label": "Junioren F a",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 71610,
-          "label": "Junioren F b",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 71099,
-          "label": "Junioren F c",
-          "orgId": 7,
-          "clubPageId": 336
-        },
-        {
-          "teamId": 56603,
-          "label": "Junioren G",
-          "orgId": 7,
-          "clubPageId": 336
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4328844,
-          "matchNo": 117891,
-          "status": null,
-          "date": "2026-08-22",
-          "time": "18:00",
-          "home": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Luzern II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 363,
-            "orgId": 7
-          },
-          "homeGoals": 0,
-          "awayGoals": 6,
-          "played": true
-        },
-        {
-          "telegramId": 4374826,
-          "matchNo": 512488,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:15",
-          "home": {
-            "name": "FC Alpnach b",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Schwyz II",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 334,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4328853,
-          "matchNo": 117900,
-          "status": null,
-          "date": "2026-08-29",
-          "time": "20:15",
-          "home": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Rothenburg III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 373,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": 4328855,
-          "matchNo": 117902,
-          "status": null,
-          "date": "2026-09-06",
-          "time": "16:00",
-          "home": {
-            "name": "FC Eschenbach III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 352,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 9,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4328862,
-          "matchNo": 117909,
-          "status": null,
-          "date": "2026-09-12",
-          "time": "18:00",
-          "home": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "Hildisrieder SV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 360,
-            "orgId": 7
-          },
-          "homeGoals": 2,
-          "awayGoals": 4,
-          "played": true
-        },
-        {
-          "telegramId": 4328866,
-          "matchNo": 117913,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "20:00",
-          "home": {
-            "name": "FC Gunzwil III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 353,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 4,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117918,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "18:00",
-          "home": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Horw III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117924,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "19:30",
-          "home": {
-            "name": "SC Eich",
-            "tier": null,
-            "own": false,
-            "clubPageId": 390,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117927,
-          "status": null,
-          "date": "2026-10-17",
-          "time": "18:00",
-          "home": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Malters b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 367,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117935,
-          "status": null,
-          "date": "2026-10-25",
-          "time": "16:30",
-          "home": {
-            "name": "SC Emmen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 349,
-            "orgId": 4
-          },
-          "away": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117936,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "18:00",
-          "home": {
-            "name": "FC Luzern II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 363,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117945,
-          "status": null,
-          "date": "2027-04-17",
-          "time": "20:15",
-          "home": {
-            "name": "FC Rothenburg III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 373,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117947,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "18:00",
-          "home": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Eschenbach III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 352,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117954,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "20:00",
-          "home": {
-            "name": "Hildisrieder SV",
-            "tier": null,
-            "own": false,
-            "clubPageId": 360,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117958,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "18:00",
-          "home": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Gunzwil III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 353,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117963,
-          "status": null,
-          "date": "2027-05-22",
-          "time": null,
-          "home": {
-            "name": "FC Horw III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117969,
-          "status": null,
-          "date": "2027-05-29",
-          "time": "18:00",
-          "home": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Eich",
-            "tier": null,
-            "own": false,
-            "clubPageId": 390,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117972,
-          "status": null,
-          "date": "2027-06-05",
-          "time": null,
-          "home": {
-            "name": "FC Malters b",
-            "tier": null,
-            "own": false,
-            "clubPageId": 367,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117980,
-          "status": null,
-          "date": "2027-06-12",
-          "time": "18:00",
-          "home": {
-            "name": "FC Alpnach b",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Emmen III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 349,
-            "orgId": 4
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -10040,9 +10069,9 @@
             "clubPageId": 390,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 4,
+          "played": true
         },
         {
           "telegramId": null,
@@ -30625,8 +30654,66 @@
         "home": 3,
         "away": 0
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 1,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1054295,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 41,
+          "stoppage": 0,
+          "minuteRaw": "41'",
+          "label": "Tor Eschenbach",
+          "detail": "1:0Torschütze Yanick Ineichen",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Yanick Ineichen"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1049348,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 74,
+          "stoppage": 0,
+          "minuteRaw": "74'",
+          "label": "Tor Eschenbach",
+          "detail": "2:0Torschütze Nevio Zemp",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Nevio Zemp"
+        },
+        {
+          "eventId": 1,
+          "roleId": 558677,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 81,
+          "stoppage": 0,
+          "minuteRaw": "81'",
+          "label": "Tor Eschenbach",
+          "detail": "3:0Torschütze Roger Haldi",
+          "runningScore": {
+            "home": 3,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Roger Haldi"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Eschenbach III",
@@ -30708,7 +30795,12 @@
               "name": "Yanick Ineichen",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "41'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -30738,7 +30830,12 @@
               "name": "Roger Haldi",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "81'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -30770,7 +30867,12 @@
               "name": "Nevio Zemp",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "74'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -33259,6 +33361,808 @@
             }
           ],
           "absent": []
+        }
+      }
+    },
+    "4328870": {
+      "telegramId": 4328870,
+      "matchNo": 117917,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 5",
+      "date": "2026-10-04",
+      "time": "16:30",
+      "venue": "Sportanlage Feldbreite, Emmen - Rossmoos (Kunststoffrasen)",
+      "home": {
+        "name": "SC Emmen III",
+        "teamId": 30875,
+        "clubId": 2509,
+        "logo": "https://blob.football.ch/logos/Verein/2509.gif"
+      },
+      "away": {
+        "name": "SC Eich",
+        "teamId": 31457,
+        "clubId": 2552,
+        "logo": "https://blob.football.ch/logos/Verein/2552.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 4
+      },
+      "halftime": null,
+      "events": [],
+      "lineups": {
+        "home": {
+          "team": "SC Emmen III",
+          "starters": [
+            {
+              "personId": 1477703,
+              "roleId": 1750882,
+              "number": 1,
+              "name": "Marvin Rieke",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 61193,
+              "roleId": 61195,
+              "number": 12,
+              "name": "Arton Ramosaj",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 784826,
+              "roleId": 878407,
+              "number": 17,
+              "name": "Fabian Lipp",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 877962,
+              "roleId": 994947,
+              "number": 10,
+              "name": "Michael Büchler",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 617488,
+              "roleId": 659005,
+              "number": 18,
+              "name": "Luca Hodel",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 958303,
+              "roleId": 1096454,
+              "number": 6,
+              "name": "Pino Wyss",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 616818,
+              "roleId": 658266,
+              "number": 15,
+              "name": "Matthias Köpfli",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1011802,
+              "roleId": 1161192,
+              "number": 11,
+              "name": "Raul Buchs",
+              "captain": true,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1012504,
+              "roleId": 1162084,
+              "number": 9,
+              "name": "Noah Pascal Koch",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 955330,
+              "roleId": 1092506,
+              "number": 23,
+              "name": "Niklas Lack",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 40137,
+              "roleId": 40140,
+              "number": 20,
+              "name": "Dragan Bijorac",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1002198,
+              "roleId": 1148764,
+              "number": 16,
+              "name": "Vinzenz Egli",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1545728,
+              "roleId": 1840218,
+              "number": 4,
+              "name": "Sandro Bürli",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 784826,
+              "name": "Fabian Lipp"
+            },
+            {
+              "personId": 1011802,
+              "name": "Raul Buchs"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "SC Eich",
+          "starters": [
+            {
+              "personId": 874903,
+              "roleId": 990343,
+              "number": 1,
+              "name": "Semih Özcan",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 997234,
+              "roleId": 1142158,
+              "number": 8,
+              "name": "Luca Blum",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1104324,
+              "roleId": 1275342,
+              "number": 19,
+              "name": "Joshua Bleuler",
+              "captain": false,
+              "position": "Verteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 890117,
+              "roleId": 1010090,
+              "number": 6,
+              "name": "Marco Roos",
+              "captain": false,
+              "position": "Verteidigung mitte",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 998772,
+              "roleId": 1144184,
+              "number": 11,
+              "name": "David Roos",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 841446,
+              "roleId": 948220,
+              "number": 10,
+              "name": "Raphael Estermann",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 860355,
+              "roleId": 972590,
+              "number": 16,
+              "name": "Jan Bremgartner",
+              "captain": true,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 997322,
+              "roleId": 1142250,
+              "number": 12,
+              "name": "Janik Siegrist",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1038742,
+              "roleId": 1194346,
+              "number": 4,
+              "name": "Leon Affentranger",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 859422,
+              "roleId": 971488,
+              "number": 20,
+              "name": "Janis Marfurt",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1157473,
+              "roleId": 1341187,
+              "number": 14,
+              "name": "Mikele Negasi",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 963004,
+              "roleId": 1101520,
+              "number": 3,
+              "name": "Renato Inderwildi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1439651,
+              "roleId": 1702340,
+              "number": 9,
+              "name": "Justin Huber",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1025769,
+              "roleId": 1177444,
+              "number": 7,
+              "name": "Julian Estermann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 997233,
+              "roleId": 1142157,
+              "number": 18,
+              "name": "Melvin Gächter",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 851324,
+              "name": "Matthias Estermann"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Fernando Blatter"
+            },
+            {
+              "name": "Raphael Stocker"
+            },
+            {
+              "name": "Linus Häller"
+            },
+            {
+              "name": "Ruben Lustenberger"
+            },
+            {
+              "name": "Gianni Blatter"
+            },
+            {
+              "name": "Cyrill Huber"
+            }
+          ]
+        }
+      }
+    },
+    "4328871": {
+      "telegramId": 4328871,
+      "matchNo": 117918,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 5",
+      "date": "2026-10-03",
+      "time": "18:00",
+      "venue": "Städerried, Alpnachstad - Kunststoffrasen (1)",
+      "home": {
+        "name": "FC Alpnach b",
+        "teamId": 30718,
+        "clubId": 2302,
+        "logo": "https://blob.football.ch/logos/Verein/2302.gif"
+      },
+      "away": {
+        "name": "FC Horw III",
+        "teamId": 55486,
+        "clubId": 2516,
+        "logo": "https://blob.football.ch/logos/Verein/2516.gif"
+      },
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "halftime": null,
+      "events": [],
+      "lineups": {
+        "home": {
+          "team": "FC Alpnach b",
+          "starters": [
+            {
+              "personId": 740741,
+              "roleId": 821545,
+              "number": 28,
+              "name": "Mario Christen",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 954032,
+              "roleId": 1090676,
+              "number": 13,
+              "name": "Mike Wallimann",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 930555,
+              "roleId": 1061028,
+              "number": 3,
+              "name": "Kevin Awuor",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 870632,
+              "roleId": 985516,
+              "number": 5,
+              "name": "Simon Stöckli",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 998127,
+              "roleId": 1143357,
+              "number": 2,
+              "name": "Till Limacher",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 954038,
+              "roleId": 1090684,
+              "number": 4,
+              "name": "Tim Theiler",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 958169,
+              "roleId": 1096280,
+              "number": 6,
+              "name": "Matthias Zink",
+              "captain": true,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1486615,
+              "roleId": 1762640,
+              "number": 7,
+              "name": "Aurel Niclas Spichtig",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1256986,
+              "roleId": 1472461,
+              "number": 10,
+              "name": "Enea Spichtig",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 875745,
+              "roleId": 991428,
+              "number": 24,
+              "name": "Malo Delacour",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1081789,
+              "roleId": 1248080,
+              "number": 14,
+              "name": "Nils Dahinden",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1054985,
+              "roleId": 1214838,
+              "number": 15,
+              "name": "Sven Lüthold",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 617949,
+              "roleId": 659599,
+              "number": 23,
+              "name": "Dimitrije Savic",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1081791,
+              "roleId": 1248082,
+              "number": 17,
+              "name": "Felipe Pombinho Pereira",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 893691,
+              "roleId": 1014821,
+              "number": 9,
+              "name": "Simon Roth",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 792483,
+              "roleId": 888617,
+              "number": 11,
+              "name": "Florian Durrer",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 952255,
+              "roleId": 1088411,
+              "number": 12,
+              "name": "Noah Zemp",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1082210,
+              "roleId": 1248536,
+              "number": 18,
+              "name": "Jonah Kasper",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 617949,
+              "name": "Dimitrije Savic"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Benjamin Kuster"
+            },
+            {
+              "name": "Nelio Gerig"
+            },
+            {
+              "name": "Bilal Habach"
+            },
+            {
+              "name": "Elia Ephraim Käser"
+            },
+            {
+              "name": "Nicola Melvin Imfeld"
+            },
+            {
+              "name": "Finn von Atzigen"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Horw III",
+          "starters": [
+            {
+              "personId": 899441,
+              "roleId": 1022237,
+              "number": 1,
+              "name": "Patrick Hänsli",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 814899,
+              "roleId": 915678,
+              "number": 18,
+              "name": "Niklas Ammann",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 744221,
+              "roleId": 826066,
+              "number": 6,
+              "name": "Livio Lang",
+              "captain": true,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 891086,
+              "roleId": 1011274,
+              "number": 4,
+              "name": "Michael Holliger",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1108534,
+              "roleId": 1280490,
+              "number": 3,
+              "name": "Francesco Iacovo",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 722014,
+              "roleId": 797761,
+              "number": 11,
+              "name": "Mirlind Shala",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 950145,
+              "roleId": 1085315,
+              "number": 19,
+              "name": "Janis Bünter",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 744215,
+              "roleId": 826060,
+              "number": 15,
+              "name": "Ramon Müller",
+              "captain": false,
+              "position": "Mittelfeld rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 863383,
+              "roleId": 976481,
+              "number": 17,
+              "name": "Luca Bracchi",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 948313,
+              "roleId": 1082682,
+              "number": 10,
+              "name": "Alessandro Bracchi",
+              "captain": false,
+              "position": "Mittelfeld links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 720807,
+              "roleId": 796372,
+              "number": 77,
+              "name": "Romano Mazreku",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1037076,
+              "roleId": 1192347,
+              "number": 12,
+              "name": "Elia Hunziker",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1341210,
+              "roleId": 1579939,
+              "number": 5,
+              "name": "Patrick Holliger",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1192495,
+              "roleId": 1386939,
+              "number": 21,
+              "name": "Jan Schmid",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1079655,
+              "roleId": 1245531,
+              "number": 9,
+              "name": "Simon Felder",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1035845,
+              "roleId": 1190899,
+              "number": 20,
+              "name": "Sebastian Kämpfer",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 26765,
+              "name": "Giuseppe Curcio"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Milen Bosic"
+            },
+            {
+              "name": "Raimundo Krieger"
+            },
+            {
+              "name": "Diogo Antunes"
+            },
+            {
+              "name": "Noé Markutt"
+            },
+            {
+              "name": "Tim Meyer"
+            },
+            {
+              "name": "Valentin Gischig"
+            },
+            {
+              "name": "Kilian Kasper"
+            },
+            {
+              "name": "Kevin Kasper"
+            },
+            {
+              "name": "Carlos Miguel Da Silva Pinheiro"
+            }
+          ]
         }
       }
     },
@@ -42365,6 +43269,2536 @@
             {
               "personId": 561774,
               "name": "Adrian Lisebach"
+            }
+          ],
+          "absent": []
+        }
+      }
+    },
+    "4405886": {
+      "telegramId": 4405886,
+      "matchNo": 515113,
+      "competition": "Cup - Liga Cup 5. Liga - 1/16 - Final",
+      "date": "2026-09-29",
+      "time": "20:00",
+      "venue": "Eichli, Stans - Kunststoffrasen (1)",
+      "home": {
+        "name": "FC Stans",
+        "teamId": 30808,
+        "clubId": 2415,
+        "logo": "https://blob.football.ch/logos/Verein/2415.gif"
+      },
+      "away": {
+        "name": "Hildisrieder SV",
+        "teamId": 31061,
+        "clubId": 2520,
+        "logo": "https://blob.football.ch/logos/Verein/2520.gif"
+      },
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "halftime": {
+        "home": 2,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1748975,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 10,
+          "stoppage": 0,
+          "minuteRaw": "10'",
+          "label": "Tor Stans",
+          "detail": "1:0Torschütze Luis Miguel Mansilla Barrientos",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Luis Miguel Mansilla Barrientos"
+        },
+        {
+          "eventId": 1,
+          "roleId": 880589,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 16,
+          "stoppage": 0,
+          "minuteRaw": "16'",
+          "label": "Tor Hildisrieden",
+          "detail": "1:1Torschütze Livio Stocker",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Livio Stocker"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1319918,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 26,
+          "stoppage": 0,
+          "minuteRaw": "26'",
+          "label": "Tor Stans",
+          "detail": "2:1Torschütze Tenzin Namgyal Taksogtsang",
+          "runningScore": {
+            "home": 2,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Tenzin Namgyal Taksogtsang"
+        },
+        {
+          "eventId": 3,
+          "roleId": 922714,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 60,
+          "stoppage": 0,
+          "minuteRaw": "60'",
+          "label": "Verwarnung Samson Mathis (Stans)",
+          "detail": ""
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Stans",
+          "starters": [
+            {
+              "personId": 1267576,
+              "roleId": 1486948,
+              "number": 55,
+              "name": "Jon Bachmann",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1140280,
+              "roleId": 1319918,
+              "number": 3,
+              "name": "Tenzin Namgyal Taksogtsang",
+              "captain": false,
+              "position": "Verteidigung vorne",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "26'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 823693,
+              "roleId": 927023,
+              "number": 4,
+              "name": "Yannick Konrad",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1035543,
+              "roleId": 1190533,
+              "number": 8,
+              "name": "Fabio Flühler",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1048982,
+              "roleId": 1207342,
+              "number": 6,
+              "name": "Chris Imboden",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 892256,
+              "roleId": 1012915,
+              "number": 16,
+              "name": "Silvan Eggel",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 892253,
+              "roleId": 1012912,
+              "number": 18,
+              "name": "Fabio Cannabona",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1023186,
+              "roleId": 1174335,
+              "number": 11,
+              "name": "Levin Antener",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 921420,
+              "roleId": 1049294,
+              "number": 5,
+              "name": "Dario Langensand",
+              "captain": true,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1309784,
+              "roleId": 1541001,
+              "number": 19,
+              "name": "Nureddin Abuduchaliki",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 900170,
+              "roleId": 1023052,
+              "number": 20,
+              "name": "Lian Burch",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1133197,
+              "roleId": 1310624,
+              "number": 7,
+              "name": "Silas Alpstäg",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 868786,
+              "roleId": 983438,
+              "number": 14,
+              "name": "Frank Dilckson Da Conceicao dos Santos",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 820201,
+              "roleId": 922714,
+              "number": 10,
+              "name": "Samson Mathis",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "60'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 742697,
+              "roleId": 824147,
+              "number": 13,
+              "name": "Michael Z Rotz",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1313509,
+              "roleId": 1545628,
+              "number": 17,
+              "name": "Lévi Bourban",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1115970,
+              "roleId": 1289138,
+              "number": 15,
+              "name": "Rui Pedro Oliveira Aguiar",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1476291,
+              "roleId": 1748975,
+              "number": 9,
+              "name": "Luis Miguel Mansilla Barrientos",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "10'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 230789,
+              "name": "Thomas Glanzmann"
+            },
+            {
+              "personId": 382736,
+              "name": "Adrian Burch"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Finn Casserini"
+            },
+            {
+              "name": "Loris Buser"
+            },
+            {
+              "name": "Niels Meister"
+            },
+            {
+              "name": "Noa Heimler"
+            },
+            {
+              "name": "Raimond Krasniqi"
+            },
+            {
+              "name": "Nico Schleiss"
+            },
+            {
+              "name": "Jonas von Holzen"
+            },
+            {
+              "name": "Janilo Zumstein"
+            },
+            {
+              "name": "David Zumbühl"
+            },
+            {
+              "name": "Mike Käslin"
+            },
+            {
+              "name": "Michael Schäffer"
+            },
+            {
+              "name": "Pascal Reiser"
+            },
+            {
+              "name": "Jovan Milenkovic"
+            },
+            {
+              "name": "Silvan Lohri"
+            },
+            {
+              "name": "Nevio Cocchiarella"
+            },
+            {
+              "name": "Nils Flühler"
+            },
+            {
+              "name": "Janis Alpstäg"
+            },
+            {
+              "name": "Noah Zaugg"
+            },
+            {
+              "name": "Nil Niederberger"
+            }
+          ]
+        },
+        "away": {
+          "team": "Hildisrieder SV",
+          "starters": [
+            {
+              "personId": 921969,
+              "roleId": 1050061,
+              "number": 1,
+              "name": "Robin Estermann",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1045906,
+              "roleId": 1203804,
+              "number": 13,
+              "name": "Roger Müller",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 787798,
+              "roleId": 882118,
+              "number": 5,
+              "name": "Andrin Bösch",
+              "captain": true,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 794184,
+              "roleId": 890863,
+              "number": 6,
+              "name": "Simon Wiederkehr",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1008931,
+              "roleId": 1157826,
+              "number": 20,
+              "name": "Nils Roth",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1012528,
+              "roleId": 1162113,
+              "number": 10,
+              "name": "Livio Roth",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1008927,
+              "roleId": 1157821,
+              "number": 12,
+              "name": "Mike Stadler",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 553732,
+              "roleId": 579706,
+              "number": 24,
+              "name": "Alex Sennhauser",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 786554,
+              "roleId": 880589,
+              "number": 11,
+              "name": "Livio Stocker",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "16'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 604453,
+              "roleId": 642629,
+              "number": 9,
+              "name": "Michael Schurtenberger",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 792514,
+              "roleId": 888648,
+              "number": 17,
+              "name": "Rino Melliger",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1182528,
+              "roleId": 1374641,
+              "number": 19,
+              "name": "Marco Bachmann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 792039,
+              "roleId": 887968,
+              "number": 26,
+              "name": "David Fankhauser",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 530310,
+              "roleId": 552661,
+              "number": 15,
+              "name": "Silvan Näf",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 792039,
+              "name": "David Fankhauser"
+            },
+            {
+              "personId": 818176,
+              "name": "Raphael Lang"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Nils Egli"
+            },
+            {
+              "name": "Samuel Keller"
+            },
+            {
+              "name": "Marco Roth"
+            },
+            {
+              "name": "Raphael Lang"
+            },
+            {
+              "name": "Gian Betschart"
+            }
+          ]
+        }
+      }
+    },
+    "4405887": {
+      "telegramId": 4405887,
+      "matchNo": 515114,
+      "competition": "Cup - Liga Cup 5. Liga - 1/16 - Final",
+      "date": "2026-09-30",
+      "time": "20:15",
+      "venue": "Seefeld, Horw - Seefeld 3 (Kunststoffrasen)",
+      "home": {
+        "name": "FC Horw III",
+        "teamId": 55486,
+        "clubId": 2516,
+        "logo": "https://blob.football.ch/logos/Verein/2516.gif"
+      },
+      "away": {
+        "name": "FC Wolhusen",
+        "teamId": 31375,
+        "clubId": 2545,
+        "logo": "https://blob.football.ch/logos/Verein/2545.gif"
+      },
+      "score": {
+        "home": 7,
+        "away": 5
+      },
+      "halftime": {
+        "home": 3,
+        "away": 2
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1082682,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 5,
+          "stoppage": 0,
+          "minuteRaw": "5'",
+          "label": "Tor Horw",
+          "detail": "1:1Torschütze Alessandro Bracchi",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Alessandro Bracchi"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1082682,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 15,
+          "stoppage": 0,
+          "minuteRaw": "15'",
+          "label": "Tor Horw",
+          "detail": "2:2Torschütze Alessandro Bracchi",
+          "runningScore": {
+            "home": 2,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Alessandro Bracchi"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1386939,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 21,
+          "stoppage": 0,
+          "minuteRaw": "21'",
+          "label": "Tor Horw",
+          "detail": "3:2Torschütze Jan Schmid",
+          "runningScore": {
+            "home": 3,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Jan Schmid"
+        },
+        {
+          "eventId": 3,
+          "roleId": 976481,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 29,
+          "stoppage": 0,
+          "minuteRaw": "29'",
+          "label": "Verwarnung Luca Bracchi (Horw)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1280490,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 67,
+          "stoppage": 0,
+          "minuteRaw": "67'",
+          "label": "Verwarnung Francesco Iacovo (Horw)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 484718,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 80,
+          "stoppage": 0,
+          "minuteRaw": "80'",
+          "label": "Verwarnung Thomas Burri (Wolhusen)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 797761,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 89,
+          "stoppage": 0,
+          "minuteRaw": "89'",
+          "label": "Verwarnung Mirlind Shala (Horw)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 886484,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 3,
+          "minuteRaw": "90'+3'",
+          "label": "Verwarnung Joshua Dissler (Wolhusen)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 538116,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 3,
+          "minuteRaw": "90'+3'",
+          "label": "Verwarnung Florian Ammann (Horw)",
+          "detail": ""
+        },
+        {
+          "eventId": 4,
+          "roleId": 1052538,
+          "type": "red",
+          "icon": "rot.gif",
+          "minute": 90,
+          "stoppage": 3,
+          "minuteRaw": "90'+3'",
+          "label": "Ausschluss Milen Bosic (Horw)",
+          "detail": ""
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Horw III",
+          "starters": [
+            {
+              "personId": 899441,
+              "roleId": 1022237,
+              "number": 69,
+              "name": "Patrick Hänsli",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 926048,
+              "roleId": 1055248,
+              "number": 4,
+              "name": "Tim Meyer",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 744221,
+              "roleId": 826066,
+              "number": 6,
+              "name": "Livio Lang",
+              "captain": true,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 891086,
+              "roleId": 1011274,
+              "number": 58,
+              "name": "Michael Holliger",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1108534,
+              "roleId": 1280490,
+              "number": 13,
+              "name": "Francesco Iacovo",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "67'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 744215,
+              "roleId": 826060,
+              "number": 15,
+              "name": "Ramon Müller",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 923982,
+              "roleId": 1052538,
+              "number": 16,
+              "name": "Milen Bosic",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [
+                {
+                  "icon": "rot.gif",
+                  "minute": "90'+3'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1192495,
+              "roleId": 1386939,
+              "number": 24,
+              "name": "Jan Schmid",
+              "captain": false,
+              "position": "Mittelfeld rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "21'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 863383,
+              "roleId": 976481,
+              "number": 17,
+              "name": "Luca Bracchi",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "29'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 948313,
+              "roleId": 1082682,
+              "number": 10,
+              "name": "Alessandro Bracchi",
+              "captain": false,
+              "position": "Mittelfeld links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "15'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "5'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 814899,
+              "roleId": 915678,
+              "number": 18,
+              "name": "Niklas Ammann",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1341210,
+              "roleId": 1579939,
+              "number": 5,
+              "name": "Patrick Holliger",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 592754,
+              "roleId": 625935,
+              "number": 20,
+              "name": "Livio Mühlebach",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 517777,
+              "roleId": 538116,
+              "number": 8,
+              "name": "Florian Ammann",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+3'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 923980,
+              "roleId": 1052536,
+              "number": 9,
+              "name": "Sandrino Jakob",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 720807,
+              "roleId": 796372,
+              "number": 21,
+              "name": "Romano Mazreku",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 722014,
+              "roleId": 797761,
+              "number": 11,
+              "name": "Mirlind Shala",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "89'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 26765,
+              "name": "Giuseppe Curcio"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Simon Felder"
+            },
+            {
+              "name": "Sebastian Kämpfer"
+            },
+            {
+              "name": "Raimundo Krieger"
+            },
+            {
+              "name": "Elia Hunziker"
+            },
+            {
+              "name": "Valentin Gischig"
+            },
+            {
+              "name": "Janis Bünter"
+            },
+            {
+              "name": "Diogo Antunes"
+            },
+            {
+              "name": "Noé Markutt"
+            },
+            {
+              "name": "Kilian Kasper"
+            },
+            {
+              "name": "Kevin Kasper"
+            },
+            {
+              "name": "Carlos Miguel Da Silva Pinheiro"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Wolhusen",
+          "starters": [
+            {
+              "personId": 902274,
+              "roleId": 1025543,
+              "number": 1,
+              "name": "Rino Bucheli",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 858811,
+              "roleId": 970713,
+              "number": 9,
+              "name": "Matteo Ambauen",
+              "captain": true,
+              "position": "Libero",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 717733,
+              "roleId": 792741,
+              "number": 12,
+              "name": "Fabio Bucher",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 791056,
+              "roleId": 886484,
+              "number": 14,
+              "name": "Joshua Dissler",
+              "captain": false,
+              "position": "Verteidigung links",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+3'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 891388,
+              "roleId": 1011675,
+              "number": 6,
+              "name": "Luca Wüthrich",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 726113,
+              "roleId": 802521,
+              "number": 7,
+              "name": "Reto Wicki",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 822606,
+              "roleId": 925696,
+              "number": 10,
+              "name": "Janick Giger",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1533634,
+              "roleId": 1823776,
+              "number": 17,
+              "name": "Kim Dario Wiprächtiger",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1082993,
+              "roleId": 1249453,
+              "number": 13,
+              "name": "Liyon Ermias",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1022777,
+              "roleId": 1173843,
+              "number": 16,
+              "name": "Abraham Tesfagebriel",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 472778,
+              "roleId": 484718,
+              "number": 4,
+              "name": "Thomas Burri",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "80'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 564522,
+              "roleId": 592046,
+              "number": 11,
+              "name": "Martin Burri",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 712154,
+              "roleId": 785374,
+              "number": 18,
+              "name": "Silvan Giger",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 726215,
+              "roleId": 802721,
+              "number": 15,
+              "name": "Fabian Wicki",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 798124,
+              "roleId": 895428,
+              "number": 8,
+              "name": "Elton Frokaj",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 950826,
+              "roleId": 1086323,
+              "number": 3,
+              "name": "Roald Peter",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1258563,
+              "roleId": 1474291,
+              "number": 5,
+              "name": "Siem Berhane",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1527429,
+              "roleId": 1815894,
+              "number": 2,
+              "name": "Arben Amedi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 40196,
+              "name": "Dominik Röösli"
+            }
+          ],
+          "absent": []
+        }
+      }
+    },
+    "4405888": {
+      "telegramId": 4405888,
+      "matchNo": 515115,
+      "competition": "Cup - Liga Cup 5. Liga - 1/16 - Final",
+      "date": "2026-09-29",
+      "time": "20:00",
+      "venue": "Sportanlagen Allmend, Luzern - Wird vor Ort zugeteilt",
+      "home": {
+        "name": "FC Inter Altstadt",
+        "teamId": 31255,
+        "clubId": 2534,
+        "logo": "https://blob.football.ch/logos/Verein/2534.gif"
+      },
+      "away": {
+        "name": "FC Malters b",
+        "teamId": 76529,
+        "clubId": 2527,
+        "logo": "https://blob.football.ch/logos/Verein/2527.gif"
+      },
+      "score": {
+        "home": 3,
+        "away": 6
+      },
+      "halftime": {
+        "home": 1,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 3,
+          "roleId": 1320915,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 25,
+          "stoppage": 0,
+          "minuteRaw": "25'",
+          "label": "Verwarnung Rafael Rosa Frade (Inter Altstadt)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1360095,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 30,
+          "stoppage": 0,
+          "minuteRaw": "30'",
+          "label": "Tor Inter Altstadt",
+          "detail": "1:0Torschütze Florian Sahiti",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Florian Sahiti"
+        },
+        {
+          "eventId": 1,
+          "roleId": 762034,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 45,
+          "stoppage": 2,
+          "minuteRaw": "45'+2'",
+          "label": "Tor Malters",
+          "detail": "1:1Torschütze Jeton Ballazhi",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Jeton Ballazhi"
+        },
+        {
+          "eventId": 1,
+          "roleId": 762034,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 46,
+          "stoppage": 0,
+          "minuteRaw": "46'",
+          "label": "Tor Malters",
+          "detail": "1:2Torschütze Jeton Ballazhi",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Jeton Ballazhi"
+        },
+        {
+          "eventId": 1,
+          "roleId": 762034,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 50,
+          "stoppage": 0,
+          "minuteRaw": "50'",
+          "label": "Tor Malters",
+          "detail": "1:3Torschütze Jeton Ballazhi",
+          "runningScore": {
+            "home": 1,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Jeton Ballazhi"
+        },
+        {
+          "eventId": 1,
+          "roleId": 803348,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 54,
+          "stoppage": 0,
+          "minuteRaw": "54'",
+          "label": "Tor Malters",
+          "detail": "1:4Torschütze Nuhi Nuhiji",
+          "runningScore": {
+            "home": 1,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Nuhi Nuhiji"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1209985,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 63,
+          "stoppage": 0,
+          "minuteRaw": "63'",
+          "label": "Tor Inter Altstadt",
+          "detail": "2:4Torschütze Ditijon Ahmetaj",
+          "runningScore": {
+            "home": 2,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ditijon Ahmetaj"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1360095,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Tor Inter Altstadt",
+          "detail": "3:4Torschütze Florian Sahiti",
+          "runningScore": {
+            "home": 3,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Florian Sahiti"
+        },
+        {
+          "eventId": 1,
+          "roleId": 797516,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 80,
+          "stoppage": 0,
+          "minuteRaw": "80'",
+          "label": "Tor Malters",
+          "detail": "3:5Torschütze Albion Ajdini",
+          "runningScore": {
+            "home": 3,
+            "away": 5
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Albion Ajdini"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1360023,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 86,
+          "stoppage": 0,
+          "minuteRaw": "86'",
+          "label": "Verwarnung Tenzin Sonam Chokphay (Inter Altstadt)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 966547,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Tor Malters",
+          "detail": "3:6Torschütze Besar Arslani",
+          "runningScore": {
+            "home": 3,
+            "away": 6
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Besar Arslani"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Inter Altstadt",
+          "starters": [
+            {
+              "personId": 865670,
+              "roleId": 979580,
+              "number": 27,
+              "name": "Redar Zrary",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 746681,
+              "roleId": 829237,
+              "number": 3,
+              "name": "Haidar Al Hajar",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1076857,
+              "roleId": 1242034,
+              "number": 2,
+              "name": "Tiago Manuel Goncalves Serrao",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1283503,
+              "roleId": 1507872,
+              "number": 14,
+              "name": "Mahushi Malosha",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1019609,
+              "roleId": 1170323,
+              "number": 12,
+              "name": "Herry Ugbebor",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1523645,
+              "roleId": 1811325,
+              "number": 13,
+              "name": "Maximilian Paul Ferstl",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 576651,
+              "roleId": 607167,
+              "number": 10,
+              "name": "Arianit Hakiu",
+              "captain": false,
+              "position": "Mittelfeld rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1171910,
+              "roleId": 1360095,
+              "number": 11,
+              "name": "Florian Sahiti",
+              "captain": false,
+              "position": "Mittelfeld links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "70'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "30'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1158121,
+              "roleId": 1341893,
+              "number": 16,
+              "name": "Pablo Andres Adanez Vera",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 722211,
+              "roleId": 797969,
+              "number": 17,
+              "name": "Ramazan Biseri",
+              "captain": true,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1171857,
+              "roleId": 1360023,
+              "number": 7,
+              "name": "Tenzin Sonam Chokphay",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "86'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 583786,
+              "roleId": 615536,
+              "number": 5,
+              "name": "Laurent Sommer",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1140945,
+              "roleId": 1320915,
+              "number": 4,
+              "name": "Rafael Rosa Frade",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "25'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1425495,
+              "roleId": 1683500,
+              "number": 6,
+              "name": "Najibullah Buri",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 761504,
+              "roleId": 847928,
+              "number": 21,
+              "name": "Pedro Miguel Dias Alves",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1051052,
+              "roleId": 1209985,
+              "number": 8,
+              "name": "Ditijon Ahmetaj",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "63'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 490685,
+              "roleId": 508007,
+              "number": 9,
+              "name": "Khwin Duski",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 758681,
+              "roleId": 844235,
+              "number": 22,
+              "name": "Blerant Tikoski",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 636687,
+              "name": "Lon Oroshi"
+            },
+            {
+              "personId": 583786,
+              "name": "Laurent Sommer"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Diego Amorim"
+            },
+            {
+              "name": "Gustavo Henrique Queiroz"
+            },
+            {
+              "name": "Vahid Hosseinidokht"
+            },
+            {
+              "name": "Sohail Stanakzay"
+            },
+            {
+              "name": "Donart Imeri"
+            },
+            {
+              "name": "Temessghen Ghebresilassie"
+            },
+            {
+              "name": "André Xavier Carvalho Da Costa"
+            },
+            {
+              "name": "Kapisan Srikaran"
+            },
+            {
+              "name": "Fuad Hodzic"
+            },
+            {
+              "name": "Zejne Ballabani"
+            },
+            {
+              "name": "Jim Manolo Oswald"
+            },
+            {
+              "name": "Bruk Nguse Reda"
+            },
+            {
+              "name": "Leonardo Pereira"
+            },
+            {
+              "name": "Robert Burri-Domaschke"
+            },
+            {
+              "name": "René Bünzli"
+            },
+            {
+              "name": "Edison Emilio Delgado"
+            },
+            {
+              "name": "Mohamed Salah Abbas Mahmoud Ramadan"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Malters b",
+          "starters": [
+            {
+              "personId": 1045438,
+              "roleId": 1203265,
+              "number": 20,
+              "name": "Bedjet Tika",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 784981,
+              "roleId": 878603,
+              "number": 12,
+              "name": "Agenthan Theivendran",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 964874,
+              "roleId": 1103992,
+              "number": 4,
+              "name": "Albin Krasniqi",
+              "captain": false,
+              "position": "Verteidigung mitte",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 610372,
+              "roleId": 649725,
+              "number": 5,
+              "name": "Valbon Neziri",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 964959,
+              "roleId": 1104150,
+              "number": 8,
+              "name": "Bleart Ballazhi",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 693901,
+              "roleId": 760840,
+              "number": 11,
+              "name": "Festim Neziri",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 721787,
+              "roleId": 797516,
+              "number": 17,
+              "name": "Albion Ajdini",
+              "captain": true,
+              "position": "Mittelfeld",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "80'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1049169,
+              "roleId": 1207626,
+              "number": 6,
+              "name": "Leandro Ramundo",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 998236,
+              "roleId": 1143484,
+              "number": 10,
+              "name": "Ensar Destovic",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 694764,
+              "roleId": 762034,
+              "number": 9,
+              "name": "Jeton Ballazhi",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "50'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "46'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "45'+2'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 726773,
+              "roleId": 803348,
+              "number": 18,
+              "name": "Nuhi Nuhiji",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "54'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 659837,
+              "roleId": 712533,
+              "number": 7,
+              "name": "Ali Örnek",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 624998,
+              "roleId": 668548,
+              "number": 2,
+              "name": "Desar Dalipi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 855367,
+              "roleId": 966547,
+              "number": 3,
+              "name": "Besar Arslani",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1319515,
+              "roleId": 1766475,
+              "number": 16,
+              "name": "Edon Bajrami",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 370919,
+              "name": "Fekri Neziri"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Elton Bungu"
+            },
+            {
+              "name": "Raim Selimi"
+            },
+            {
+              "name": "Arsim Selimi"
+            },
+            {
+              "name": "Argtim Selimi"
+            },
+            {
+              "name": "Ardian Nuhiji"
+            },
+            {
+              "name": "Ednan Destovic"
+            },
+            {
+              "name": "Battal Kaldan"
+            }
+          ]
+        }
+      }
+    },
+    "4405894": {
+      "telegramId": 4405894,
+      "matchNo": 515121,
+      "competition": "Cup - Liga Cup 5. Liga - 1/16 - Final",
+      "date": "2026-09-30",
+      "time": "20:00",
+      "venue": "Chärnsmatt, Rothenburg - Chärnsmatt Raiffeisen Arena",
+      "home": {
+        "name": "FC Rothenburg III",
+        "teamId": 61527,
+        "clubId": 2533,
+        "logo": "https://blob.football.ch/logos/Verein/2533.gif"
+      },
+      "away": {
+        "name": "SC Schwyz 23",
+        "teamId": 42191,
+        "clubId": 2240,
+        "logo": "https://blob.football.ch/logos/Verein/2240.gif"
+      },
+      "score": {
+        "home": 3,
+        "away": 6
+      },
+      "halftime": {
+        "home": 3,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 914888,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 7,
+          "stoppage": 0,
+          "minuteRaw": "7'",
+          "label": "Tor Rothenburg",
+          "detail": "1:0Torschütze Raphael Biasone",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Raphael Biasone"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1094141,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 21,
+          "stoppage": 0,
+          "minuteRaw": "21'",
+          "label": "Tor Rothenburg",
+          "detail": "2:0Torschütze Silas Waldis",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Silas Waldis"
+        },
+        {
+          "eventId": 1,
+          "roleId": 833006,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 28,
+          "stoppage": 0,
+          "minuteRaw": "28'",
+          "label": "Tor Schwyz",
+          "detail": "2:1Torschütze Manuel Ulrich",
+          "runningScore": {
+            "home": 2,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Manuel Ulrich"
+        },
+        {
+          "eventId": 1,
+          "roleId": 957388,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 33,
+          "stoppage": 0,
+          "minuteRaw": "33'",
+          "label": "Tor Rothenburg",
+          "detail": "3:1Torschütze Timo Imgrüth",
+          "runningScore": {
+            "home": 3,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Timo Imgrüth"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1755057,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 62,
+          "stoppage": 0,
+          "minuteRaw": "62'",
+          "label": "Tor Schwyz",
+          "detail": "3:2Torschütze Constantino Mendes Teixeira",
+          "runningScore": {
+            "home": 3,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Constantino Mendes Teixeira"
+        },
+        {
+          "eventId": 3,
+          "roleId": 939809,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Verwarnung Lopes Coelho Tiago (Rothenburg)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 783590,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 85,
+          "stoppage": 0,
+          "minuteRaw": "85'",
+          "label": "Verwarnung Rodi Karadag (Rothenburg)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1146731,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 3,
+          "minuteRaw": "90'+3'",
+          "label": "Tor Schwyz",
+          "detail": "3:3Torschütze Dario Büeler",
+          "runningScore": {
+            "home": 3,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Büeler"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1223456,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 96,
+          "stoppage": 0,
+          "minuteRaw": "96'",
+          "label": "Tor Schwyz",
+          "detail": "3:4Torschütze Loris Shabani",
+          "runningScore": {
+            "home": 3,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Loris Shabani"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1223456,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 111,
+          "stoppage": 0,
+          "minuteRaw": "111'",
+          "label": "Tor Schwyz",
+          "detail": "3:5Torschütze Loris Shabani",
+          "runningScore": {
+            "home": 3,
+            "away": 5
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Loris Shabani"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1223456,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 117,
+          "stoppage": 0,
+          "minuteRaw": "117'",
+          "label": "Tor Schwyz",
+          "detail": "3:6Torschütze Loris Shabani",
+          "runningScore": {
+            "home": 3,
+            "away": 6
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Loris Shabani"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Rothenburg III",
+          "starters": [
+            {
+              "personId": 1152692,
+              "roleId": 1335757,
+              "number": 1,
+              "name": "Jamie Leon Meier",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 618697,
+              "roleId": 660582,
+              "number": 24,
+              "name": "Simon Spiess",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 833951,
+              "roleId": 939809,
+              "number": 23,
+              "name": "Lopes Coelho Tiago",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "70'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 847727,
+              "roleId": 957391,
+              "number": 21,
+              "name": "Joel Bisang",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 814257,
+              "roleId": 914891,
+              "number": 16,
+              "name": "Kevin Vogel",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 816015,
+              "roleId": 917061,
+              "number": 12,
+              "name": "Cedric Portmann",
+              "captain": true,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 744474,
+              "roleId": 826360,
+              "number": 10,
+              "name": "Manuel Pepe",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 956589,
+              "roleId": 1094141,
+              "number": 6,
+              "name": "Silas Waldis",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "21'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 847726,
+              "roleId": 957388,
+              "number": 27,
+              "name": "Timo Imgrüth",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "33'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 814254,
+              "roleId": 914888,
+              "number": 18,
+              "name": "Raphael Biasone",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "7'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1069410,
+              "roleId": 1231946,
+              "number": 9,
+              "name": "Gian Bisang",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 847898,
+              "roleId": 957618,
+              "number": 4,
+              "name": "Luca Gaio",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 819885,
+              "roleId": 922282,
+              "number": 5,
+              "name": "Luis Blunschi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 847731,
+              "roleId": 957395,
+              "number": 47,
+              "name": "Fabian Limacher",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 710821,
+              "roleId": 783590,
+              "number": 15,
+              "name": "Rodi Karadag",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "85'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 910573,
+              "roleId": 1035861,
+              "number": 92,
+              "name": "Tobias Oppliger",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 539121,
+              "roleId": 562153,
+              "number": 17,
+              "name": "Michele Ferraro",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 999281,
+              "roleId": 1144970,
+              "number": 20,
+              "name": "Gabriel Schwegler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 209775,
+              "name": "Marco Wanner"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "SC Schwyz 23",
+          "starters": [
+            {
+              "personId": 917913,
+              "roleId": 1044846,
+              "number": 1,
+              "name": "Bruce Krasniq",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1091455,
+              "roleId": 1259546,
+              "number": 13,
+              "name": "Janis Haefelin",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 652512,
+              "roleId": 703738,
+              "number": 4,
+              "name": "Simon Ulrich",
+              "captain": true,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 786529,
+              "roleId": 880559,
+              "number": 20,
+              "name": "Aldo Zalokar",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 711842,
+              "roleId": 784968,
+              "number": 16,
+              "name": "Walter Scherrer",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 786526,
+              "roleId": 880556,
+              "number": 14,
+              "name": "Florian Hagenbuch",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1140922,
+              "roleId": 1320891,
+              "number": 10,
+              "name": "Alois Weber",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 826936,
+              "roleId": 931218,
+              "number": 19,
+              "name": "Andreas Imhof",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 749548,
+              "roleId": 833006,
+              "number": 17,
+              "name": "Manuel Ulrich",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "28'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 823188,
+              "roleId": 926394,
+              "number": 7,
+              "name": "Justin Weibel",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1480951,
+              "roleId": 1755057,
+              "number": 9,
+              "name": "Constantino Mendes Teixeira",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "62'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 563236,
+              "roleId": 590559,
+              "number": 33,
+              "name": "Stefan Fähndrich",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1000571,
+              "roleId": 1146731,
+              "number": 5,
+              "name": "Dario Büeler",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'+3'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1130451,
+              "roleId": 1307355,
+              "number": 2,
+              "name": "Andrin Büeler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 986630,
+              "roleId": 1128768,
+              "number": 3,
+              "name": "Fadri Egloff",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 995000,
+              "roleId": 1139284,
+              "number": 12,
+              "name": "Lukas Lüönd",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1062417,
+              "roleId": 1223456,
+              "number": 11,
+              "name": "Loris Shabani",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "117'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "111'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "96'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 563236,
+              "name": "Stefan Fähndrich"
+            },
+            {
+              "personId": 823195,
+              "name": "Dario Candolo"
+            },
+            {
+              "personId": 826936,
+              "name": "Andreas Imhof"
             }
           ],
           "absent": []
