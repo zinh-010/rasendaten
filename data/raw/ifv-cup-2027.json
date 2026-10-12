@@ -10,7 +10,7 @@
     "cupId": 5250
   },
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&cp=5250",
-  "collectedAt": "2026-10-05T07:11:57.598Z",
+  "collectedAt": "2026-10-12T07:10:51.674Z",
   "rounds": [
     {
       "round": "Runde 1 - Physio Sportiv IFV-Cup",
@@ -723,9 +723,9 @@
           "away": "SC Steinhausen",
           "homeTier": "3.",
           "awayTier": "3.",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "played": true,
           "note": null,
           "date": "2026-10-06",
           "section": "1/16 - Final - Physio Sportiv IFV-Cup"
@@ -751,41 +751,26 @@
       "round": "1/8 - Final - Physio Sportiv IFV-Cup",
       "matches": [
         {
+          "telegramId": 4407433,
+          "matchNo": null,
+          "time": null,
+          "home": "FC Altdorf I",
+          "away": "FC Grosswangen-Ettiswil",
+          "homeTier": "3.",
+          "awayTier": "3.",
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false,
+          "note": null,
+          "date": "2026-10-27",
+          "section": "1/8 - Final - Physio Sportiv IFV-Cup"
+        },
+        {
           "telegramId": 4407030,
           "matchNo": null,
           "time": null,
           "home": "FC Littau",
           "away": "FC Rothenburg",
-          "homeTier": "3.",
-          "awayTier": "2.",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
-          "note": null,
-          "date": "2026-10-27",
-          "section": "1/8 - Final - Physio Sportiv IFV-Cup"
-        },
-        {
-          "telegramId": 4407029,
-          "matchNo": null,
-          "time": null,
-          "home": "FC Dagmersellen",
-          "away": "FC Küssnacht a/R",
-          "homeTier": "3.",
-          "awayTier": "2.",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
-          "note": null,
-          "date": "2026-10-27",
-          "section": "1/8 - Final - Physio Sportiv IFV-Cup"
-        },
-        {
-          "telegramId": 4407026,
-          "matchNo": null,
-          "time": null,
-          "home": "SK Root I",
-          "away": "FC Perlen-Buchrain I",
           "homeTier": "3.",
           "awayTier": "2.",
           "homeGoals": null,
@@ -811,6 +796,21 @@
           "section": "1/8 - Final - Physio Sportiv IFV-Cup"
         },
         {
+          "telegramId": 4407029,
+          "matchNo": null,
+          "time": "20:00",
+          "home": "FC Dagmersellen",
+          "away": "FC Küssnacht a/R",
+          "homeTier": "3.",
+          "awayTier": "2.",
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false,
+          "note": null,
+          "date": "2026-10-27",
+          "section": "1/8 - Final - Physio Sportiv IFV-Cup"
+        },
+        {
           "telegramId": 4407027,
           "matchNo": null,
           "time": "20:00",
@@ -818,6 +818,21 @@
           "away": "FC Nottwil",
           "homeTier": "3.",
           "awayTier": "3.",
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false,
+          "note": null,
+          "date": "2026-10-27",
+          "section": "1/8 - Final - Physio Sportiv IFV-Cup"
+        },
+        {
+          "telegramId": 4407026,
+          "matchNo": null,
+          "time": "20:15",
+          "home": "SK Root I",
+          "away": "FC Perlen-Buchrain I",
+          "homeTier": "3.",
+          "awayTier": "2.",
           "homeGoals": null,
           "awayGoals": null,
           "played": false,
@@ -1542,9 +1557,9 @@
       "away": "SC Steinhausen",
       "homeTier": "3.",
       "awayTier": "3.",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 4,
+      "awayGoals": 1,
+      "played": true,
       "note": null,
       "date": "2026-10-06",
       "section": "1/16 - Final - Physio Sportiv IFV-Cup"
@@ -1565,41 +1580,26 @@
       "section": "1/16 - Final - Physio Sportiv IFV-Cup"
     },
     {
+      "telegramId": 4407433,
+      "matchNo": null,
+      "time": null,
+      "home": "FC Altdorf I",
+      "away": "FC Grosswangen-Ettiswil",
+      "homeTier": "3.",
+      "awayTier": "3.",
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-27",
+      "section": "1/8 - Final - Physio Sportiv IFV-Cup"
+    },
+    {
       "telegramId": 4407030,
       "matchNo": null,
       "time": null,
       "home": "FC Littau",
       "away": "FC Rothenburg",
-      "homeTier": "3.",
-      "awayTier": "2.",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-27",
-      "section": "1/8 - Final - Physio Sportiv IFV-Cup"
-    },
-    {
-      "telegramId": 4407029,
-      "matchNo": null,
-      "time": null,
-      "home": "FC Dagmersellen",
-      "away": "FC Küssnacht a/R",
-      "homeTier": "3.",
-      "awayTier": "2.",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-27",
-      "section": "1/8 - Final - Physio Sportiv IFV-Cup"
-    },
-    {
-      "telegramId": 4407026,
-      "matchNo": null,
-      "time": null,
-      "home": "SK Root I",
-      "away": "FC Perlen-Buchrain I",
       "homeTier": "3.",
       "awayTier": "2.",
       "homeGoals": null,
@@ -1625,6 +1625,21 @@
       "section": "1/8 - Final - Physio Sportiv IFV-Cup"
     },
     {
+      "telegramId": 4407029,
+      "matchNo": null,
+      "time": "20:00",
+      "home": "FC Dagmersellen",
+      "away": "FC Küssnacht a/R",
+      "homeTier": "3.",
+      "awayTier": "2.",
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-27",
+      "section": "1/8 - Final - Physio Sportiv IFV-Cup"
+    },
+    {
       "telegramId": 4407027,
       "matchNo": null,
       "time": "20:00",
@@ -1632,6 +1647,21 @@
       "away": "FC Nottwil",
       "homeTier": "3.",
       "awayTier": "3.",
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-27",
+      "section": "1/8 - Final - Physio Sportiv IFV-Cup"
+    },
+    {
+      "telegramId": 4407026,
+      "matchNo": null,
+      "time": "20:15",
+      "home": "SK Root I",
+      "away": "FC Perlen-Buchrain I",
+      "homeTier": "3.",
+      "awayTier": "2.",
       "homeGoals": null,
       "awayGoals": null,
       "played": false,
@@ -24365,8 +24395,52 @@
         "home": 1,
         "away": 0
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 0,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 537964,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 82,
+          "stoppage": 0,
+          "minuteRaw": "82'",
+          "label": "Tor Aegeri",
+          "detail": "1:0Torschütze Danilo Manuel Santos Felix",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Danilo Manuel Santos Felix"
+        },
+        {
+          "eventId": 3,
+          "roleId": 796545,
+          "type": "yellow",
+          "icon": "gelbbank.jpg",
+          "minute": 85,
+          "stoppage": 0,
+          "minuteRaw": "85'",
+          "label": "Verwarnung Beat Appert (Aegeri)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1767958,
+          "type": "yellow",
+          "icon": "gelbbank.jpg",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Verwarnung Roman Blättler (Aegeri)",
+          "detail": ""
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Aegeri 1",
@@ -24491,7 +24565,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 888304,
@@ -24510,7 +24584,12 @@
               "name": "Danilo Manuel Santos Felix",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "82'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -24683,7 +24762,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 960038,
@@ -24703,7 +24782,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 853116,
@@ -24723,7 +24802,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 790681,
@@ -27433,6 +27512,570 @@
               "name": "Stefan Silva Borges"
             }
           ]
+        }
+      }
+    },
+    "4405908": {
+      "telegramId": 4405908,
+      "matchNo": 515135,
+      "competition": "Cup - IFV-Cup - 1/16 - Final",
+      "date": "2026-10-06",
+      "time": "20:00",
+      "venue": "Raiffeisen Arena Gutmoos, Grosswangen - Gutmoos 1",
+      "home": {
+        "name": "FC Grosswangen-Ettiswil",
+        "teamId": 31008,
+        "clubId": 2517,
+        "logo": "https://blob.football.ch/logos/Verein/2517.gif"
+      },
+      "away": {
+        "name": "SC Steinhausen",
+        "teamId": 31597,
+        "clubId": 2651,
+        "logo": "https://blob.football.ch/logos/Verein/2651.gif"
+      },
+      "score": {
+        "home": 4,
+        "away": 1
+      },
+      "halftime": {
+        "home": 2,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 884207,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 28,
+          "stoppage": 0,
+          "minuteRaw": "28'",
+          "label": "Tor Grosswangen-Ettiswil",
+          "detail": "1:0Torschütze Tobias Müller",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Tobias Müller"
+        },
+        {
+          "eventId": 1,
+          "roleId": 664716,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 35,
+          "stoppage": 0,
+          "minuteRaw": "35'",
+          "label": "Tor Grosswangen-Ettiswil",
+          "detail": "2:0Torschütze Ivan Bijelic",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ivan Bijelic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1051439,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 41,
+          "stoppage": 0,
+          "minuteRaw": "41'",
+          "label": "Tor Steinhausen",
+          "detail": "2:1Torschütze Leandro Stutzer",
+          "runningScore": {
+            "home": 2,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Leandro Stutzer"
+        },
+        {
+          "eventId": 3,
+          "roleId": 959345,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 46,
+          "stoppage": 0,
+          "minuteRaw": "46'",
+          "label": "Verwarnung Josip Bosnjak (Steinhausen)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1098950,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 68,
+          "stoppage": 0,
+          "minuteRaw": "68'",
+          "label": "Tor Grosswangen-Ettiswil",
+          "detail": "3:1Torschütze Elio Schnyder",
+          "runningScore": {
+            "home": 3,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Elio Schnyder"
+        },
+        {
+          "eventId": 1,
+          "roleId": 664716,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 72,
+          "stoppage": 0,
+          "minuteRaw": "72'",
+          "label": "Tor Grosswangen-Ettiswil",
+          "detail": "4:1Torschütze Ivan Bijelic",
+          "runningScore": {
+            "home": 4,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ivan Bijelic"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Grosswangen-Ettiswil",
+          "starters": [
+            {
+              "personId": 744266,
+              "roleId": 826111,
+              "number": 98,
+              "name": "Andre Memaj",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 798437,
+              "roleId": 895770,
+              "number": 5,
+              "name": "Joel Wälti",
+              "captain": true,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 768373,
+              "roleId": 857714,
+              "number": 7,
+              "name": "Elias Wälti",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 500858,
+              "roleId": 519520,
+              "number": 90,
+              "name": "Sascha Kokanovic",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1042427,
+              "roleId": 1199589,
+              "number": 18,
+              "name": "Severin Ambühl",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 759641,
+              "roleId": 845372,
+              "number": 70,
+              "name": "Fabian Ukaj",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1029566,
+              "roleId": 1182684,
+              "number": 8,
+              "name": "Tim Ziswiler",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 736531,
+              "roleId": 816630,
+              "number": 19,
+              "name": "Endrit Tarashaj",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 559161,
+              "roleId": 585950,
+              "number": 16,
+              "name": "Patrick Bösch",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 621855,
+              "roleId": 664716,
+              "number": 97,
+              "name": "Ivan Bijelic",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "72'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "35'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 789408,
+              "roleId": 884207,
+              "number": 14,
+              "name": "Tobias Müller",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "28'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1042428,
+              "roleId": 1199590,
+              "number": 17,
+              "name": "Fionn Eifert",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 818888,
+              "roleId": 920989,
+              "number": 77,
+              "name": "Jannick Kaufmann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 820066,
+              "roleId": 922474,
+              "number": 23,
+              "name": "Armend Tarashaj",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 923652,
+              "roleId": 1052160,
+              "number": 6,
+              "name": "Timo Künzli",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 960087,
+              "roleId": 1098950,
+              "number": 15,
+              "name": "Elio Schnyder",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "68'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1094975,
+              "roleId": 1264041,
+              "number": 3,
+              "name": "Levin Imgrüth",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 8102,
+              "name": "Edmond Prekaj"
+            },
+            {
+              "personId": 369970,
+              "name": "Emin Kozarac"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Livio Egli"
+            },
+            {
+              "name": "Sven Baumeler"
+            },
+            {
+              "name": "Philipp Hübscher"
+            },
+            {
+              "name": "Raphael Kaufmann"
+            },
+            {
+              "name": "Noel Luca Luternauer"
+            },
+            {
+              "name": "Miroslav Marjanovic"
+            },
+            {
+              "name": "Remo Zeder"
+            }
+          ]
+        },
+        "away": {
+          "team": "SC Steinhausen",
+          "starters": [
+            {
+              "personId": 895799,
+              "roleId": 1017611,
+              "number": 27,
+              "name": "Marc Hubler",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 790783,
+              "roleId": 886106,
+              "number": 13,
+              "name": "Max Bosshard",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 744602,
+              "roleId": 826503,
+              "number": 4,
+              "name": "Kevin Sigrist",
+              "captain": true,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 579062,
+              "roleId": 609822,
+              "number": 2,
+              "name": "Sandro Baumann",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1488079,
+              "roleId": 1764767,
+              "number": 21,
+              "name": "Matteo Messeri",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 892626,
+              "roleId": 1013342,
+              "number": 10,
+              "name": "Brahim Turjan",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 999311,
+              "roleId": 1145007,
+              "number": 18,
+              "name": "Endrit Fetaj",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 696401,
+              "roleId": 764274,
+              "number": 7,
+              "name": "Daniele Michienzi",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 923077,
+              "roleId": 1051439,
+              "number": 9,
+              "name": "Leandro Stutzer",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "41'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 849364,
+              "roleId": 959345,
+              "number": 22,
+              "name": "Josip Bosnjak",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "46'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1139417,
+              "roleId": 1318735,
+              "number": 11,
+              "name": "Ishak Mehmedovic",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 573045,
+              "roleId": 602773,
+              "number": 14,
+              "name": "Deniz Mesko",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 846726,
+              "roleId": 955998,
+              "number": 17,
+              "name": "Andri Krienbühl",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 848754,
+              "roleId": 958622,
+              "number": 1,
+              "name": "Julian Buchmann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 923121,
+              "roleId": 1051503,
+              "number": 24,
+              "name": "Elia Jaggy",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 963013,
+              "roleId": 1101532,
+              "number": 16,
+              "name": "Philipp Ehrler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1108592,
+              "roleId": 1280552,
+              "number": 20,
+              "name": "Bruno David Aires Lopes",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 380924,
+              "name": "Igor Tadic"
+            },
+            {
+              "personId": 95357,
+              "name": "Nicole Remund"
+            },
+            {
+              "personId": 276119,
+              "name": "Enzo Puntillo"
+            }
+          ],
+          "absent": []
         }
       }
     },
@@ -32360,8 +33003,241 @@
         "home": 1,
         "away": 3
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 0,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 2,
+          "roleId": 963057,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 38,
+          "stoppage": 0,
+          "minuteRaw": "38'",
+          "label": "Aus-/Einwechslung Küssnacht a/R",
+          "detail": "Lars Zimmermann ersetzt durch Nik Stuber",
+          "off": "Lars Zimmermann",
+          "on": "Nik Stuber"
+        },
+        {
+          "eventId": 3,
+          "roleId": 858051,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 40,
+          "stoppage": 0,
+          "minuteRaw": "40'",
+          "label": "Verwarnung Tiago Vitorino Ferreira (Küssnacht a/R)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1200502,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 47,
+          "stoppage": 0,
+          "minuteRaw": "47'",
+          "label": "Tor Sempach",
+          "detail": "1:0Torschütze Janis Boog",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Janis Boog"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1044279,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 50,
+          "stoppage": 0,
+          "minuteRaw": "50'",
+          "label": "Tor Küssnacht a/R",
+          "detail": "1:1Torschütze Joel Lieb",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Joel Lieb"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1256109,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 55,
+          "stoppage": 0,
+          "minuteRaw": "55'",
+          "label": "Verwarnung Jamie Bieri (Sempach)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1270869,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 59,
+          "stoppage": 0,
+          "minuteRaw": "59'",
+          "label": "Aus-/Einwechslung Küssnacht a/R",
+          "detail": "Afonso Domingos Freitas Pereira ersetzt durch Dominic Eugster",
+          "off": "Afonso Domingos Freitas Pereira",
+          "on": "Dominic Eugster"
+        },
+        {
+          "eventId": 2,
+          "roleId": 858051,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 59,
+          "stoppage": 0,
+          "minuteRaw": "59'",
+          "label": "Aus-/Einwechslung Küssnacht a/R",
+          "detail": "Vitor Hugo Pereira Matos ersetzt durch Tiago Vitorino Ferreira",
+          "off": "Vitor Hugo Pereira Matos",
+          "on": "Tiago Vitorino Ferreira"
+        },
+        {
+          "eventId": 1,
+          "roleId": 784447,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 60,
+          "stoppage": 0,
+          "minuteRaw": "60'",
+          "label": "Tor Küssnacht a/R",
+          "detail": "1:2Torschütze Eduard Qupi",
+          "runningScore": {
+            "home": 1,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Eduard Qupi"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1028529,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 65,
+          "stoppage": 0,
+          "minuteRaw": "65'",
+          "label": "Aus-/Einwechslung Küssnacht a/R",
+          "detail": "Lennart Pfefferle ersetzt durch Livio Mürner",
+          "off": "Lennart Pfefferle",
+          "on": "Livio Mürner"
+        },
+        {
+          "eventId": 2,
+          "roleId": 1101416,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 67,
+          "stoppage": 0,
+          "minuteRaw": "67'",
+          "label": "Aus-/Einwechslung Sempach",
+          "detail": "Valmir Tola ersetzt durch Ramon Graf",
+          "off": "Valmir Tola",
+          "on": "Ramon Graf"
+        },
+        {
+          "eventId": 3,
+          "roleId": 784447,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 76,
+          "stoppage": 0,
+          "minuteRaw": "76'",
+          "label": "Verwarnung Eduard Qupi (Küssnacht a/R)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 820966,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 79,
+          "stoppage": 0,
+          "minuteRaw": "79'",
+          "label": "Aus-/Einwechslung Sempach",
+          "detail": "Simon Koller ersetzt durch Patrik Lika",
+          "off": "Simon Koller",
+          "on": "Patrik Lika"
+        },
+        {
+          "eventId": 3,
+          "roleId": 816631,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 87,
+          "stoppage": 0,
+          "minuteRaw": "87'",
+          "label": "Verwarnung Valmir Tola (Sempach)",
+          "detail": ""
+        },
+        {
+          "eventId": 2,
+          "roleId": 1048608,
+          "type": "substitution",
+          "icon": "out_in.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Aus-/Einwechslung Küssnacht a/R",
+          "detail": "Elias Coulin ersetzt durch James Gügler",
+          "off": "Elias Coulin",
+          "on": "James Gügler"
+        },
+        {
+          "eventId": 4,
+          "roleId": 1256109,
+          "type": "secondYellow",
+          "icon": "gelbrot.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Ausschluss Jamie Bieri (Sempach)",
+          "detail": "2. Verwarnung"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1172613,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Verwarnung Elias Coulin (Küssnacht a/R)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 784447,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 5,
+          "minuteRaw": "90'+5'",
+          "label": "Tor Küssnacht a/R",
+          "detail": "1:3Torschütze Eduard Qupi",
+          "runningScore": {
+            "home": 1,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Eduard Qupi"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Sempach",
@@ -32423,7 +33299,16 @@
               "name": "Jamie Bieri",
               "captain": false,
               "position": "Mittelfeld defensiv",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelbrot.gif",
+                  "minute": "90'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "55'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -32463,7 +33348,12 @@
               "name": "Janis Boog",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "47'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -32486,7 +33376,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 656023,
@@ -32496,7 +33386,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 856581,
@@ -32506,7 +33396,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 736532,
@@ -32515,8 +33405,17 @@
               "name": "Valmir Tola",
               "captain": false,
               "position": null,
-              "marks": [],
-              "appeared": true
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "87'"
+                },
+                {
+                  "icon": "out_in.gif",
+                  "minute": "67'"
+                }
+              ],
+              "appeared": false
             },
             {
               "personId": 1429547,
@@ -32525,8 +33424,13 @@
               "name": "Simon Koller",
               "captain": false,
               "position": null,
-              "marks": [],
-              "appeared": true
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "79'"
+                }
+              ],
+              "appeared": false
             }
           ],
           "coaches": [
@@ -32626,7 +33530,12 @@
               "name": "Tiago Vitorino Ferreira",
               "captain": false,
               "position": "Mittelfeld rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "40'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -32636,7 +33545,12 @@
               "name": "Joel Lieb",
               "captain": false,
               "position": "Mittelfeld linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "50'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -32656,7 +33570,20 @@
               "name": "Eduard Qupi",
               "captain": false,
               "position": "Hängende Spitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'+5'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "76'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "60'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -32689,7 +33616,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 861932,
@@ -32698,8 +33625,13 @@
               "name": "Lennart Pfefferle",
               "captain": false,
               "position": null,
-              "marks": [],
-              "appeared": true
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "65'"
+                }
+              ],
+              "appeared": false
             },
             {
               "personId": 916078,
@@ -32708,8 +33640,13 @@
               "name": "Lars Zimmermann",
               "captain": false,
               "position": null,
-              "marks": [],
-              "appeared": true
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "38'"
+                }
+              ],
+              "appeared": false
             },
             {
               "personId": 814871,
@@ -32718,8 +33655,13 @@
               "name": "Vitor Hugo Pereira Matos",
               "captain": false,
               "position": null,
-              "marks": [],
-              "appeared": true
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "59'"
+                }
+              ],
+              "appeared": false
             },
             {
               "personId": 1038733,
@@ -32728,8 +33670,13 @@
               "name": "Afonso Domingos Freitas Pereira",
               "captain": false,
               "position": null,
-              "marks": [],
-              "appeared": true
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "59'"
+                }
+              ],
+              "appeared": false
             },
             {
               "personId": 1021731,
@@ -32738,8 +33685,17 @@
               "name": "Elias Coulin",
               "captain": false,
               "position": null,
-              "marks": [],
-              "appeared": true
+              "marks": [
+                {
+                  "icon": "out_in.gif",
+                  "minute": "90'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'"
+                }
+              ],
+              "appeared": false
             }
           ],
           "coaches": [

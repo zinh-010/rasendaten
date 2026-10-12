@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70471&a=mrr",
-  "collectedAt": "2026-10-05T07:09:41.206Z",
+  "collectedAt": "2026-10-12T07:09:04.887Z",
   "matches": [
     {
       "telegramId": 4328755,
@@ -188,21 +188,6 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328767,
-      "matchNo": 117814,
-      "time": "20:00",
-      "home": "FC Grosswangen-Ettiswil",
-      "away": "FC Eschenbach II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": 0,
-      "awayGoals": 3,
-      "played": true,
-      "note": null,
-      "date": "2026-09-04",
-      "section": "5. Liga - Gruppe 4"
-    },
-    {
       "telegramId": 4328765,
       "matchNo": 117812,
       "time": "20:00",
@@ -212,6 +197,21 @@
       "awayTier": null,
       "homeGoals": 3,
       "awayGoals": 2,
+      "played": true,
+      "note": null,
+      "date": "2026-09-04",
+      "section": "5. Liga - Gruppe 4"
+    },
+    {
+      "telegramId": 4328767,
+      "matchNo": 117814,
+      "time": "20:00",
+      "home": "FC Grosswangen-Ettiswil",
+      "away": "FC Eschenbach II",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": 0,
+      "awayGoals": 3,
       "played": true,
       "note": null,
       "date": "2026-09-04",
@@ -263,21 +263,6 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328771,
-      "matchNo": 117818,
-      "time": "20:00",
-      "home": "FC Dagmersellen",
-      "away": "FC Grosswangen-Ettiswil",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": 7,
-      "awayGoals": 0,
-      "played": true,
-      "note": null,
-      "date": "2026-09-11",
-      "section": "5. Liga - Gruppe 4"
-    },
-    {
       "telegramId": 4328773,
       "matchNo": 117820,
       "time": "20:00",
@@ -287,6 +272,21 @@
       "awayTier": null,
       "homeGoals": 2,
       "awayGoals": 3,
+      "played": true,
+      "note": null,
+      "date": "2026-09-11",
+      "section": "5. Liga - Gruppe 4"
+    },
+    {
+      "telegramId": 4328771,
+      "matchNo": 117818,
+      "time": "20:00",
+      "home": "FC Dagmersellen",
+      "away": "FC Grosswangen-Ettiswil",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": 7,
+      "awayGoals": 0,
       "played": true,
       "note": null,
       "date": "2026-09-11",
@@ -480,26 +480,11 @@
       "away": "FC Schötz III",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 3,
+      "awayGoals": 3,
+      "played": true,
       "note": null,
       "date": "2026-10-05",
-      "section": "5. Liga - Gruppe 4"
-    },
-    {
-      "telegramId": 4328778,
-      "matchNo": 117825,
-      "time": "20:00",
-      "home": "SC Nebikon",
-      "away": "FC Eschenbach II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-08",
       "section": "5. Liga - Gruppe 4"
     },
     {
@@ -510,24 +495,24 @@
       "away": "FC Altbüron-Grossdietwil",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 1,
+      "awayGoals": 0,
+      "played": true,
       "note": null,
       "date": "2026-10-09",
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328784,
-      "matchNo": 117831,
+      "telegramId": 4328786,
+      "matchNo": 117833,
       "time": "18:00",
-      "home": "FC Wauwil-Egolzwil",
-      "away": "FC Schötz III",
+      "home": "FC Knutwil II",
+      "away": "FC Ruswil III",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "played": true,
       "note": null,
       "date": "2026-10-10",
       "section": "5. Liga - Gruppe 4"
@@ -540,34 +525,19 @@
       "away": "FC Dagmersellen",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 2,
+      "awayGoals": 1,
+      "played": true,
       "note": null,
       "date": "2026-10-10",
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328786,
-      "matchNo": 117833,
-      "time": "20:00",
-      "home": "FC Knutwil II",
-      "away": "FC Ruswil III",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-10",
-      "section": "5. Liga - Gruppe 4"
-    },
-    {
-      "telegramId": 4328787,
-      "matchNo": 117834,
-      "time": "20:00",
+      "telegramId": 4328778,
+      "matchNo": 117825,
+      "time": "20:15",
       "home": "SC Nebikon",
-      "away": "FC Hochdorf III",
+      "away": "FC Eschenbach II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -638,6 +608,36 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
+      "telegramId": 4328784,
+      "matchNo": 117831,
+      "time": "20:00",
+      "home": "FC Wauwil-Egolzwil",
+      "away": "FC Schötz III",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-20",
+      "section": "5. Liga - Gruppe 4"
+    },
+    {
+      "telegramId": 4328787,
+      "matchNo": 117834,
+      "time": "20:00",
+      "home": "FC Hochdorf III",
+      "away": "SC Nebikon",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-21",
+      "section": "5. Liga - Gruppe 4"
+    },
+    {
       "telegramId": 4328789,
       "matchNo": 117836,
       "time": "20:15",
@@ -668,11 +668,11 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328795,
-      "matchNo": 117842,
+      "telegramId": 4328794,
+      "matchNo": 117841,
       "time": "18:00",
-      "home": "FC Knutwil II",
-      "away": "FC Wauwil-Egolzwil",
+      "home": "FC Grosswangen-Ettiswil",
+      "away": "FC Schötz III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -683,11 +683,11 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328794,
-      "matchNo": 117841,
+      "telegramId": 4328795,
+      "matchNo": 117842,
       "time": "18:00",
-      "home": "FC Grosswangen-Ettiswil",
-      "away": "FC Schötz III",
+      "home": "FC Knutwil II",
+      "away": "FC Wauwil-Egolzwil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -803,11 +803,11 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328808,
-      "matchNo": 117855,
+      "telegramId": 4328807,
+      "matchNo": 117854,
       "time": "20:00",
-      "home": "FC Ruswil III",
-      "away": "FC Hochdorf III",
+      "home": "FC Altbüron-Grossdietwil",
+      "away": "FC Dagmersellen",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -818,11 +818,11 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328807,
-      "matchNo": 117854,
+      "telegramId": 4328808,
+      "matchNo": 117855,
       "time": "20:00",
-      "home": "FC Altbüron-Grossdietwil",
-      "away": "FC Dagmersellen",
+      "home": "FC Ruswil III",
+      "away": "FC Hochdorf III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -848,21 +848,6 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328806,
-      "matchNo": 117853,
-      "time": "20:00",
-      "home": "FC Wauwil-Egolzwil",
-      "away": "FC Eschenbach II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-04-17",
-      "section": "5. Liga - Gruppe 4"
-    },
-    {
       "telegramId": 4328804,
       "matchNo": 117851,
       "time": "20:00",
@@ -878,11 +863,26 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328811,
-      "matchNo": 117858,
+      "telegramId": 4328806,
+      "matchNo": 117853,
+      "time": "20:00",
+      "home": "FC Wauwil-Egolzwil",
+      "away": "FC Eschenbach II",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-04-17",
+      "section": "5. Liga - Gruppe 4"
+    },
+    {
+      "telegramId": 4328810,
+      "matchNo": 117857,
       "time": null,
-      "home": "FC Dagmersellen",
-      "away": "FC Wauwil-Egolzwil",
+      "home": "FC Hochdorf III",
+      "away": "FC Altbüron-Grossdietwil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -893,11 +893,11 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328810,
-      "matchNo": 117857,
+      "telegramId": 4328811,
+      "matchNo": 117858,
       "time": null,
-      "home": "FC Hochdorf III",
-      "away": "FC Altbüron-Grossdietwil",
+      "home": "FC Dagmersellen",
+      "away": "FC Wauwil-Egolzwil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1043,11 +1043,11 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328822,
-      "matchNo": 117869,
+      "telegramId": 4328821,
+      "matchNo": 117868,
       "time": null,
-      "home": "FC Dagmersellen",
-      "away": "FC Knutwil II",
+      "home": "FC Hochdorf III",
+      "away": "FC Grosswangen-Ettiswil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1058,11 +1058,11 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328821,
-      "matchNo": 117868,
+      "telegramId": 4328822,
+      "matchNo": 117869,
       "time": null,
-      "home": "FC Hochdorf III",
-      "away": "FC Grosswangen-Ettiswil",
+      "home": "FC Dagmersellen",
+      "away": "FC Knutwil II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1178,11 +1178,11 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328831,
-      "matchNo": 117878,
+      "telegramId": 4328830,
+      "matchNo": 117877,
       "time": "20:00",
-      "home": "FC Ruswil III",
-      "away": "FC Knutwil II",
+      "home": "FC Altbüron-Grossdietwil",
+      "away": "FC Grosswangen-Ettiswil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1193,11 +1193,11 @@
       "section": "5. Liga - Gruppe 4"
     },
     {
-      "telegramId": 4328830,
-      "matchNo": 117877,
+      "telegramId": 4328831,
+      "matchNo": 117878,
       "time": "20:00",
-      "home": "FC Altbüron-Grossdietwil",
-      "away": "FC Grosswangen-Ettiswil",
+      "home": "FC Ruswil III",
+      "away": "FC Knutwil II",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1226,8 +1226,8 @@
       "telegramId": 4328832,
       "matchNo": 117879,
       "time": null,
-      "home": "FC Hochdorf III",
-      "away": "SC Nebikon",
+      "home": "SC Nebikon",
+      "away": "FC Hochdorf III",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1406,123 +1406,20 @@
   "ranking": [
     {
       "rank": 1,
-      "team": "FC Dagmersellen",
+      "team": "FC Eschenbach II",
       "withdrawn": false,
-      "clubPageId": 347,
+      "clubPageId": 352,
       "played": 6,
       "wins": 6,
       "draws": 0,
       "losses": 0,
-      "bonus": "(4)",
-      "goalsFor": 29,
-      "goalsAgainst": 3,
-      "goalDiff": 26,
+      "bonus": "(1)",
+      "goalsFor": 22,
+      "goalsAgainst": 5,
+      "goalDiff": 17,
       "points": 18,
       "remark": null,
       "lineBelow": true,
-      "_clubTeams": [
-        {
-          "teamId": 30842,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30843,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 59541,
-          "label": "Junioren B 3. Stärkeklasse | Team Wiggertal",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 67766,
-          "label": "Junioren C 1. Stärkeklasse | Team Wiggertal I",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 73557,
-          "label": "Junioren C 2. Stärkeklasse | Team Wiggertal II",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30848,
-          "label": "Junioren C 3. Stärkeklasse | Team Wiggertal III",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30844,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30845,
-          "label": "Senioren 40+ Regional",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 48907,
-          "label": "Junioren D-9 | D9 a",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30849,
-          "label": "Junioren D-9 | D9 b",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 76514,
-          "label": "Junioren D-7 | D7 c",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30851,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 50570,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 45916,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 347
-        }
-      ]
-    },
-    {
-      "rank": 2,
-      "team": "FC Eschenbach II",
-      "withdrawn": false,
-      "clubPageId": 352,
-      "played": 5,
-      "wins": 5,
-      "draws": 0,
-      "losses": 0,
-      "bonus": "(1)",
-      "goalsFor": 20,
-      "goalsAgainst": 4,
-      "goalDiff": 16,
-      "points": 15,
-      "remark": null,
-      "lineBelow": false,
       "_clubTeams": [
         {
           "teamId": 30928,
@@ -1691,6 +1588,109 @@
           "label": "Plauschteam",
           "orgId": 7,
           "clubPageId": 352
+        }
+      ]
+    },
+    {
+      "rank": 2,
+      "team": "FC Dagmersellen",
+      "withdrawn": false,
+      "clubPageId": 347,
+      "played": 7,
+      "wins": 6,
+      "draws": 0,
+      "losses": 1,
+      "bonus": "(4)",
+      "goalsFor": 30,
+      "goalsAgainst": 5,
+      "goalDiff": 25,
+      "points": 18,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 30842,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30843,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 59541,
+          "label": "Junioren B 3. Stärkeklasse | Team Wiggertal",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 67766,
+          "label": "Junioren C 1. Stärkeklasse | Team Wiggertal I",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 73557,
+          "label": "Junioren C 2. Stärkeklasse | Team Wiggertal II",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30848,
+          "label": "Junioren C 3. Stärkeklasse | Team Wiggertal III",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30844,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30845,
+          "label": "Senioren 40+ Regional",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 48907,
+          "label": "Junioren D-9 | D9 a",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30849,
+          "label": "Junioren D-9 | D9 b",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 76514,
+          "label": "Junioren D-7 | D7 c",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30851,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 50570,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 45916,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 347
         }
       ]
     },
@@ -1934,15 +1934,15 @@
       "team": "FC Altbüron-Grossdietwil",
       "withdrawn": false,
       "clubPageId": 387,
-      "played": 5,
+      "played": 7,
       "wins": 3,
-      "draws": 0,
-      "losses": 2,
-      "bonus": "(8)",
-      "goalsFor": 11,
-      "goalsAgainst": 15,
-      "goalDiff": -4,
-      "points": 9,
+      "draws": 1,
+      "losses": 3,
+      "bonus": "(13)",
+      "goalsFor": 14,
+      "goalsAgainst": 19,
+      "goalDiff": -5,
+      "points": 10,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -1998,91 +1998,18 @@
     },
     {
       "rank": 5,
-      "team": "FC Knutwil II",
-      "withdrawn": false,
-      "clubPageId": 358,
-      "played": 6,
-      "wins": 2,
-      "draws": 1,
-      "losses": 3,
-      "bonus": "(4)",
-      "goalsFor": 9,
-      "goalsAgainst": 13,
-      "goalDiff": -4,
-      "points": 7,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31021,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31022,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 77915,
-          "label": "Junioren C 3. Stärkeklasse | Team Surental Ca",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 78489,
-          "label": "Junioren C 3. Stärkeklasse | Team Surental Cb",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 76653,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 76652,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31029,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31026,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 79544,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 358
-        }
-      ]
-    },
-    {
-      "rank": 6,
       "team": "FC Ruswil III",
       "withdrawn": false,
       "clubPageId": 375,
-      "played": 6,
-      "wins": 2,
+      "played": 7,
+      "wins": 3,
       "draws": 0,
       "losses": 4,
-      "bonus": "(5)",
-      "goalsFor": 15,
-      "goalsAgainst": 15,
-      "goalDiff": 0,
-      "points": 6,
+      "bonus": "(8)",
+      "goalsFor": 18,
+      "goalsAgainst": 17,
+      "goalDiff": 1,
+      "points": 9,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -2197,6 +2124,79 @@
       ]
     },
     {
+      "rank": 6,
+      "team": "FC Knutwil II",
+      "withdrawn": false,
+      "clubPageId": 358,
+      "played": 7,
+      "wins": 2,
+      "draws": 1,
+      "losses": 4,
+      "bonus": "(5)",
+      "goalsFor": 11,
+      "goalsAgainst": 16,
+      "goalDiff": -5,
+      "points": 7,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31021,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31022,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 77915,
+          "label": "Junioren C 3. Stärkeklasse | Team Surental Ca",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 78489,
+          "label": "Junioren C 3. Stärkeklasse | Team Surental Cb",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 76653,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 76652,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31029,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31026,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 79544,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 358
+        }
+      ]
+    },
+    {
       "rank": 7,
       "team": "FC Wauwil-Egolzwil",
       "withdrawn": false,
@@ -2205,7 +2205,7 @@
       "wins": 2,
       "draws": 0,
       "losses": 4,
-      "bonus": "(5)",
+      "bonus": "(6)",
       "goalsFor": 13,
       "goalsAgainst": 19,
       "goalDiff": -6,
@@ -2277,6 +2277,103 @@
     },
     {
       "rank": 8,
+      "team": "FC Grosswangen-Ettiswil",
+      "withdrawn": false,
+      "clubPageId": 357,
+      "played": 7,
+      "wins": 2,
+      "draws": 0,
+      "losses": 5,
+      "bonus": "(1)",
+      "goalsFor": 14,
+      "goalsAgainst": 25,
+      "goalDiff": -11,
+      "points": 6,
+      "remark": null,
+      "lineBelow": false,
+      "_clubTeams": [
+        {
+          "teamId": 31008,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 55487,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 31009,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 78736,
+          "label": "Junioren B 1. Stärkeklasse | Rottal Selection",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 46880,
+          "label": "Junioren C 3. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 31010,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 31011,
+          "label": "Senioren 40+ Regional",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 31014,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 43696,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 74981,
+          "label": "Junioren D-7",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 46024,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 31017,
+          "label": "Junioren E | Gelb",
+          "orgId": 7,
+          "clubPageId": 357
+        },
+        {
+          "teamId": 58082,
+          "label": "Junioren E Rot",
+          "orgId": 7,
+          "clubPageId": 357
+        }
+      ]
+    },
+    {
+      "rank": 9,
       "team": "SC Nebikon",
       "withdrawn": false,
       "clubPageId": 369,
@@ -2373,116 +2470,19 @@
       ]
     },
     {
-      "rank": 9,
-      "team": "FC Grosswangen-Ettiswil",
-      "withdrawn": false,
-      "clubPageId": 357,
-      "played": 6,
-      "wins": 1,
-      "draws": 0,
-      "losses": 5,
-      "bonus": "(0)",
-      "goalsFor": 13,
-      "goalsAgainst": 25,
-      "goalDiff": -12,
-      "points": 3,
-      "remark": null,
-      "lineBelow": false,
-      "_clubTeams": [
-        {
-          "teamId": 31008,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 55487,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 31009,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 78736,
-          "label": "Junioren B 1. Stärkeklasse | Rottal Selection",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 46880,
-          "label": "Junioren C 3. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 31010,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 31011,
-          "label": "Senioren 40+ Regional",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 31014,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 43696,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 74981,
-          "label": "Junioren D-7",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 46024,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 31017,
-          "label": "Junioren E | Gelb",
-          "orgId": 7,
-          "clubPageId": 357
-        },
-        {
-          "teamId": 58082,
-          "label": "Junioren E Rot",
-          "orgId": 7,
-          "clubPageId": 357
-        }
-      ]
-    },
-    {
       "rank": 10,
       "team": "FC Schötz III",
       "withdrawn": false,
       "clubPageId": 376,
-      "played": 5,
+      "played": 6,
       "wins": 0,
-      "draws": 0,
+      "draws": 1,
       "losses": 5,
-      "bonus": "(7)",
-      "goalsFor": 1,
-      "goalsAgainst": 35,
+      "bonus": "(21)",
+      "goalsFor": 4,
+      "goalsAgainst": 38,
       "goalDiff": -34,
-      "points": 0,
+      "points": 1,
       "remark": null,
       "lineBelow": false,
       "_clubTeams": [
@@ -2674,6 +2674,11 @@
       "club": "FC Ruswil"
     },
     {
+      "goals": 3,
+      "name": "Willi Severin",
+      "club": "FC Altbüron-Grossdietwil"
+    },
+    {
       "goals": 2,
       "name": "Brugger Ramon",
       "club": "FC Eschenbach"
@@ -2730,8 +2735,18 @@
     },
     {
       "goals": 2,
+      "name": "Steinmann Roger",
+      "club": "FC Schötz"
+    },
+    {
+      "goals": 2,
       "name": "Troxler Severin",
       "club": "FC Knutwil"
+    },
+    {
+      "goals": 2,
+      "name": "Vidi Mino",
+      "club": "FC Eschenbach"
     },
     {
       "goals": 2,
@@ -2740,8 +2755,8 @@
     },
     {
       "goals": 2,
-      "name": "Willi Severin",
-      "club": "FC Altbüron-Grossdietwil"
+      "name": "Vonmoos Ueli",
+      "club": "FC Dagmersellen"
     },
     {
       "goals": 2,
@@ -2790,6 +2805,11 @@
     },
     {
       "goals": 1,
+      "name": "Felber Mario",
+      "club": "FC Grosswangen-Ettiswil"
+    },
+    {
+      "goals": 1,
       "name": "Fellmann Corsin",
       "club": "SC Nebikon"
     },
@@ -2825,6 +2845,11 @@
     },
     {
       "goals": 1,
+      "name": "Hofer Manuel",
+      "club": "FC Altbüron-Grossdietwil"
+    },
+    {
+      "goals": 1,
       "name": "Huber Jan",
       "club": "FC Wauwil-Egolzwil"
     },
@@ -2847,6 +2872,11 @@
       "goals": 1,
       "name": "Langenstein Dave",
       "club": "FC Dagmersellen"
+    },
+    {
+      "goals": 1,
+      "name": "Lanz Neal",
+      "club": "FC Altbüron-Grossdietwil"
     },
     {
       "goals": 1,
@@ -2915,18 +2945,13 @@
     },
     {
       "goals": 1,
+      "name": "Traore Souleymane",
+      "club": "FC Schötz"
+    },
+    {
+      "goals": 1,
       "name": "Ulrich Luca",
       "club": "FC Eschenbach"
-    },
-    {
-      "goals": 1,
-      "name": "Vidi Mino",
-      "club": "FC Eschenbach"
-    },
-    {
-      "goals": 1,
-      "name": "Vonmoos Ueli",
-      "club": "FC Dagmersellen"
     },
     {
       "goals": 1,
@@ -2940,631 +2965,6 @@
     }
   ],
   "dossiers": [
-    {
-      "team": "FC Dagmersellen",
-      "clubPageId": 347,
-      "orgId": 7,
-      "teamId": 30843,
-      "teamLabel": "5. Liga",
-      "clubNumber": 2507,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2507.gif",
-      "clubTeams": [
-        {
-          "teamId": 30842,
-          "label": "3. Liga",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30843,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 59541,
-          "label": "Junioren B 3. Stärkeklasse | Team Wiggertal",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 67766,
-          "label": "Junioren C 1. Stärkeklasse | Team Wiggertal I",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 73557,
-          "label": "Junioren C 2. Stärkeklasse | Team Wiggertal II",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30848,
-          "label": "Junioren C 3. Stärkeklasse | Team Wiggertal III",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30844,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30845,
-          "label": "Senioren 40+ Regional",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 48907,
-          "label": "Junioren D-9 | D9 a",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30849,
-          "label": "Junioren D-9 | D9 b",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 76514,
-          "label": "Junioren D-7 | D7 c",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 30851,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 50570,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 347
-        },
-        {
-          "teamId": 45916,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 347
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4329655,
-          "matchNo": 703786,
-          "status": null,
-          "date": "2026-07-27",
-          "time": "20:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 369,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 2,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4321771,
-          "matchNo": 703315,
-          "status": null,
-          "date": "2026-08-11",
-          "time": "20:00",
-          "home": {
-            "name": "SC Reiden b",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 371,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": 4328755,
-          "matchNo": 117802,
-          "status": null,
-          "date": "2026-08-21",
-          "time": "20:00",
-          "home": {
-            "name": "FC Ruswil III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 1,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4374832,
-          "matchNo": 512494,
-          "status": null,
-          "date": "2026-09-01",
-          "time": "20:00",
-          "home": {
-            "name": "FC Dietwil",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 400,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 1,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4328766,
-          "matchNo": 117813,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "18:00",
-          "home": {
-            "name": "FC Wauwil-Egolzwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 391,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 1,
-          "awayGoals": 7,
-          "played": true
-        },
-        {
-          "telegramId": 4328771,
-          "matchNo": 117818,
-          "status": null,
-          "date": "2026-09-11",
-          "time": "20:00",
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "homeGoals": 7,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": 4328762,
-          "matchNo": 117809,
-          "status": null,
-          "date": "2026-09-19",
-          "time": "17:00",
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Altbüron-Grossdietwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 387,
-            "orgId": 7
-          },
-          "homeGoals": 4,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4328777,
-          "matchNo": 117824,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 358,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 0,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4405891,
-          "matchNo": 515118,
-          "status": null,
-          "date": "2026-09-29",
-          "time": "20:30",
-          "home": {
-            "name": "SC Buochs III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 343,
-            "orgId": 3
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 7,
-          "awayGoals": 6,
-          "played": true
-        },
-        {
-          "telegramId": 4328780,
-          "matchNo": 117827,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "17:00",
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": false,
-            "clubPageId": 369,
-            "orgId": 7
-          },
-          "homeGoals": 8,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117835,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "19:15",
-          "home": {
-            "name": "FC Eschenbach II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 352,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117836,
-          "status": null,
-          "date": "2026-10-22",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schötz III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 376,
-            "orgId": 3
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117845,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "20:00",
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hochdorf III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117847,
-          "status": null,
-          "date": "2027-04-10",
-          "time": null,
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ruswil III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117854,
-          "status": null,
-          "date": "2027-04-16",
-          "time": "20:00",
-          "home": {
-            "name": "FC Altbüron-Grossdietwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 387,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117858,
-          "status": null,
-          "date": "2027-04-24",
-          "time": null,
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Wauwil-Egolzwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 391,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117863,
-          "status": null,
-          "date": "2027-05-01",
-          "time": null,
-          "home": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117869,
-          "status": null,
-          "date": "2027-05-08",
-          "time": null,
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 358,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117872,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "18:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": false,
-            "clubPageId": 369,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117880,
-          "status": null,
-          "date": "2027-05-29",
-          "time": null,
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Eschenbach II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 352,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117881,
-          "status": null,
-          "date": "2027-06-05",
-          "time": null,
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Schötz III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 376,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117890,
-          "status": null,
-          "date": "2027-06-12",
-          "time": null,
-          "home": {
-            "name": "FC Hochdorf III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
     {
       "team": "FC Eschenbach II",
       "clubPageId": 352,
@@ -3937,31 +3337,7 @@
           "played": true
         },
         {
-          "telegramId": null,
-          "matchNo": 117825,
-          "status": null,
-          "date": "2026-10-08",
-          "time": "20:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": false,
-            "clubPageId": 369,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Eschenbach II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
+          "telegramId": 4328788,
           "matchNo": 117835,
           "status": null,
           "date": "2026-10-10",
@@ -3979,6 +3355,30 @@
             "own": false,
             "clubPageId": 347,
             "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117825,
+          "status": null,
+          "date": "2026-10-12",
+          "time": "20:15",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": false,
+            "clubPageId": 369,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Eschenbach II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -4239,6 +3639,631 @@
           },
           "away": {
             "name": "FC Eschenbach II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "FC Dagmersellen",
+      "clubPageId": 347,
+      "orgId": 7,
+      "teamId": 30843,
+      "teamLabel": "5. Liga",
+      "clubNumber": 2507,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2507.gif",
+      "clubTeams": [
+        {
+          "teamId": 30842,
+          "label": "3. Liga",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30843,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 59541,
+          "label": "Junioren B 3. Stärkeklasse | Team Wiggertal",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 67766,
+          "label": "Junioren C 1. Stärkeklasse | Team Wiggertal I",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 73557,
+          "label": "Junioren C 2. Stärkeklasse | Team Wiggertal II",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30848,
+          "label": "Junioren C 3. Stärkeklasse | Team Wiggertal III",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30844,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30845,
+          "label": "Senioren 40+ Regional",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 48907,
+          "label": "Junioren D-9 | D9 a",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30849,
+          "label": "Junioren D-9 | D9 b",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 76514,
+          "label": "Junioren D-7 | D7 c",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 30851,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 50570,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 347
+        },
+        {
+          "teamId": 45916,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 347
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4329655,
+          "matchNo": 703786,
+          "status": null,
+          "date": "2026-07-27",
+          "time": "20:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 369,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4321771,
+          "matchNo": 703315,
+          "status": null,
+          "date": "2026-08-11",
+          "time": "20:00",
+          "home": {
+            "name": "SC Reiden b",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 371,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4328755,
+          "matchNo": 117802,
+          "status": null,
+          "date": "2026-08-21",
+          "time": "20:00",
+          "home": {
+            "name": "FC Ruswil III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4374832,
+          "matchNo": 512494,
+          "status": null,
+          "date": "2026-09-01",
+          "time": "20:00",
+          "home": {
+            "name": "FC Dietwil",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 400,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4328766,
+          "matchNo": 117813,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "18:00",
+          "home": {
+            "name": "FC Wauwil-Egolzwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 391,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 7,
+          "played": true
+        },
+        {
+          "telegramId": 4328771,
+          "matchNo": 117818,
+          "status": null,
+          "date": "2026-09-11",
+          "time": "20:00",
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "homeGoals": 7,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4328762,
+          "matchNo": 117809,
+          "status": null,
+          "date": "2026-09-19",
+          "time": "17:00",
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Altbüron-Grossdietwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 387,
+            "orgId": 7
+          },
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4328777,
+          "matchNo": 117824,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 358,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4405891,
+          "matchNo": 515118,
+          "status": null,
+          "date": "2026-09-29",
+          "time": "20:30",
+          "home": {
+            "name": "SC Buochs III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 343,
+            "orgId": 3
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 7,
+          "awayGoals": 6,
+          "played": true
+        },
+        {
+          "telegramId": 4328780,
+          "matchNo": 117827,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "17:00",
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": false,
+            "clubPageId": 369,
+            "orgId": 7
+          },
+          "homeGoals": 8,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4328788,
+          "matchNo": 117835,
+          "status": null,
+          "date": "2026-10-10",
+          "time": "19:15",
+          "home": {
+            "name": "FC Eschenbach II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 352,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117836,
+          "status": null,
+          "date": "2026-10-22",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schötz III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 376,
+            "orgId": 3
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117845,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "20:00",
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hochdorf III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117847,
+          "status": null,
+          "date": "2027-04-10",
+          "time": null,
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ruswil III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117854,
+          "status": null,
+          "date": "2027-04-16",
+          "time": "20:00",
+          "home": {
+            "name": "FC Altbüron-Grossdietwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 387,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117858,
+          "status": null,
+          "date": "2027-04-24",
+          "time": null,
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Wauwil-Egolzwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 391,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117863,
+          "status": null,
+          "date": "2027-05-01",
+          "time": null,
+          "home": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117869,
+          "status": null,
+          "date": "2027-05-08",
+          "time": null,
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 358,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117872,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "18:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": false,
+            "clubPageId": 369,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117880,
+          "status": null,
+          "date": "2027-05-29",
+          "time": null,
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Eschenbach II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 352,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117881,
+          "status": null,
+          "date": "2027-06-05",
+          "time": null,
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Schötz III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 376,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117890,
+          "status": null,
+          "date": "2027-06-12",
+          "time": null,
+          "home": {
+            "name": "FC Hochdorf III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Dagmersellen",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -4695,30 +4720,6 @@
         },
         {
           "telegramId": null,
-          "matchNo": 117834,
-          "status": null,
-          "date": "2026-10-12",
-          "time": "20:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": false,
-            "clubPageId": 369,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Hochdorf III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
           "matchNo": 117837,
           "status": null,
           "date": "2026-10-17",
@@ -4735,6 +4736,30 @@
             "tier": null,
             "own": false,
             "clubPageId": 352,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117834,
+          "status": null,
+          "date": "2026-10-21",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hochdorf III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": false,
+            "clubPageId": 369,
             "orgId": 7
           },
           "homeGoals": null,
@@ -4916,18 +4941,18 @@
           "date": "2027-05-29",
           "time": null,
           "home": {
-            "name": "FC Hochdorf III",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
             "name": "SC Nebikon",
             "tier": null,
             "own": false,
             "clubPageId": 369,
             "orgId": 7
+          },
+          "away": {
+            "name": "FC Hochdorf III",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -5283,7 +5308,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328774,
           "matchNo": 117821,
           "status": null,
           "date": "2026-10-05",
@@ -5302,12 +5327,12 @@
             "clubPageId": 376,
             "orgId": 3
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328785,
           "matchNo": 117832,
           "status": null,
           "date": "2026-10-09",
@@ -5326,9 +5351,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "played": true
         },
         {
           "telegramId": null,
@@ -5589,625 +5614,6 @@
             "own": false,
             "clubPageId": 369,
             "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "FC Knutwil II",
-      "clubPageId": 358,
-      "orgId": 7,
-      "teamId": 31022,
-      "teamLabel": "5. Liga II",
-      "clubNumber": 2518,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2518.gif",
-      "clubTeams": [
-        {
-          "teamId": 31021,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31022,
-          "label": "5. Liga II",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 77915,
-          "label": "Junioren C 3. Stärkeklasse | Team Surental Ca",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 78489,
-          "label": "Junioren C 3. Stärkeklasse | Team Surental Cb",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 76653,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 76652,
-          "label": "Junioren D-9 b",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31029,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 31026,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 358
-        },
-        {
-          "teamId": 79544,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 358
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4306269,
-          "matchNo": 700628,
-          "status": null,
-          "date": "2026-07-21",
-          "time": "20:00",
-          "home": {
-            "name": "FC Gunzwil III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 353,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4306248,
-          "matchNo": 700612,
-          "status": null,
-          "date": "2026-07-24",
-          "time": "20:00",
-          "home": {
-            "name": "Hildisrieder SV",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 360,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 4,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4378198,
-          "matchNo": 705417,
-          "status": null,
-          "date": "2026-08-11",
-          "time": "20:00",
-          "home": {
-            "name": "FC Inter Altstadt",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 374,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 2,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4340080,
-          "matchNo": 704043,
-          "status": null,
-          "date": "2026-08-15",
-          "time": "18:00",
-          "home": {
-            "name": "FC Rothenburg III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 373,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 6,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": 4328758,
-          "matchNo": 117805,
-          "status": null,
-          "date": "2026-08-21",
-          "time": "20:00",
-          "home": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 2,
-          "awayGoals": 5,
-          "played": true
-        },
-        {
-          "telegramId": 4374815,
-          "matchNo": 512477,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Steinhausen III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 401,
-            "orgId": 7
-          },
-          "homeGoals": 6,
-          "awayGoals": 7,
-          "played": true
-        },
-        {
-          "telegramId": 4328759,
-          "matchNo": 117806,
-          "status": null,
-          "date": "2026-08-30",
-          "time": "16:00",
-          "home": {
-            "name": "FC Schötz III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 376,
-            "orgId": 3
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 0,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4328768,
-          "matchNo": 117815,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "19:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": false,
-            "clubPageId": 369,
-            "orgId": 7
-          },
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4328770,
-          "matchNo": 117817,
-          "status": null,
-          "date": "2026-09-12",
-          "time": "19:00",
-          "home": {
-            "name": "FC Eschenbach II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 352,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 3,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": 4328777,
-          "matchNo": 117824,
-          "status": null,
-          "date": "2026-09-26",
-          "time": "18:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 347,
-            "orgId": 7
-          },
-          "homeGoals": 0,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4328781,
-          "matchNo": 117828,
-          "status": null,
-          "date": "2026-10-04",
-          "time": "16:00",
-          "home": {
-            "name": "FC Hochdorf III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 6,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117833,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ruswil III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117839,
-          "status": null,
-          "date": "2026-10-16",
-          "time": "20:00",
-          "home": {
-            "name": "FC Altbüron-Grossdietwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 387,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117842,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "18:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Wauwil-Egolzwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 391,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117850,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117851,
-          "status": null,
-          "date": "2027-04-17",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Schötz III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 376,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117860,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "18:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": false,
-            "clubPageId": 369,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117862,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Eschenbach II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 352,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117869,
-          "status": null,
-          "date": "2027-05-08",
-          "time": null,
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 347,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117873,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hochdorf III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117878,
-          "status": null,
-          "date": "2027-05-28",
-          "time": "20:00",
-          "home": {
-            "name": "FC Ruswil III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117884,
-          "status": null,
-          "date": "2027-06-05",
-          "time": "20:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Altbüron-Grossdietwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 387,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117887,
-          "status": null,
-          "date": "2027-06-12",
-          "time": "20:00",
-          "home": {
-            "name": "FC Wauwil-Egolzwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 391,
-            "orgId": 7
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -6627,7 +6033,7 @@
           "matchNo": 117833,
           "status": null,
           "date": "2026-10-10",
-          "time": "20:00",
+          "time": "18:00",
           "home": {
             "name": "FC Knutwil II",
             "tier": null,
@@ -6642,9 +6048,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "played": true
         },
         {
           "telegramId": null,
@@ -6905,6 +6311,625 @@
             "own": false,
             "clubPageId": 352,
             "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "FC Knutwil II",
+      "clubPageId": 358,
+      "orgId": 7,
+      "teamId": 31022,
+      "teamLabel": "5. Liga II",
+      "clubNumber": 2518,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2518.gif",
+      "clubTeams": [
+        {
+          "teamId": 31021,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31022,
+          "label": "5. Liga II",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 77915,
+          "label": "Junioren C 3. Stärkeklasse | Team Surental Ca",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 78489,
+          "label": "Junioren C 3. Stärkeklasse | Team Surental Cb",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 76653,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 76652,
+          "label": "Junioren D-9 b",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31029,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 31026,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 358
+        },
+        {
+          "teamId": 79544,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 358
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4306269,
+          "matchNo": 700628,
+          "status": null,
+          "date": "2026-07-21",
+          "time": "20:00",
+          "home": {
+            "name": "FC Gunzwil III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 353,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4306248,
+          "matchNo": 700612,
+          "status": null,
+          "date": "2026-07-24",
+          "time": "20:00",
+          "home": {
+            "name": "Hildisrieder SV",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 360,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 4,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4378198,
+          "matchNo": 705417,
+          "status": null,
+          "date": "2026-08-11",
+          "time": "20:00",
+          "home": {
+            "name": "FC Inter Altstadt",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 374,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4340080,
+          "matchNo": 704043,
+          "status": null,
+          "date": "2026-08-15",
+          "time": "18:00",
+          "home": {
+            "name": "FC Rothenburg III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 373,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 6,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4328758,
+          "matchNo": 117805,
+          "status": null,
+          "date": "2026-08-21",
+          "time": "20:00",
+          "home": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 2,
+          "awayGoals": 5,
+          "played": true
+        },
+        {
+          "telegramId": 4374815,
+          "matchNo": 512477,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Steinhausen III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
+          },
+          "homeGoals": 6,
+          "awayGoals": 7,
+          "played": true
+        },
+        {
+          "telegramId": 4328759,
+          "matchNo": 117806,
+          "status": null,
+          "date": "2026-08-30",
+          "time": "16:00",
+          "home": {
+            "name": "FC Schötz III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 376,
+            "orgId": 3
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 0,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4328768,
+          "matchNo": 117815,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "19:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": false,
+            "clubPageId": 369,
+            "orgId": 7
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4328770,
+          "matchNo": 117817,
+          "status": null,
+          "date": "2026-09-12",
+          "time": "19:00",
+          "home": {
+            "name": "FC Eschenbach II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 352,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": 4328777,
+          "matchNo": 117824,
+          "status": null,
+          "date": "2026-09-26",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 347,
+            "orgId": 7
+          },
+          "homeGoals": 0,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4328781,
+          "matchNo": 117828,
+          "status": null,
+          "date": "2026-10-04",
+          "time": "16:00",
+          "home": {
+            "name": "FC Hochdorf III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 6,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117833,
+          "status": null,
+          "date": "2026-10-10",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ruswil III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117839,
+          "status": null,
+          "date": "2026-10-16",
+          "time": "20:00",
+          "home": {
+            "name": "FC Altbüron-Grossdietwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 387,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117842,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "18:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Wauwil-Egolzwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 391,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117850,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117851,
+          "status": null,
+          "date": "2027-04-17",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Schötz III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 376,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117860,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "18:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": false,
+            "clubPageId": 369,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117862,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Eschenbach II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 352,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117869,
+          "status": null,
+          "date": "2027-05-08",
+          "time": null,
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 347,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117873,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hochdorf III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117878,
+          "status": null,
+          "date": "2027-05-28",
+          "time": "20:00",
+          "home": {
+            "name": "FC Ruswil III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117884,
+          "status": null,
+          "date": "2027-06-05",
+          "time": "20:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Altbüron-Grossdietwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 387,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117887,
+          "status": null,
+          "date": "2027-06-12",
+          "time": "20:00",
+          "home": {
+            "name": "FC Wauwil-Egolzwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 391,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -7177,30 +7202,6 @@
         },
         {
           "telegramId": null,
-          "matchNo": 117831,
-          "status": null,
-          "date": "2026-10-10",
-          "time": "18:00",
-          "home": {
-            "name": "FC Wauwil-Egolzwil",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Schötz III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 376,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
           "matchNo": 117840,
           "status": null,
           "date": "2026-10-15",
@@ -7218,6 +7219,30 @@
             "own": false,
             "clubPageId": 357,
             "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117831,
+          "status": null,
+          "date": "2026-10-20",
+          "time": "20:00",
+          "home": {
+            "name": "FC Wauwil-Egolzwil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Schötz III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 376,
+            "orgId": 3
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -7458,577 +7483,6 @@
             "own": false,
             "clubPageId": 358,
             "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        }
-      ]
-    },
-    {
-      "team": "SC Nebikon",
-      "clubPageId": 369,
-      "orgId": 7,
-      "teamId": 49936,
-      "teamLabel": "5. Liga",
-      "clubNumber": 2529,
-      "clubLogo": "https://blob.football.ch/logos/Verein/2529.gif",
-      "clubTeams": [
-        {
-          "teamId": 73533,
-          "label": "Youth League A | Team Wiggertal",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 45989,
-          "label": "Frauen 2. Liga",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 31193,
-          "label": "4. Liga",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 49936,
-          "label": "5. Liga",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 75764,
-          "label": "Juniorinnen FF-17 2. Stärkeklasse",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 31195,
-          "label": "Senioren 30+ Regional",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 31196,
-          "label": "Senioren 40+ Promotion",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 31199,
-          "label": "Junioren D-9 a",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 78553,
-          "label": "Junioren D-7 b",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 76087,
-          "label": "Junioren D-7 c",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 42795,
-          "label": "Junioren E a",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 31201,
-          "label": "Junioren E b",
-          "orgId": 7,
-          "clubPageId": 369
-        },
-        {
-          "teamId": 54124,
-          "label": "Junioren E c",
-          "orgId": 7,
-          "clubPageId": 369
-        }
-      ],
-      "matches": [
-        {
-          "telegramId": 4329655,
-          "matchNo": 703786,
-          "status": null,
-          "date": "2026-07-27",
-          "time": "20:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 347,
-            "orgId": 7
-          },
-          "homeGoals": 2,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4328757,
-          "matchNo": 117804,
-          "status": null,
-          "date": "2026-08-22",
-          "time": "20:00",
-          "home": {
-            "name": "FC Wauwil-Egolzwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 391,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 5,
-          "awayGoals": 2,
-          "played": true
-        },
-        {
-          "telegramId": 4374844,
-          "matchNo": 512506,
-          "status": null,
-          "date": "2026-08-25",
-          "time": "20:30",
-          "home": {
-            "name": "FC Horw III",
-            "tier": 5,
-            "own": false,
-            "clubPageId": 356,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": 5,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 9,
-          "awayGoals": 3,
-          "played": true
-        },
-        {
-          "telegramId": 4328768,
-          "matchNo": 117815,
-          "status": null,
-          "date": "2026-09-05",
-          "time": "19:00",
-          "home": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 358,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 1,
-          "awayGoals": 1,
-          "played": true
-        },
-        {
-          "telegramId": 4328760,
-          "matchNo": 117807,
-          "status": null,
-          "date": "2026-09-17",
-          "time": "20:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "homeGoals": 2,
-          "awayGoals": 9,
-          "played": true
-        },
-        {
-          "telegramId": 4328769,
-          "matchNo": 117816,
-          "status": null,
-          "date": "2026-09-21",
-          "time": "20:15",
-          "home": {
-            "name": "FC Schötz III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 376,
-            "orgId": 3
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 1,
-          "awayGoals": 7,
-          "played": true
-        },
-        {
-          "telegramId": 4328780,
-          "matchNo": 117827,
-          "status": null,
-          "date": "2026-10-03",
-          "time": "17:00",
-          "home": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 347,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": 8,
-          "awayGoals": 0,
-          "played": true
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117825,
-          "status": null,
-          "date": "2026-10-08",
-          "time": "20:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Eschenbach II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 352,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117834,
-          "status": null,
-          "date": "2026-10-12",
-          "time": "20:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Hochdorf III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117838,
-          "status": null,
-          "date": "2026-10-16",
-          "time": "20:00",
-          "home": {
-            "name": "FC Ruswil III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117843,
-          "status": null,
-          "date": "2026-10-24",
-          "time": "17:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Altbüron-Grossdietwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 387,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117849,
-          "status": null,
-          "date": "2027-04-10",
-          "time": "18:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Wauwil-Egolzwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 391,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117852,
-          "status": null,
-          "date": "2027-04-17",
-          "time": null,
-          "home": {
-            "name": "FC Grosswangen-Ettiswil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 357,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117860,
-          "status": null,
-          "date": "2027-04-24",
-          "time": "18:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Knutwil II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 358,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117861,
-          "status": null,
-          "date": "2027-05-01",
-          "time": "18:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Schötz III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 376,
-            "orgId": 3
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117870,
-          "status": null,
-          "date": "2027-05-08",
-          "time": "19:30",
-          "home": {
-            "name": "FC Eschenbach II",
-            "tier": null,
-            "own": false,
-            "clubPageId": 352,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117872,
-          "status": null,
-          "date": "2027-05-22",
-          "time": "18:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Dagmersellen",
-            "tier": null,
-            "own": false,
-            "clubPageId": 347,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117879,
-          "status": null,
-          "date": "2027-05-29",
-          "time": null,
-          "home": {
-            "name": "FC Hochdorf III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 355,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117883,
-          "status": null,
-          "date": "2027-06-05",
-          "time": "18:00",
-          "home": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
-          },
-          "away": {
-            "name": "FC Ruswil III",
-            "tier": null,
-            "own": false,
-            "clubPageId": 375,
-            "orgId": 7
-          },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
-        },
-        {
-          "telegramId": null,
-          "matchNo": 117888,
-          "status": null,
-          "date": "2027-06-11",
-          "time": "20:00",
-          "home": {
-            "name": "FC Altbüron-Grossdietwil",
-            "tier": null,
-            "own": false,
-            "clubPageId": 387,
-            "orgId": 7
-          },
-          "away": {
-            "name": "SC Nebikon",
-            "tier": null,
-            "own": true,
-            "clubPageId": null,
-            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -8366,7 +7820,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328785,
           "matchNo": 117832,
           "status": null,
           "date": "2026-10-09",
@@ -8385,9 +7839,9 @@
             "clubPageId": 387,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 1,
+          "awayGoals": 0,
+          "played": true
         },
         {
           "telegramId": null,
@@ -8644,6 +8098,577 @@
           },
           "away": {
             "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        }
+      ]
+    },
+    {
+      "team": "SC Nebikon",
+      "clubPageId": 369,
+      "orgId": 7,
+      "teamId": 49936,
+      "teamLabel": "5. Liga",
+      "clubNumber": 2529,
+      "clubLogo": "https://blob.football.ch/logos/Verein/2529.gif",
+      "clubTeams": [
+        {
+          "teamId": 73533,
+          "label": "Youth League A | Team Wiggertal",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 45989,
+          "label": "Frauen 2. Liga",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 31193,
+          "label": "4. Liga",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 49936,
+          "label": "5. Liga",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 75764,
+          "label": "Juniorinnen FF-17 2. Stärkeklasse",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 31195,
+          "label": "Senioren 30+ Regional",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 31196,
+          "label": "Senioren 40+ Promotion",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 31199,
+          "label": "Junioren D-9 a",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 78553,
+          "label": "Junioren D-7 b",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 76087,
+          "label": "Junioren D-7 c",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 42795,
+          "label": "Junioren E a",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 31201,
+          "label": "Junioren E b",
+          "orgId": 7,
+          "clubPageId": 369
+        },
+        {
+          "teamId": 54124,
+          "label": "Junioren E c",
+          "orgId": 7,
+          "clubPageId": 369
+        }
+      ],
+      "matches": [
+        {
+          "telegramId": 4329655,
+          "matchNo": 703786,
+          "status": null,
+          "date": "2026-07-27",
+          "time": "20:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 347,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4328757,
+          "matchNo": 117804,
+          "status": null,
+          "date": "2026-08-22",
+          "time": "20:00",
+          "home": {
+            "name": "FC Wauwil-Egolzwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 391,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 5,
+          "awayGoals": 2,
+          "played": true
+        },
+        {
+          "telegramId": 4374844,
+          "matchNo": 512506,
+          "status": null,
+          "date": "2026-08-25",
+          "time": "20:30",
+          "home": {
+            "name": "FC Horw III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 9,
+          "awayGoals": 3,
+          "played": true
+        },
+        {
+          "telegramId": 4328768,
+          "matchNo": 117815,
+          "status": null,
+          "date": "2026-09-05",
+          "time": "19:00",
+          "home": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 358,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 1,
+          "played": true
+        },
+        {
+          "telegramId": 4328760,
+          "matchNo": 117807,
+          "status": null,
+          "date": "2026-09-17",
+          "time": "20:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "homeGoals": 2,
+          "awayGoals": 9,
+          "played": true
+        },
+        {
+          "telegramId": 4328769,
+          "matchNo": 117816,
+          "status": null,
+          "date": "2026-09-21",
+          "time": "20:15",
+          "home": {
+            "name": "FC Schötz III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 376,
+            "orgId": 3
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 1,
+          "awayGoals": 7,
+          "played": true
+        },
+        {
+          "telegramId": 4328780,
+          "matchNo": 117827,
+          "status": null,
+          "date": "2026-10-03",
+          "time": "17:00",
+          "home": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 347,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": 8,
+          "awayGoals": 0,
+          "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117825,
+          "status": null,
+          "date": "2026-10-12",
+          "time": "20:15",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Eschenbach II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 352,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117838,
+          "status": null,
+          "date": "2026-10-16",
+          "time": "20:00",
+          "home": {
+            "name": "FC Ruswil III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117834,
+          "status": null,
+          "date": "2026-10-21",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hochdorf III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117843,
+          "status": null,
+          "date": "2026-10-24",
+          "time": "17:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Altbüron-Grossdietwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 387,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117849,
+          "status": null,
+          "date": "2027-04-10",
+          "time": "18:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Wauwil-Egolzwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 391,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117852,
+          "status": null,
+          "date": "2027-04-17",
+          "time": null,
+          "home": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117860,
+          "status": null,
+          "date": "2027-04-24",
+          "time": "18:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Knutwil II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 358,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117861,
+          "status": null,
+          "date": "2027-05-01",
+          "time": "18:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Schötz III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 376,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117870,
+          "status": null,
+          "date": "2027-05-08",
+          "time": "19:30",
+          "home": {
+            "name": "FC Eschenbach II",
+            "tier": null,
+            "own": false,
+            "clubPageId": 352,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117872,
+          "status": null,
+          "date": "2027-05-22",
+          "time": "18:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Dagmersellen",
+            "tier": null,
+            "own": false,
+            "clubPageId": 347,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117879,
+          "status": null,
+          "date": "2027-05-29",
+          "time": null,
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Hochdorf III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117883,
+          "status": null,
+          "date": "2027-06-05",
+          "time": "18:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": null,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Ruswil III",
+            "tier": null,
+            "own": false,
+            "clubPageId": 375,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 117888,
+          "status": null,
+          "date": "2027-06-11",
+          "time": "20:00",
+          "home": {
+            "name": "FC Altbüron-Grossdietwil",
+            "tier": null,
+            "own": false,
+            "clubPageId": 387,
+            "orgId": 7
+          },
+          "away": {
+            "name": "SC Nebikon",
             "tier": null,
             "own": true,
             "clubPageId": null,
@@ -8985,7 +9010,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328774,
           "matchNo": 117821,
           "status": null,
           "date": "2026-10-05",
@@ -9004,16 +9029,16 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 3,
+          "played": true
         },
         {
           "telegramId": null,
           "matchNo": 117831,
           "status": null,
-          "date": "2026-10-10",
-          "time": "18:00",
+          "date": "2026-10-20",
+          "time": "20:00",
           "home": {
             "name": "FC Wauwil-Egolzwil",
             "tier": null,
@@ -34270,6 +34295,679 @@
         }
       }
     },
+    "4328774": {
+      "telegramId": 4328774,
+      "matchNo": 117821,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 4",
+      "date": "2026-10-05",
+      "time": "20:00",
+      "venue": "Aengelgehr, Altbüron - 1",
+      "home": {
+        "name": "FC Altbüron-Grossdietwil",
+        "teamId": 31428,
+        "clubId": 2549,
+        "logo": "https://blob.football.ch/logos/Verein/2549.gif"
+      },
+      "away": {
+        "name": "FC Schötz III",
+        "teamId": 31274,
+        "clubId": 2538,
+        "logo": "https://blob.football.ch/logos/Verein/2538.gif"
+      },
+      "score": {
+        "home": 3,
+        "away": 3
+      },
+      "halftime": {
+        "home": 0,
+        "away": 3
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 71892,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 7,
+          "stoppage": 0,
+          "minuteRaw": "7'",
+          "label": "Tor Schötz",
+          "detail": "0:1Torschütze Roger Steinmann",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Roger Steinmann"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1371161,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 12,
+          "stoppage": 0,
+          "minuteRaw": "12'",
+          "label": "Verwarnung Gian-Luca Tomé (Schötz)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1823263,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 27,
+          "stoppage": 0,
+          "minuteRaw": "27'",
+          "label": "Tor Schötz",
+          "detail": "0:2Torschütze Souleymane Traore",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Souleymane Traore"
+        },
+        {
+          "eventId": 1,
+          "roleId": 71892,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 32,
+          "stoppage": 0,
+          "minuteRaw": "32'",
+          "label": "Tor Schötz",
+          "detail": "0:3Torschütze Roger Steinmann",
+          "runningScore": {
+            "home": 0,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Roger Steinmann"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1164807,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 56,
+          "stoppage": 0,
+          "minuteRaw": "56'",
+          "label": "Tor Altbüron-Grossd.",
+          "detail": "1:3Torschütze Neal Lanz",
+          "runningScore": {
+            "home": 1,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Neal Lanz"
+        },
+        {
+          "eventId": 1,
+          "roleId": 975317,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 58,
+          "stoppage": 0,
+          "minuteRaw": "58'",
+          "label": "Tor Altbüron-Grossd.",
+          "detail": "2:3Torschütze Severin Willi",
+          "runningScore": {
+            "home": 2,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Severin Willi"
+        },
+        {
+          "eventId": 3,
+          "roleId": 938668,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 65,
+          "stoppage": 0,
+          "minuteRaw": "65'",
+          "label": "Verwarnung Lukas Lingg (Altbüron-Grossd.)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1119522,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Tor Altbüron-Grossd.",
+          "detail": "3:3Torschütze Manuel Hofer",
+          "runningScore": {
+            "home": 3,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Manuel Hofer"
+        },
+        {
+          "eventId": 3,
+          "roleId": 967347,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 71,
+          "stoppage": 0,
+          "minuteRaw": "71'",
+          "label": "Verwarnung Adrian Thaqi (Schötz)",
+          "detail": ""
+        },
+        {
+          "eventId": 4,
+          "roleId": 1371161,
+          "type": "secondYellow",
+          "icon": "gelbrot.gif",
+          "minute": 87,
+          "stoppage": 0,
+          "minuteRaw": "87'",
+          "label": "Ausschluss Gian-Luca Tomé (Schötz)",
+          "detail": "2. Verwarnung"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1056973,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 87,
+          "stoppage": 0,
+          "minuteRaw": "87'",
+          "label": "Verwarnung Fabian Häfliger (Altbüron-Grossd.)",
+          "detail": ""
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Altbüron-Grossdietwil",
+          "starters": [
+            {
+              "personId": 786804,
+              "roleId": 880851,
+              "number": 1,
+              "name": "Dominik Schneider",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1050570,
+              "roleId": 1209361,
+              "number": 4,
+              "name": "Fabio Meier",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1101368,
+              "roleId": 1271636,
+              "number": 20,
+              "name": "Jonas Nyffenegger",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 979245,
+              "roleId": 1119522,
+              "number": 16,
+              "name": "Manuel Hofer",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "70'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 833349,
+              "roleId": 939157,
+              "number": 22,
+              "name": "Lukas Schneider",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 640402,
+              "roleId": 688143,
+              "number": 10,
+              "name": "Samoel Nikaj",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 832924,
+              "roleId": 938668,
+              "number": 15,
+              "name": "Lukas Lingg",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "65'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 885898,
+              "roleId": 1004857,
+              "number": 19,
+              "name": "Alsen Dervisoski",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1029250,
+              "roleId": 1182188,
+              "number": 13,
+              "name": "Noah Blum",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 639137,
+              "roleId": 686672,
+              "number": 23,
+              "name": "René Häfliger",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 862527,
+              "roleId": 975317,
+              "number": 9,
+              "name": "Severin Willi",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "58'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1029575,
+              "roleId": 1182694,
+              "number": 5,
+              "name": "Simon Bucher",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 927278,
+              "roleId": 1056973,
+              "number": 7,
+              "name": "Fabian Häfliger",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "87'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1014769,
+              "roleId": 1164807,
+              "number": 14,
+              "name": "Neal Lanz",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "56'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1041437,
+              "roleId": 1198102,
+              "number": 12,
+              "name": "Tom Floyd Heinemann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1493314,
+              "roleId": 1772226,
+              "number": 2,
+              "name": "Colin Haas",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 532677,
+              "name": "Florian Kölliker"
+            },
+            {
+              "personId": 521661,
+              "name": "Silvan Affentranger"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "FC Schötz III",
+          "starters": [
+            {
+              "personId": 893841,
+              "roleId": 1014996,
+              "number": 1,
+              "name": "Jan Zemp",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1103778,
+              "roleId": 1274638,
+              "number": 17,
+              "name": "Timon Erni",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 801720,
+              "roleId": 899638,
+              "number": 3,
+              "name": "Janick Hunkeler",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 954864,
+              "roleId": 1091831,
+              "number": 6,
+              "name": "Jason Willimann",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1555603,
+              "roleId": 1852010,
+              "number": 2,
+              "name": "Miran Useini",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1179803,
+              "roleId": 1371161,
+              "number": 26,
+              "name": "Gian-Luca Tomé",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [
+                {
+                  "icon": "gelbrot.gif",
+                  "minute": "87'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "12'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 73212,
+              "roleId": 73212,
+              "number": 24,
+              "name": "Marco Gut",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 940860,
+              "roleId": 1073507,
+              "number": 14,
+              "name": "Enis Dervishaj",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1205704,
+              "roleId": 1403843,
+              "number": 8,
+              "name": "Essey Mulugeta",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 71892,
+              "roleId": 71892,
+              "number": 19,
+              "name": "Roger Steinmann",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "32'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "7'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 856074,
+              "roleId": 967347,
+              "number": 77,
+              "name": "Adrian Thaqi",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "71'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 827033,
+              "roleId": 931356,
+              "number": 5,
+              "name": "Marcio Lampreia",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 796562,
+              "roleId": 893538,
+              "number": 20,
+              "name": "Kevin Primoschitz",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 889894,
+              "roleId": 1009819,
+              "number": 25,
+              "name": "Kevin Kunstek",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1061973,
+              "roleId": 1222899,
+              "number": 21,
+              "name": "Fabio Ferreira Parreiras",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1533252,
+              "roleId": 1823263,
+              "number": 23,
+              "name": "Souleymane Traore",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "27'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 887642,
+              "roleId": 1007057,
+              "number": 7,
+              "name": "Kelmend Ransi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1260901,
+              "roleId": 1477182,
+              "number": 9,
+              "name": "Hugo Cardoso Borja",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 893841,
+              "name": "Jan Zemp"
+            },
+            {
+              "personId": 994351,
+              "name": "Manuel Röthlin"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Jannick Primoschitz"
+            },
+            {
+              "name": "Kened Ransi"
+            },
+            {
+              "name": "Klementin Ransi"
+            },
+            {
+              "name": "Marc Josef Riedweg"
+            },
+            {
+              "name": "Fabian Röthlin"
+            },
+            {
+              "name": "Manuel Röthlin"
+            },
+            {
+              "name": "Julian Strasser"
+            },
+            {
+              "name": "Sebastian von Rohr"
+            },
+            {
+              "name": "Samuel Fischer"
+            },
+            {
+              "name": "Nils Häfliger"
+            },
+            {
+              "name": "Reto Birrer"
+            },
+            {
+              "name": "Lian Lustenberger"
+            },
+            {
+              "name": "David Ladeira Goncalves"
+            },
+            {
+              "name": "Kevin Thaqi"
+            },
+            {
+              "name": "Mike Ronny Maienfisch"
+            },
+            {
+              "name": "Mattia Stefano Rüssi"
+            }
+          ]
+        }
+      }
+    },
     "4328775": {
       "telegramId": 4328775,
       "matchNo": 117822,
@@ -37895,6 +38593,1436 @@
             }
           ],
           "absent": []
+        }
+      }
+    },
+    "4328785": {
+      "telegramId": 4328785,
+      "matchNo": 117832,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 4",
+      "date": "2026-10-09",
+      "time": "20:00",
+      "venue": "Raiffeisen Arena Gutmoos, Grosswangen - Gutmoos 1",
+      "home": {
+        "name": "FC Grosswangen-Ettiswil",
+        "teamId": 31009,
+        "clubId": 2517,
+        "logo": "https://blob.football.ch/logos/Verein/2517.gif"
+      },
+      "away": {
+        "name": "FC Altbüron-Grossdietwil",
+        "teamId": 31428,
+        "clubId": 2549,
+        "logo": "https://blob.football.ch/logos/Verein/2549.gif"
+      },
+      "score": {
+        "home": 1,
+        "away": 0
+      },
+      "halftime": {
+        "home": 0,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1052166,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 58,
+          "stoppage": 0,
+          "minuteRaw": "58'",
+          "label": "Tor Grosswangen-Ettiswil",
+          "detail": "1:0Torschütze Mario Felber",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Mario Felber"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Grosswangen-Ettiswil",
+          "starters": [
+            {
+              "personId": 944767,
+              "roleId": 1078602,
+              "number": 1,
+              "name": "Sascha Wiederkehr",
+              "captain": true,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1010338,
+              "roleId": 1159436,
+              "number": 4,
+              "name": "Fabio Arnold",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 837419,
+              "roleId": 943732,
+              "number": 22,
+              "name": "Simon Willi",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 746669,
+              "roleId": 829224,
+              "number": 14,
+              "name": "Adrian Felber",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 998165,
+              "roleId": 1143402,
+              "number": 21,
+              "name": "Dario Christen",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 923657,
+              "roleId": 1052166,
+              "number": 16,
+              "name": "Mario Felber",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "58'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 1151351,
+              "roleId": 1334241,
+              "number": 10,
+              "name": "Livio Dahinden",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 651653,
+              "roleId": 702603,
+              "number": 17,
+              "name": "Severin Fischer",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 933254,
+              "roleId": 1064239,
+              "number": 15,
+              "name": "Massimo Folini",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 944778,
+              "roleId": 1078614,
+              "number": 6,
+              "name": "Pascal Imgrüt",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1328950,
+              "roleId": 1565626,
+              "number": 9,
+              "name": "Patrick Höltschi",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 891097,
+              "roleId": 1011287,
+              "number": 32,
+              "name": "Severin Zuppiger",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1031283,
+              "roleId": 1184926,
+              "number": 8,
+              "name": "Marius Imgrüt",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 859132,
+              "roleId": 971070,
+              "number": 12,
+              "name": "Marc Schwegler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 958506,
+              "roleId": 1096749,
+              "number": 18,
+              "name": "Nelson Soran Teixeira Da Costa Aulh",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1178205,
+              "roleId": 1368922,
+              "number": 5,
+              "name": "Nico Schwegler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 837424,
+              "name": "Jan Bättig"
+            }
+          ],
+          "absent": []
+        },
+        "away": {
+          "team": "FC Altbüron-Grossdietwil",
+          "starters": [
+            {
+              "personId": 786804,
+              "roleId": 880851,
+              "number": 1,
+              "name": "Dominik Schneider",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1101368,
+              "roleId": 1271636,
+              "number": 20,
+              "name": "Jonas Nyffenegger",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 979245,
+              "roleId": 1119522,
+              "number": 16,
+              "name": "Manuel Hofer",
+              "captain": true,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 832924,
+              "roleId": 938668,
+              "number": 15,
+              "name": "Lukas Lingg",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 640402,
+              "roleId": 688143,
+              "number": 10,
+              "name": "Samoel Nikaj",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 898259,
+              "roleId": 1020767,
+              "number": 18,
+              "name": "Micha Derendinger",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 833349,
+              "roleId": 939157,
+              "number": 22,
+              "name": "Lukas Schneider",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1029250,
+              "roleId": 1182188,
+              "number": 13,
+              "name": "Noah Blum",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 639137,
+              "roleId": 686672,
+              "number": 23,
+              "name": "René Häfliger",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 927278,
+              "roleId": 1056973,
+              "number": 7,
+              "name": "Fabian Häfliger",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 862527,
+              "roleId": 975317,
+              "number": 9,
+              "name": "Severin Willi",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1029575,
+              "roleId": 1182694,
+              "number": 5,
+              "name": "Simon Bucher",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1031347,
+              "roleId": 1185003,
+              "number": 6,
+              "name": "Gian Birrer",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 915195,
+              "roleId": 1041720,
+              "number": 17,
+              "name": "Kevin Seiler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1014769,
+              "roleId": 1164807,
+              "number": 14,
+              "name": "Neal Lanz",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1041437,
+              "roleId": 1198102,
+              "number": 12,
+              "name": "Tom Floyd Heinemann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 532677,
+              "name": "Florian Kölliker"
+            },
+            {
+              "personId": 521661,
+              "name": "Silvan Affentranger"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Colin Haas"
+            },
+            {
+              "name": "Alsen Dervisoski"
+            },
+            {
+              "name": "Fabio Meier"
+            }
+          ]
+        }
+      }
+    },
+    "4328786": {
+      "telegramId": 4328786,
+      "matchNo": 117833,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 4",
+      "date": "2026-10-10",
+      "time": "18:00",
+      "venue": "FC Knutwil, Knutwil - Birrer Arena",
+      "home": {
+        "name": "FC Knutwil II",
+        "teamId": 31022,
+        "clubId": 2518,
+        "logo": "https://blob.football.ch/logos/Verein/2518.gif"
+      },
+      "away": {
+        "name": "FC Ruswil III",
+        "teamId": 52709,
+        "clubId": 2535,
+        "logo": "https://blob.football.ch/logos/Verein/2535.gif"
+      },
+      "score": {
+        "home": 2,
+        "away": 3
+      },
+      "halftime": null,
+      "events": [],
+      "lineups": {
+        "home": {
+          "team": "FC Knutwil II",
+          "starters": [
+            {
+              "personId": 1037807,
+              "roleId": 1193214,
+              "number": 1,
+              "name": "Kevin Häfliger",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 927639,
+              "roleId": 1057443,
+              "number": 6,
+              "name": "Stefan Bremgartner",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 624983,
+              "roleId": 668533,
+              "number": 2,
+              "name": "Pascal Weber",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 933771,
+              "roleId": 1064849,
+              "number": 4,
+              "name": "Tim Bieri",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 827039,
+              "roleId": 931368,
+              "number": 5,
+              "name": "Fabian Muff",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 885114,
+              "roleId": 1003882,
+              "number": 14,
+              "name": "Luca Kirchhofer",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 885607,
+              "roleId": 1004531,
+              "number": 3,
+              "name": "Jan Bucher",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 658863,
+              "roleId": 711363,
+              "number": 10,
+              "name": "Mario Fellmann",
+              "captain": true,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1043540,
+              "roleId": 1201005,
+              "number": 16,
+              "name": "David Meier",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1152684,
+              "roleId": 1335749,
+              "number": 8,
+              "name": "Julian Müller",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 867252,
+              "roleId": 981646,
+              "number": 9,
+              "name": "Reno von Wyl",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 729998,
+              "roleId": 808039,
+              "number": 13,
+              "name": "Pascal Müller",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 890120,
+              "roleId": 1010093,
+              "number": 17,
+              "name": "Lars Ghezzi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 574866,
+              "roleId": 604928,
+              "number": 12,
+              "name": "Rafael Schwizer",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 750284,
+              "roleId": 833963,
+              "number": 7,
+              "name": "Severin Troxler",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1007141,
+              "roleId": 1155494,
+              "number": 11,
+              "name": "Noah Krummenacher",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 624983,
+              "name": "Pascal Weber"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Leonard Tetaj"
+            },
+            {
+              "name": "Timo Niederberger"
+            },
+            {
+              "name": "Kenneth Amstutz"
+            },
+            {
+              "name": "Lukas Kaufmann"
+            },
+            {
+              "name": "Marino Meneghelli"
+            },
+            {
+              "name": "Meridon Tetaj"
+            },
+            {
+              "name": "Marvin Müller"
+            },
+            {
+              "name": "Matthias Hauser"
+            },
+            {
+              "name": "Dominik Meier"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Ruswil III",
+          "starters": [
+            {
+              "personId": 1538981,
+              "roleId": 1831373,
+              "number": 1,
+              "name": "Andrin Raphael Studer",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 598070,
+              "roleId": 632099,
+              "number": 3,
+              "name": "Peter Steinmann",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 862328,
+              "roleId": 975092,
+              "number": 13,
+              "name": "Etienne Schmid",
+              "captain": true,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 849479,
+              "roleId": 959470,
+              "number": 15,
+              "name": "Andreas Schuler",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1436116,
+              "roleId": 1697120,
+              "number": 14,
+              "name": "Hubert Johannes Stäger",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 903058,
+              "roleId": 1026449,
+              "number": 10,
+              "name": "Luiz Cruz",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1040747,
+              "roleId": 1197287,
+              "number": 19,
+              "name": "Nando Schumacher",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1063551,
+              "roleId": 1224806,
+              "number": 23,
+              "name": "Cedric Aregger",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 588303,
+              "roleId": 620777,
+              "number": 20,
+              "name": "Matthäus Felder",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 473866,
+              "roleId": 485997,
+              "number": 7,
+              "name": "Tobias Näf",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 887605,
+              "roleId": 1007020,
+              "number": 9,
+              "name": "Noah Bucher",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1040748,
+              "roleId": 1197288,
+              "number": 77,
+              "name": "Ennio Bucher",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 958184,
+              "roleId": 1096300,
+              "number": 8,
+              "name": "Kai Burri",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1448083,
+              "roleId": 1713504,
+              "number": 4,
+              "name": "Mike Burri",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 27927,
+              "roleId": 27932,
+              "number": 11,
+              "name": "Marcel Wigger",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 672943,
+              "name": "Adrian Emmenegger"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Ivan Olivier Amrein"
+            },
+            {
+              "name": "Lino Heini"
+            },
+            {
+              "name": "Fabian Müller"
+            },
+            {
+              "name": "Janis Bachmann"
+            },
+            {
+              "name": "Livio Ligorio"
+            },
+            {
+              "name": "Simon Ottiger"
+            },
+            {
+              "name": "Fabian Schwegler"
+            },
+            {
+              "name": "Janis Eicher"
+            }
+          ]
+        }
+      }
+    },
+    "4328788": {
+      "telegramId": 4328788,
+      "matchNo": 117835,
+      "competition": "Meisterschaft - 5. Liga / Gruppe 4",
+      "date": "2026-10-10",
+      "time": "19:15",
+      "venue": "Weiherhus, Eschenbach - Hauptspielfeld (1)",
+      "home": {
+        "name": "FC Eschenbach II",
+        "teamId": 67765,
+        "clubId": 2512,
+        "logo": "https://blob.football.ch/logos/Verein/2512.gif"
+      },
+      "away": {
+        "name": "FC Dagmersellen",
+        "teamId": 30843,
+        "clubId": 2507,
+        "logo": "https://blob.football.ch/logos/Verein/2507.gif"
+      },
+      "score": {
+        "home": 2,
+        "away": 1
+      },
+      "halftime": {
+        "home": 0,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1308270,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 16,
+          "stoppage": 0,
+          "minuteRaw": "16'",
+          "label": "Tor Dagmersellen",
+          "detail": "0:1Torschütze Ueli Vonmoos",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ueli Vonmoos"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1621514,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 60,
+          "stoppage": 0,
+          "minuteRaw": "60'",
+          "label": "Verwarnung Drin Krasniqi (Dagmersellen)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 922733,
+          "type": "goal",
+          "icon": "eigentor.gif",
+          "minute": 65,
+          "stoppage": 0,
+          "minuteRaw": "65'",
+          "label": "Eigentor Dagmersellen",
+          "detail": "1:1Eigentor Simon Hunziker",
+          "runningScore": {
+            "home": 1,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": true,
+          "scorer": "Simon Hunziker"
+        },
+        {
+          "eventId": 4,
+          "roleId": 1621514,
+          "type": "secondYellow",
+          "icon": "gelbrot.gif",
+          "minute": 75,
+          "stoppage": 0,
+          "minuteRaw": "75'",
+          "label": "Ausschluss Drin Krasniqi (Dagmersellen)",
+          "detail": "2. Verwarnung"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1428171,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 85,
+          "stoppage": 0,
+          "minuteRaw": "85'",
+          "label": "Verwarnung Mino Vidi (Eschenbach)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1428171,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 88,
+          "stoppage": 0,
+          "minuteRaw": "88'",
+          "label": "Tor Eschenbach",
+          "detail": "2:1Torschütze Mino Vidi",
+          "runningScore": {
+            "home": 2,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Mino Vidi"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Eschenbach II",
+          "starters": [
+            {
+              "personId": 1187355,
+              "roleId": 1380794,
+              "number": 28,
+              "name": "Louis Scheuner",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 921473,
+              "roleId": 1049354,
+              "number": 4,
+              "name": "Enea Bossart",
+              "captain": false,
+              "position": "Verteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 921455,
+              "roleId": 1049333,
+              "number": 8,
+              "name": "Noe Fischer",
+              "captain": false,
+              "position": "Verteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 819872,
+              "roleId": 922267,
+              "number": 3,
+              "name": "Sandro Rosenberg",
+              "captain": false,
+              "position": "Verteidigung mitte",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1140835,
+              "roleId": 1320763,
+              "number": 2,
+              "name": "Noah Sticher",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1224110,
+              "roleId": 1428171,
+              "number": 15,
+              "name": "Mino Vidi",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "88'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "85'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 956032,
+              "roleId": 1093452,
+              "number": 12,
+              "name": "Luis Nabulon",
+              "captain": true,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 985315,
+              "roleId": 1126949,
+              "number": 23,
+              "name": "Fabio Almeida Cardoso",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1140832,
+              "roleId": 1320760,
+              "number": 16,
+              "name": "Tim Gürber",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1092052,
+              "roleId": 1260423,
+              "number": 19,
+              "name": "Tilman Bucher",
+              "captain": false,
+              "position": "Sturmspitze rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1421283,
+              "roleId": 1678163,
+              "number": 10,
+              "name": "Nando Hächler",
+              "captain": false,
+              "position": "Sturmspitze links",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1079657,
+              "roleId": 1245534,
+              "number": 1,
+              "name": "Jan Bienz",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1059666,
+              "roleId": 1220280,
+              "number": 13,
+              "name": "Jannis Brandmaier",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 994299,
+              "roleId": 1138453,
+              "number": 21,
+              "name": "Lenn Merz",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 820650,
+              "roleId": 923270,
+              "number": 24,
+              "name": "Riccardo Caruso",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1152687,
+              "roleId": 1335752,
+              "number": 18,
+              "name": "Livio Koch",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1187612,
+              "roleId": 1381113,
+              "number": 20,
+              "name": "Ilay Brandenberger",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 330612,
+              "name": "Daniel Muff"
+            },
+            {
+              "personId": 1050555,
+              "name": "Elia Fischer"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Samuel Muff"
+            },
+            {
+              "name": "Joel Häusler"
+            },
+            {
+              "name": "Tobias Heini"
+            },
+            {
+              "name": "Lian Burkart"
+            },
+            {
+              "name": "Timo Bossert"
+            },
+            {
+              "name": "Stefano Scarcia"
+            },
+            {
+              "name": "Luca Ulrich"
+            },
+            {
+              "name": "Leon Scheurer"
+            },
+            {
+              "name": "Nico Röösli"
+            },
+            {
+              "name": "Ramon Brugger"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Dagmersellen",
+          "starters": [
+            {
+              "personId": 856075,
+              "roleId": 967348,
+              "number": 1,
+              "name": "Raffael Kunz",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1070809,
+              "roleId": 1233755,
+              "number": 77,
+              "name": "Lean Berwert",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1131161,
+              "roleId": 1308270,
+              "number": 7,
+              "name": "Ueli Vonmoos",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "16'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 820216,
+              "roleId": 922733,
+              "number": 10,
+              "name": "Simon Hunziker",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [
+                {
+                  "icon": "eigentor.gif",
+                  "minute": "65'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 995985,
+              "roleId": 1140542,
+              "number": 2,
+              "name": "Julian Huber",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 922601,
+              "roleId": 1050793,
+              "number": 4,
+              "name": "Jan Stöckli",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 856077,
+              "roleId": 967350,
+              "number": 21,
+              "name": "Can Schernberg",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1143387,
+              "roleId": 1323950,
+              "number": 9,
+              "name": "Jonas Tim Huber",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 856072,
+              "roleId": 967345,
+              "number": 17,
+              "name": "Manuel Döös",
+              "captain": true,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 743578,
+              "roleId": 825204,
+              "number": 23,
+              "name": "Joel Fellmann",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 922595,
+              "roleId": 1050787,
+              "number": 8,
+              "name": "Fabian Döös",
+              "captain": false,
+              "position": "Mittelsturm",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1123065,
+              "roleId": 1298286,
+              "number": 3,
+              "name": "Gjon Markaj",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1376495,
+              "roleId": 1621514,
+              "number": 6,
+              "name": "Drin Krasniqi",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelbrot.gif",
+                  "minute": "75'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "60'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 856070,
+              "roleId": 967343,
+              "number": 96,
+              "name": "Sandro Döös",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1043091,
+              "roleId": 1200430,
+              "number": 11,
+              "name": "Timo Blickisdorf",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 858753,
+              "roleId": 970653,
+              "number": 30,
+              "name": "Dave Langenstein",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1004863,
+              "roleId": 1152056,
+              "number": 18,
+              "name": "Janis Waltisperg",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 583164,
+              "name": "Armend Delija"
+            },
+            {
+              "personId": 708239,
+              "name": "Stefan Lerch"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Stefan Lerch"
+            },
+            {
+              "name": "Armend Delija"
+            },
+            {
+              "name": "Daniele Palermo"
+            },
+            {
+              "name": "Lukas Gassmann"
+            },
+            {
+              "name": "Leonardo Fasanella"
+            },
+            {
+              "name": "Armend Markaj"
+            },
+            {
+              "name": "Eduart Nrejaj"
+            },
+            {
+              "name": "Davide Palermo"
+            },
+            {
+              "name": "Dusan Radulovic"
+            },
+            {
+              "name": "Marcelo da Cunha"
+            },
+            {
+              "name": "Silvan Döös"
+            },
+            {
+              "name": "Jason Francisco Sousa"
+            },
+            {
+              "name": "Gian Blickisdorf"
+            }
+          ]
         }
       }
     },
