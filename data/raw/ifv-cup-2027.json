@@ -10,7 +10,7 @@
     "cupId": 5250
   },
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&cp=5250",
-  "collectedAt": "2026-10-12T07:10:51.674Z",
+  "collectedAt": "2026-10-26T08:11:35.305Z",
   "rounds": [
     {
       "round": "Runde 1 - Physio Sportiv IFV-Cup",
@@ -738,9 +738,9 @@
           "away": "FC Gunzwil",
           "homeTier": "4.",
           "awayTier": "2.",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
+          "homeGoals": 0,
+          "awayGoals": 2,
+          "played": true,
           "note": null,
           "date": "2026-10-13",
           "section": "1/16 - Final - Physio Sportiv IFV-Cup"
@@ -753,7 +753,7 @@
         {
           "telegramId": 4407433,
           "matchNo": null,
-          "time": null,
+          "time": "20:00",
           "home": "FC Altdorf I",
           "away": "FC Grosswangen-Ettiswil",
           "homeTier": "3.",
@@ -768,25 +768,10 @@
         {
           "telegramId": 4407030,
           "matchNo": null,
-          "time": null,
+          "time": "20:00",
           "home": "FC Littau",
           "away": "FC Rothenburg",
           "homeTier": "3.",
-          "awayTier": "2.",
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false,
-          "note": null,
-          "date": "2026-10-27",
-          "section": "1/8 - Final - Physio Sportiv IFV-Cup"
-        },
-        {
-          "telegramId": 4407025,
-          "matchNo": null,
-          "time": null,
-          "home": "FC Brunnen",
-          "away": "FC Emmenbrücke",
-          "homeTier": "2.",
           "awayTier": "2.",
           "homeGoals": null,
           "awayGoals": null,
@@ -818,6 +803,36 @@
           "away": "FC Nottwil",
           "homeTier": "3.",
           "awayTier": "3.",
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false,
+          "note": null,
+          "date": "2026-10-27",
+          "section": "1/8 - Final - Physio Sportiv IFV-Cup"
+        },
+        {
+          "telegramId": 4407025,
+          "matchNo": null,
+          "time": "20:00",
+          "home": "FC Brunnen",
+          "away": "FC Emmenbrücke",
+          "homeTier": "2.",
+          "awayTier": "2.",
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false,
+          "note": null,
+          "date": "2026-10-27",
+          "section": "1/8 - Final - Physio Sportiv IFV-Cup"
+        },
+        {
+          "telegramId": 4408004,
+          "matchNo": null,
+          "time": "20:15",
+          "home": "FC Schattdorf",
+          "away": "FC Gunzwil",
+          "homeTier": "2.",
+          "awayTier": "2.",
           "homeGoals": null,
           "awayGoals": null,
           "played": false,
@@ -1572,9 +1587,9 @@
       "away": "FC Gunzwil",
       "homeTier": "4.",
       "awayTier": "2.",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
+      "homeGoals": 0,
+      "awayGoals": 2,
+      "played": true,
       "note": null,
       "date": "2026-10-13",
       "section": "1/16 - Final - Physio Sportiv IFV-Cup"
@@ -1582,7 +1597,7 @@
     {
       "telegramId": 4407433,
       "matchNo": null,
-      "time": null,
+      "time": "20:00",
       "home": "FC Altdorf I",
       "away": "FC Grosswangen-Ettiswil",
       "homeTier": "3.",
@@ -1597,25 +1612,10 @@
     {
       "telegramId": 4407030,
       "matchNo": null,
-      "time": null,
+      "time": "20:00",
       "home": "FC Littau",
       "away": "FC Rothenburg",
       "homeTier": "3.",
-      "awayTier": "2.",
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2026-10-27",
-      "section": "1/8 - Final - Physio Sportiv IFV-Cup"
-    },
-    {
-      "telegramId": 4407025,
-      "matchNo": null,
-      "time": null,
-      "home": "FC Brunnen",
-      "away": "FC Emmenbrücke",
-      "homeTier": "2.",
       "awayTier": "2.",
       "homeGoals": null,
       "awayGoals": null,
@@ -1647,6 +1647,36 @@
       "away": "FC Nottwil",
       "homeTier": "3.",
       "awayTier": "3.",
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-27",
+      "section": "1/8 - Final - Physio Sportiv IFV-Cup"
+    },
+    {
+      "telegramId": 4407025,
+      "matchNo": null,
+      "time": "20:00",
+      "home": "FC Brunnen",
+      "away": "FC Emmenbrücke",
+      "homeTier": "2.",
+      "awayTier": "2.",
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2026-10-27",
+      "section": "1/8 - Final - Physio Sportiv IFV-Cup"
+    },
+    {
+      "telegramId": 4408004,
+      "matchNo": null,
+      "time": "20:15",
+      "home": "FC Schattdorf",
+      "away": "FC Gunzwil",
+      "homeTier": "2.",
+      "awayTier": "2.",
       "homeGoals": null,
       "awayGoals": null,
       "played": false,
@@ -23183,6 +23213,616 @@
         }
       }
     },
+    "4405900": {
+      "telegramId": 4405900,
+      "matchNo": null,
+      "competition": "Cup - IFV-Cup - 1/16 - Final",
+      "date": "2026-10-13",
+      "time": "20:00",
+      "venue": "- Aengelgehr, Altbüron - 1",
+      "home": {
+        "name": "FC Altbüron-Grossdietwil",
+        "teamId": 31427,
+        "clubId": 2549,
+        "logo": "https://blob.football.ch/logos/Verein/2549.gif"
+      },
+      "away": {
+        "name": "FC Gunzwil",
+        "teamId": 30941,
+        "clubId": 2513,
+        "logo": "https://blob.football.ch/logos/Verein/2513.gif"
+      },
+      "score": {
+        "home": 0,
+        "away": 2
+      },
+      "halftime": {
+        "home": 0,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 3,
+          "roleId": 645885,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 21,
+          "stoppage": 0,
+          "minuteRaw": "21'",
+          "label": "Verwarnung Andreas Hofer (Altbüron-Grossd.)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 515273,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 44,
+          "stoppage": 0,
+          "minuteRaw": "44'",
+          "label": "Verwarnung Joel Stephan (Altbüron-Grossd.)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 829857,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 72,
+          "stoppage": 0,
+          "minuteRaw": "72'",
+          "label": "Verwarnung Jan Dätwyler (Gunzwil)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 1294718,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 75,
+          "stoppage": 0,
+          "minuteRaw": "75'",
+          "label": "Verwarnung Dustin Gerber (Gunzwil)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1413584,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 88,
+          "stoppage": 0,
+          "minuteRaw": "88'",
+          "label": "Tor Gunzwil",
+          "detail": "0:1Torschütze Gian Klauser",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Gian Klauser"
+        },
+        {
+          "eventId": 4,
+          "roleId": 515273,
+          "type": "secondYellow",
+          "icon": "gelbrot.gif",
+          "minute": 89,
+          "stoppage": 0,
+          "minuteRaw": "89'",
+          "label": "Ausschluss Joel Stephan (Altbüron-Grossd.)",
+          "detail": "2. Verwarnung"
+        },
+        {
+          "eventId": 3,
+          "roleId": 584877,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 89,
+          "stoppage": 0,
+          "minuteRaw": "89'",
+          "label": "Verwarnung Kilian Affentranger (Altbüron-Grossd.)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1413584,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 2,
+          "minuteRaw": "90'+2'",
+          "label": "Tor Gunzwil",
+          "detail": "0:2Torschütze Gian Klauser",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Gian Klauser"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "FC Altbüron-Grossdietwil",
+          "starters": [
+            {
+              "personId": 1054542,
+              "roleId": 1214267,
+              "number": 1,
+              "name": "Adrian Pali",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 607045,
+              "roleId": 645885,
+              "number": 23,
+              "name": "Andreas Hofer",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "21'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 496948,
+              "roleId": 515273,
+              "number": 6,
+              "name": "Joel Stephan",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [
+                {
+                  "icon": "gelbrot.gif",
+                  "minute": "89'"
+                },
+                {
+                  "icon": "gelb.gif",
+                  "minute": "44'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 558176,
+              "roleId": 584877,
+              "number": 5,
+              "name": "Kilian Affentranger",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "89'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 786805,
+              "roleId": 880852,
+              "number": 3,
+              "name": "Lukas Imbach",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 107704,
+              "roleId": 107705,
+              "number": 7,
+              "name": "Rouven Corti",
+              "captain": true,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1203353,
+              "roleId": 1400747,
+              "number": 26,
+              "name": "Mateo Trgo",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1016182,
+              "roleId": 1166416,
+              "number": 9,
+              "name": "Eliess Rölli",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1165565,
+              "roleId": 1351775,
+              "number": 17,
+              "name": "Patrick Wirz",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1165599,
+              "roleId": 1351858,
+              "number": 8,
+              "name": "Martin Valovcan",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 111282,
+              "roleId": 111282,
+              "number": 16,
+              "name": "Kevin Vogel",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 937942,
+              "roleId": 1069607,
+              "number": 21,
+              "name": "Elias Vogel",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 660606,
+              "roleId": 713492,
+              "number": 4,
+              "name": "Raphael Schulthess",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1181611,
+              "roleId": 1373495,
+              "number": 24,
+              "name": "Marc Meier",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 752012,
+              "roleId": 836431,
+              "number": 11,
+              "name": "Patrick Schulthess",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1016537,
+              "roleId": 1166817,
+              "number": 19,
+              "name": "Sandro Grüter",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 862527,
+              "roleId": 975317,
+              "number": 15,
+              "name": "Severin Willi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 558180,
+              "roleId": 584881,
+              "number": 2,
+              "name": "Marcel Koller",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 496948,
+              "name": "Joel Stephan"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Noah Krauer"
+            },
+            {
+              "name": "Michael Wehrli"
+            },
+            {
+              "name": "Jonas Nyffenegger"
+            },
+            {
+              "name": "Noah Blum"
+            },
+            {
+              "name": "Manuel Duppenthaler"
+            },
+            {
+              "name": "Kol Neziri"
+            },
+            {
+              "name": "Ramon Blum"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Gunzwil",
+          "starters": [
+            {
+              "personId": 923637,
+              "roleId": 1052135,
+              "number": 1,
+              "name": "Fabrice Bieler",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 786468,
+              "roleId": 880493,
+              "number": 18,
+              "name": "Lars Fankhauser",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 747125,
+              "roleId": 829857,
+              "number": 13,
+              "name": "Jan Dätwyler",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "72'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 624912,
+              "roleId": 668462,
+              "number": 5,
+              "name": "Marco Rogger",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1099468,
+              "roleId": 1269213,
+              "number": 11,
+              "name": "Ramin Feyzi",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 587664,
+              "roleId": 620073,
+              "number": 16,
+              "name": "Thimo Fleischli",
+              "captain": false,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 534529,
+              "roleId": 557229,
+              "number": 12,
+              "name": "Elia Ramundo",
+              "captain": true,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1050574,
+              "roleId": 1209365,
+              "number": 8,
+              "name": "Luca Süess",
+              "captain": false,
+              "position": "Hängende Spitze",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 893965,
+              "roleId": 1015161,
+              "number": 9,
+              "name": "Raffael Furrer",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 989073,
+              "roleId": 1132334,
+              "number": 7,
+              "name": "Rafael Borges Lopes",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1043393,
+              "roleId": 1200816,
+              "number": 47,
+              "name": "Sandro Koch",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 1101650,
+              "roleId": 1272023,
+              "number": 3,
+              "name": "Lionel Stocker",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1041239,
+              "roleId": 1197890,
+              "number": 77,
+              "name": "Redon Pervorfi",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1120509,
+              "roleId": 1294718,
+              "number": 22,
+              "name": "Dustin Gerber",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "75'"
+                }
+              ],
+              "appeared": false
+            },
+            {
+              "personId": 958994,
+              "roleId": 1097391,
+              "number": 14,
+              "name": "Nino Schumacher",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1132687,
+              "roleId": 1309996,
+              "number": 19,
+              "name": "Paco Imbach",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1120512,
+              "roleId": 1294722,
+              "number": 20,
+              "name": "Emanuel Kurmann",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 1213546,
+              "roleId": 1413584,
+              "number": 23,
+              "name": "Gian Klauser",
+              "captain": false,
+              "position": null,
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'+2'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "88'"
+                }
+              ],
+              "appeared": false
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 399744,
+              "name": "Dany Bolliger"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Rafael Süess"
+            },
+            {
+              "name": "Janis Imbach"
+            },
+            {
+              "name": "Alexandre Miguel Louzeiro Estrela Do Nascimento"
+            },
+            {
+              "name": "Benjamin Isler"
+            },
+            {
+              "name": "Mauro Felix"
+            },
+            {
+              "name": "Ramon Felix"
+            },
+            {
+              "name": "Dario Bucher"
+            },
+            {
+              "name": "Samuel Blättler"
+            },
+            {
+              "name": "Nima Bhomjan"
+            }
+          ]
+        }
+      }
+    },
     "4405901": {
       "telegramId": 4405901,
       "matchNo": 515128,
@@ -23662,11 +24302,11 @@
     },
     "4405902": {
       "telegramId": 4405902,
-      "matchNo": 515129,
+      "matchNo": null,
       "competition": "Cup - IFV-Cup - 1/16 - Final",
       "date": "2026-09-29",
       "time": "20:00",
-      "venue": "Hinterleisibach, Buchrain - 1",
+      "venue": "- Hinterleisibach, Buchrain - 1",
       "home": {
         "name": "FC Perlen-Buchrain I",
         "teamId": 31203,
