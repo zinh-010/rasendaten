@@ -58,7 +58,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13030&ls=25896&sg=70467&a=mrr",
-  "collectedAt": "2026-10-26T08:06:31.739Z",
+  "collectedAt": "2026-11-02T08:05:56.800Z",
   "matches": [
     {
       "telegramId": 4328411,
@@ -1421,7 +1421,7 @@
       "wins": 7,
       "draws": 2,
       "losses": 0,
-      "bonus": "(7)",
+      "bonus": "(8)",
       "goalsFor": 43,
       "goalsAgainst": 9,
       "goalDiff": 34,
@@ -1911,7 +1911,7 @@
       "wins": 4,
       "draws": 2,
       "losses": 3,
-      "bonus": "(9)",
+      "bonus": "(10)",
       "goalsFor": 25,
       "goalsAgainst": 31,
       "goalDiff": -6,
@@ -2008,7 +2008,7 @@
       "wins": 4,
       "draws": 0,
       "losses": 5,
-      "bonus": "(11)",
+      "bonus": "(13)",
       "goalsFor": 20,
       "goalsAgainst": 25,
       "goalDiff": -5,
@@ -2436,7 +2436,7 @@
       "wins": 2,
       "draws": 2,
       "losses": 5,
-      "bonus": "(19)",
+      "bonus": "(22)",
       "goalsFor": 15,
       "goalsAgainst": 30,
       "goalDiff": -15,
@@ -2527,7 +2527,7 @@
       "wins": 2,
       "draws": 1,
       "losses": 6,
-      "bonus": "(6)",
+      "bonus": "(8)",
       "goalsFor": 16,
       "goalsAgainst": 21,
       "goalDiff": -5,
@@ -2744,7 +2744,7 @@
       "wins": 0,
       "draws": 1,
       "losses": 8,
-      "bonus": "(21)",
+      "bonus": "(22)",
       "goalsFor": 16,
       "goalsAgainst": 37,
       "goalDiff": -21,
@@ -2870,6 +2870,11 @@
     },
     {
       "goals": 6,
+      "name": "Dedaj Mark",
+      "club": "SC Reiden"
+    },
+    {
+      "goals": 6,
       "name": "Hunkeler Tim",
       "club": "SC Nebikon"
     },
@@ -2907,11 +2912,6 @@
       "goals": 4,
       "name": "Baumli Dario",
       "club": "FC Triengen"
-    },
-    {
-      "goals": 4,
-      "name": "Dedaj Mark",
-      "club": "SC Reiden"
     },
     {
       "goals": 4,
@@ -2967,6 +2967,11 @@
       "goals": 3,
       "name": "Rölli Eliess",
       "club": "FC Altbüron-Grossdietwil"
+    },
+    {
+      "goals": 3,
+      "name": "Spasovski Lazar",
+      "club": "SC Reiden"
     },
     {
       "goals": 3,
@@ -3095,13 +3100,13 @@
     },
     {
       "goals": 2,
-      "name": "Schwegler Joel",
-      "club": "SC Nebikon"
+      "name": "Neher Sven",
+      "club": "SC Reiden"
     },
     {
       "goals": 2,
-      "name": "Spasovski Lazar",
-      "club": "SC Reiden"
+      "name": "Schwegler Joel",
+      "club": "SC Nebikon"
     },
     {
       "goals": 2,
@@ -3240,11 +3245,6 @@
     },
     {
       "goals": 1,
-      "name": "Neher Sven",
-      "club": "SC Reiden"
-    },
-    {
-      "goals": 1,
       "name": "Pervorfi Redon",
       "club": "FC Gunzwil"
     },
@@ -3300,6 +3300,11 @@
     },
     {
       "goals": 1,
+      "name": "von Büren Marcel",
+      "club": "FC Sempach"
+    },
+    {
+      "goals": 1,
       "name": "Wapniarz Leon",
       "club": "SC Nebikon"
     },
@@ -3312,6 +3317,11 @@
       "goals": 1,
       "name": "Wirz Patrick",
       "club": "FC Altbüron-Grossdietwil"
+    },
+    {
+      "goals": 1,
+      "name": "Wolf Manuel",
+      "club": "FC Sempach"
     },
     {
       "goals": 1,
@@ -3815,6 +3825,30 @@
           "homeGoals": 6,
           "awayGoals": 2,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713314,
+          "status": null,
+          "date": "2027-03-05",
+          "time": "20:00",
+          "home": {
+            "name": "FC Malters",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 367,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Altbüron-Grossdietwil",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,
@@ -6023,6 +6057,54 @@
         },
         {
           "telegramId": null,
+          "matchNo": 713124,
+          "status": null,
+          "date": "2027-03-20",
+          "time": "17:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 357,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713125,
+          "status": null,
+          "date": "2027-03-25",
+          "time": "20:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 358,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 117505,
           "status": null,
           "date": "2027-04-03",
@@ -6689,7 +6771,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328455,
           "matchNo": 117503,
           "status": null,
           "date": "2026-10-25",
@@ -7537,6 +7619,54 @@
         },
         {
           "telegramId": null,
+          "matchNo": 712763,
+          "status": null,
+          "date": "2027-02-27",
+          "time": "16:30",
+          "home": {
+            "name": "FC Hochdorf 04",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 355,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Gunzwil II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713315,
+          "status": null,
+          "date": "2027-03-13",
+          "time": "13:15",
+          "home": {
+            "name": "FC Malters",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 367,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Gunzwil II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 117504,
           "status": null,
           "date": "2027-04-03",
@@ -8258,6 +8388,54 @@
         },
         {
           "telegramId": null,
+          "matchNo": 713150,
+          "status": null,
+          "date": "2027-03-01",
+          "time": "20:30",
+          "home": {
+            "name": "FC Sursee",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 358,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713171,
+          "status": null,
+          "date": "2027-03-22",
+          "time": "20:30",
+          "home": {
+            "name": "FC Sursee",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Team Gunzwil/Eich (Sen.30+/M)",
+            "tier": null,
+            "own": false,
+            "clubPageId": 353,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 117508,
           "status": null,
           "date": "2027-04-04",
@@ -8964,6 +9142,30 @@
           "homeGoals": 3,
           "awayGoals": 2,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 712793,
+          "status": null,
+          "date": "2027-02-20",
+          "time": "18:00",
+          "home": {
+            "name": "FC Horw IV",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 356,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Triengen",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,
@@ -9753,7 +9955,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328455,
           "matchNo": 117503,
           "status": null,
           "date": "2026-10-25",
@@ -9850,6 +10052,30 @@
         },
         {
           "telegramId": null,
+          "matchNo": 713381,
+          "status": null,
+          "date": "2027-03-06",
+          "time": "18:00",
+          "home": {
+            "name": "SC Obergeissenstein II",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 365,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Sempach II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 712557,
           "status": null,
           "date": "2027-03-13",
@@ -9867,6 +10093,30 @@
             "own": false,
             "clubPageId": 351,
             "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 712787,
+          "status": null,
+          "date": "2027-03-20",
+          "time": "20:00",
+          "home": {
+            "name": "FC Littau II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 361,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Sempach II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -67942,11 +68192,11 @@
     },
     "4328455": {
       "telegramId": 4328455,
-      "matchNo": null,
+      "matchNo": 117503,
       "competition": "Meisterschaft - 4. Liga / Gruppe 6",
       "date": "2026-10-25",
       "time": "14:00",
-      "venue": "- Sportanlage Seeland, Sempach - 3 Schremo Kunststoffrasen Arena",
+      "venue": "Sportanlage Seeland, Sempach - 3 Schremo Kunststoffrasen Arena",
       "home": {
         "name": "FC Sempach II",
         "teamId": 31315,
@@ -67963,8 +68213,153 @@
         "home": 2,
         "away": 4
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 2,
+        "away": 1
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1053238,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 18,
+          "stoppage": 0,
+          "minuteRaw": "18'",
+          "label": "Tor Sempach",
+          "detail": "1:0Torschütze Manuel Wolf",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Manuel Wolf"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1004998,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 22,
+          "stoppage": 0,
+          "minuteRaw": "22'",
+          "label": "Tor Sempach",
+          "detail": "2:0Torschütze Marcel von Büren",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marcel von Büren"
+        },
+        {
+          "eventId": 1,
+          "roleId": 829864,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 41,
+          "stoppage": 0,
+          "minuteRaw": "41'",
+          "label": "Tor Reiden",
+          "detail": "2:1Torschütze Mark Dedaj",
+          "runningScore": {
+            "home": 2,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Mark Dedaj"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1102503,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 47,
+          "stoppage": 0,
+          "minuteRaw": "47'",
+          "label": "Verwarnung Aleksander Dreni (Sempach)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1149710,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 49,
+          "stoppage": 0,
+          "minuteRaw": "49'",
+          "label": "Tor Reiden",
+          "detail": "2:2Torschütze Sven Neher",
+          "runningScore": {
+            "home": 2,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Sven Neher"
+        },
+        {
+          "eventId": 1,
+          "roleId": 829864,
+          "type": "goal",
+          "icon": "tor_em.gif",
+          "minute": 55,
+          "stoppage": 0,
+          "minuteRaw": "55'",
+          "label": "Tor Reiden",
+          "detail": "2:3Torschütze Mark Dedaj (Penalty)",
+          "runningScore": {
+            "home": 2,
+            "away": 3
+          },
+          "penalty": true,
+          "ownGoal": false,
+          "scorer": "Mark Dedaj"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1228447,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 84,
+          "stoppage": 0,
+          "minuteRaw": "84'",
+          "label": "Tor Reiden",
+          "detail": "2:4Torschütze Lazar Spasovski",
+          "runningScore": {
+            "home": 2,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Lazar Spasovski"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1332413,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 88,
+          "stoppage": 0,
+          "minuteRaw": "88'",
+          "label": "Verwarnung Joel Borner (Reiden)",
+          "detail": ""
+        },
+        {
+          "eventId": 3,
+          "roleId": 905901,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 90,
+          "stoppage": 3,
+          "minuteRaw": "90'+3'",
+          "label": "Verwarnung Noah Keel (Sempach)",
+          "detail": ""
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Sempach II",
@@ -67996,7 +68391,12 @@
               "name": "Marcel von Büren",
               "captain": false,
               "position": "Innenverteidigung rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "22'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -68016,7 +68416,12 @@
               "name": "Aleksander Dreni",
               "captain": false,
               "position": "Verteidigung linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "47'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -68026,7 +68431,12 @@
               "name": "Noah Keel",
               "captain": false,
               "position": "Mittelfeld defensiv",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "90'+3'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -68066,7 +68476,12 @@
               "name": "Manuel Wolf",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "18'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -68089,7 +68504,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 992883,
@@ -68245,7 +68660,12 @@
               "name": "Joel Borner",
               "captain": false,
               "position": "Mittelfeld defensiv",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "88'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -68265,7 +68685,16 @@
               "name": "Mark Dedaj",
               "captain": true,
               "position": "Mittelfeld rechtsinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor_em.gif",
+                  "minute": "55'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "41'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -68295,7 +68724,12 @@
               "name": "Sven Neher",
               "captain": false,
               "position": "Mittelsturm",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "49'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -68337,7 +68771,12 @@
               "name": "Lazar Spasovski",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "84'"
+                }
+              ],
               "appeared": true
             },
             {

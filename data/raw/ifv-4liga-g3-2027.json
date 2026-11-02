@@ -58,7 +58,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13030&ls=25896&sg=70464&a=mrr",
-  "collectedAt": "2026-10-26T08:04:43.626Z",
+  "collectedAt": "2026-11-02T08:04:41.210Z",
   "matches": [
     {
       "telegramId": 4328144,
@@ -1151,7 +1151,7 @@
       "wins": 6,
       "draws": 3,
       "losses": 1,
-      "bonus": "(12)",
+      "bonus": "(14)",
       "goalsFor": 24,
       "goalsAgainst": 12,
       "goalDiff": 12,
@@ -1410,7 +1410,7 @@
       "wins": 5,
       "draws": 5,
       "losses": 0,
-      "bonus": "(16)",
+      "bonus": "(31)",
       "goalsFor": 14,
       "goalsAgainst": 8,
       "goalDiff": 6,
@@ -1579,7 +1579,7 @@
       "wins": 5,
       "draws": 3,
       "losses": 2,
-      "bonus": "(10)",
+      "bonus": "(12)",
       "goalsFor": 23,
       "goalsAgainst": 13,
       "goalDiff": 10,
@@ -1778,7 +1778,7 @@
       "wins": 5,
       "draws": 3,
       "losses": 2,
-      "bonus": "(12)",
+      "bonus": "(13)",
       "goalsFor": 22,
       "goalsAgainst": 17,
       "goalDiff": 5,
@@ -1947,7 +1947,7 @@
       "wins": 2,
       "draws": 4,
       "losses": 4,
-      "bonus": "(17)",
+      "bonus": "(19)",
       "goalsFor": 18,
       "goalsAgainst": 16,
       "goalDiff": 2,
@@ -2074,7 +2074,7 @@
       "wins": 2,
       "draws": 3,
       "losses": 5,
-      "bonus": "(9)",
+      "bonus": "(10)",
       "goalsFor": 12,
       "goalsAgainst": 25,
       "goalDiff": -13,
@@ -2291,7 +2291,7 @@
       "wins": 2,
       "draws": 3,
       "losses": 5,
-      "bonus": "(11)",
+      "bonus": "(12)",
       "goalsFor": 12,
       "goalsAgainst": 17,
       "goalDiff": -5,
@@ -2508,7 +2508,7 @@
       "wins": 2,
       "draws": 3,
       "losses": 5,
-      "bonus": "(19)",
+      "bonus": "(21)",
       "goalsFor": 17,
       "goalsAgainst": 22,
       "goalDiff": -5,
@@ -4781,6 +4781,30 @@
         },
         {
           "telegramId": null,
+          "matchNo": 713117,
+          "status": null,
+          "date": "2027-02-19",
+          "time": "20:00",
+          "home": {
+            "name": "FC Adligenswil I",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Zug 94 II",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 397,
+            "orgId": 3
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 710507,
           "status": null,
           "date": "2027-02-25",
@@ -4798,6 +4822,30 @@
             "own": true,
             "clubPageId": null,
             "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713118,
+          "status": null,
+          "date": "2027-03-02",
+          "time": "20:00",
+          "home": {
+            "name": "FC Adligenswil I",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Obergeissenstein II",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 365,
+            "orgId": 7
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -5742,6 +5790,54 @@
         },
         {
           "telegramId": null,
+          "matchNo": 713314,
+          "status": null,
+          "date": "2027-03-05",
+          "time": "20:00",
+          "home": {
+            "name": "FC Malters",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Altbüron-Grossdietwil",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 387,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713315,
+          "status": null,
+          "date": "2027-03-13",
+          "time": "13:15",
+          "home": {
+            "name": "FC Malters",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Gunzwil II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 353,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 117234,
           "status": "Nullwertung",
           "date": "2027-04-03",
@@ -6430,6 +6526,54 @@
           "homeGoals": 3,
           "awayGoals": 5,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 712788,
+          "status": null,
+          "date": "2027-02-13",
+          "time": "18:00",
+          "home": {
+            "name": "FC Littau II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Team Sarneraatal a",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 339,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 712787,
+          "status": null,
+          "date": "2027-03-20",
+          "time": "20:00",
+          "home": {
+            "name": "FC Littau II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Sempach II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 379,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,
@@ -8034,6 +8178,30 @@
           "homeGoals": 1,
           "awayGoals": 0,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 712749,
+          "status": null,
+          "date": "2027-03-20",
+          "time": "18:00",
+          "home": {
+            "name": "FC Sempach III",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 388,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,
@@ -9647,6 +9815,54 @@
         },
         {
           "telegramId": null,
+          "matchNo": 713172,
+          "status": null,
+          "date": "2027-02-13",
+          "time": "18:30",
+          "home": {
+            "name": "FC Perlen-Buchrain III",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Muri 2a",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 262,
+            "orgId": 5
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713319,
+          "status": null,
+          "date": "2027-02-20",
+          "time": "17:00",
+          "home": {
+            "name": "FC Perlen-Buchrain III",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 1088583,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 712394,
           "status": null,
           "date": "2027-02-27",
@@ -10564,6 +10780,30 @@
             "own": false,
             "clubPageId": 395,
             "orgId": 3
+          },
+          "away": {
+            "name": "FC Ebikon II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713317,
+          "status": null,
+          "date": "2027-03-13",
+          "time": "16:00",
+          "home": {
+            "name": "SC Steinhausen IV",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 401,
+            "orgId": 7
           },
           "away": {
             "name": "FC Ebikon II",
@@ -47723,11 +47963,11 @@
     },
     "4328166": {
       "telegramId": 4328166,
-      "matchNo": null,
+      "matchNo": 117214,
       "competition": "Meisterschaft - 4. Liga / Gruppe 3",
       "date": "2026-10-05",
       "time": "20:15",
-      "venue": "- Oberei, Malters - Hauptspielfeld (1)",
+      "venue": "Oberei, Malters - Hauptspielfeld (1)",
       "home": {
         "name": "FC Malters",
         "teamId": 31161,

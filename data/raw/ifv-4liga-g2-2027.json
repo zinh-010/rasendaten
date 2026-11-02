@@ -58,7 +58,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13030&ls=25896&sg=70463&a=mrr",
-  "collectedAt": "2026-10-26T08:04:07.278Z",
+  "collectedAt": "2026-11-02T08:04:14.234Z",
   "matches": [
     {
       "telegramId": 4328051,
@@ -676,15 +676,15 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328092,
-      "matchNo": 117140,
+      "telegramId": 4328094,
+      "matchNo": 117142,
       "time": "18:00",
-      "home": "FC Hünenberg II",
-      "away": "FC Ibach III",
+      "home": "FC Walchwil",
+      "away": "SC Cham III",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": 4,
-      "awayGoals": 2,
+      "homeGoals": 1,
+      "awayGoals": 1,
       "played": true,
       "note": null,
       "date": "2026-10-24",
@@ -706,15 +706,15 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328094,
-      "matchNo": 117142,
+      "telegramId": 4328092,
+      "matchNo": 117140,
       "time": "18:00",
-      "home": "FC Walchwil",
-      "away": "SC Cham III",
+      "home": "FC Hünenberg II",
+      "away": "FC Ibach III",
       "homeTier": null,
       "awayTier": null,
-      "homeGoals": 1,
-      "awayGoals": 1,
+      "homeGoals": 4,
+      "awayGoals": 2,
       "played": true,
       "note": null,
       "date": "2026-10-24",
@@ -811,11 +811,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328105,
-      "matchNo": 117153,
+      "telegramId": 4328103,
+      "matchNo": 117151,
       "time": null,
-      "home": "SC Cham III",
-      "away": "SC Menzingen I",
+      "home": "FC Ibach III",
+      "away": "FC Walchwil",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -826,11 +826,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328103,
-      "matchNo": 117151,
+      "telegramId": 4328105,
+      "matchNo": 117153,
       "time": null,
-      "home": "FC Ibach III",
-      "away": "FC Walchwil",
+      "home": "SC Cham III",
+      "away": "SC Menzingen I",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1066,11 +1066,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328120,
-      "matchNo": 117168,
+      "telegramId": 4328118,
+      "matchNo": 117166,
       "time": "18:00",
-      "home": "FC Walchwil",
-      "away": "FC Brunnen IV",
+      "home": "SC Menzingen I",
+      "away": "Eibuselection CF",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1096,11 +1096,11 @@
       "section": "4. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328118,
-      "matchNo": 117166,
+      "telegramId": 4328120,
+      "matchNo": 117168,
       "time": "18:00",
-      "home": "SC Menzingen I",
-      "away": "Eibuselection CF",
+      "home": "FC Walchwil",
+      "away": "FC Brunnen IV",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1421,7 +1421,7 @@
       "wins": 6,
       "draws": 3,
       "losses": 0,
-      "bonus": "(4)",
+      "bonus": "(5)",
       "goalsFor": 37,
       "goalsAgainst": 18,
       "goalDiff": 19,
@@ -1674,7 +1674,7 @@
       "wins": 6,
       "draws": 2,
       "losses": 1,
-      "bonus": "(12)",
+      "bonus": "(14)",
       "goalsFor": 26,
       "goalsAgainst": 13,
       "goalDiff": 13,
@@ -1849,7 +1849,7 @@
       "wins": 6,
       "draws": 0,
       "losses": 3,
-      "bonus": "(8)",
+      "bonus": "(12)",
       "goalsFor": 27,
       "goalsAgainst": 17,
       "goalDiff": 10,
@@ -2169,7 +2169,7 @@
       "wins": 5,
       "draws": 1,
       "losses": 3,
-      "bonus": "(15)",
+      "bonus": "(28)",
       "goalsFor": 41,
       "goalsAgainst": 20,
       "goalDiff": 21,
@@ -2400,7 +2400,7 @@
       "wins": 3,
       "draws": 1,
       "losses": 5,
-      "bonus": "(22)",
+      "bonus": "(24)",
       "goalsFor": 20,
       "goalsAgainst": 20,
       "goalDiff": 0,
@@ -2624,7 +2624,7 @@
       "wins": 1,
       "draws": 0,
       "losses": 8,
-      "bonus": "(21)",
+      "bonus": "(26)",
       "goalsFor": 9,
       "goalsAgainst": 62,
       "goalDiff": -53,
@@ -2765,6 +2765,11 @@
   "officialScorers": [
     {
       "goals": 9,
+      "name": "Berset Marc",
+      "club": "FC Perlen-Buchrain"
+    },
+    {
+      "goals": 9,
       "name": "Bretscher Rino",
       "club": "FC Aegeri"
     },
@@ -2785,13 +2790,13 @@
     },
     {
       "goals": 7,
-      "name": "Weber Tim",
-      "club": "SC Menzingen"
+      "name": "Graishta Ardon",
+      "club": "FC Perlen-Buchrain"
     },
     {
-      "goals": 6,
-      "name": "Berset Marc",
-      "club": "FC Perlen-Buchrain"
+      "goals": 7,
+      "name": "Weber Tim",
+      "club": "SC Menzingen"
     },
     {
       "goals": 6,
@@ -2850,7 +2855,7 @@
     },
     {
       "goals": 4,
-      "name": "Graishta Ardon",
+      "name": "Funk Patrick",
       "club": "FC Perlen-Buchrain"
     },
     {
@@ -2965,11 +2970,6 @@
     },
     {
       "goals": 2,
-      "name": "Funk Patrick",
-      "club": "FC Perlen-Buchrain"
-    },
-    {
-      "goals": 2,
       "name": "Good Andri",
       "club": "SC Cham"
     },
@@ -2992,6 +2992,11 @@
       "goals": 2,
       "name": "Meyer Ramon",
       "club": "SC Menzingen"
+    },
+    {
+      "goals": 2,
+      "name": "Nesimi Leotrim",
+      "club": "FC Perlen-Buchrain"
     },
     {
       "goals": 2,
@@ -3022,6 +3027,11 @@
       "goals": 2,
       "name": "Zaccone Marco",
       "club": "FC Ibach"
+    },
+    {
+      "goals": 1,
+      "name": "Abd Al Sada Maithem",
+      "club": "FC Brunnen"
     },
     {
       "goals": 1,
@@ -3155,11 +3165,6 @@
     },
     {
       "goals": 1,
-      "name": "Nesimi Leotrim",
-      "club": "FC Perlen-Buchrain"
-    },
-    {
-      "goals": 1,
       "name": "Özdemir Kürsad",
       "club": "FC Sins"
     },
@@ -3210,6 +3215,11 @@
     },
     {
       "goals": 1,
+      "name": "Shkrijelj Neris",
+      "club": "FC Brunnen"
+    },
+    {
+      "goals": 1,
       "name": "Simsek Rodi",
       "club": "SC Menzingen"
     },
@@ -3217,6 +3227,11 @@
       "goals": 1,
       "name": "Stähelin Yves",
       "club": "FC Aegeri"
+    },
+    {
+      "goals": 1,
+      "name": "Stevanovic David",
+      "club": "FC Brunnen"
     },
     {
       "goals": 1,
@@ -4653,7 +4668,7 @@
           "matchNo": 711741,
           "status": null,
           "date": "2027-03-06",
-          "time": "13:00",
+          "time": "18:00",
           "home": {
             "name": "FC Baar II",
             "tier": 4,
@@ -6157,7 +6172,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328093,
           "matchNo": 117141,
           "status": null,
           "date": "2026-10-24",
@@ -6199,6 +6214,30 @@
             "own": false,
             "clubPageId": 362,
             "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713435,
+          "status": null,
+          "date": "2027-02-20",
+          "time": "14:30",
+          "home": {
+            "name": "FC Perlen-Buchrain II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Goldau II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 331,
+            "orgId": 4
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -6993,6 +7032,30 @@
         },
         {
           "telegramId": null,
+          "matchNo": 713426,
+          "status": null,
+          "date": "2027-03-06",
+          "time": "16:00",
+          "home": {
+            "name": "SC Menzingen I",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "SC Goldau II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 331,
+            "orgId": 4
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 711088,
           "status": null,
           "date": "2027-03-13",
@@ -7672,6 +7735,30 @@
         },
         {
           "telegramId": null,
+          "matchNo": 713462,
+          "status": null,
+          "date": "2027-03-19",
+          "time": "20:00",
+          "home": {
+            "name": "FC Hünenberg II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Baar II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 394,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 117148,
           "status": null,
           "date": "2027-04-03",
@@ -8192,6 +8279,30 @@
           "homeGoals": 1,
           "awayGoals": 2,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713319,
+          "status": null,
+          "date": "2027-02-20",
+          "time": "17:00",
+          "home": {
+            "name": "FC Perlen-Buchrain III",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 370,
+            "orgId": 7
+          },
+          "away": {
+            "name": "Eibuselection CF",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,
@@ -10081,7 +10192,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4328093,
           "matchNo": 117141,
           "status": null,
           "date": "2026-10-24",
@@ -10914,23 +11025,6 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4158923,
-        "matchNo": 109913,
-        "time": "17:00",
-        "home": "SC Steinhausen",
-        "away": "SC Buochs II",
-        "homeTier": null,
-        "awayTier": null,
-        "homeGoals": 5,
-        "awayGoals": 3,
-        "played": true,
-        "note": null,
-        "date": "2025-09-20",
-        "section": "3. Liga - Gruppe 1",
-        "league": "3. Liga",
-        "group": "Gruppe 1"
-      },
-      {
         "telegramId": 4158919,
         "matchNo": 109909,
         "time": "17:00",
@@ -10940,6 +11034,23 @@
         "awayTier": null,
         "homeGoals": 1,
         "awayGoals": 1,
+        "played": true,
+        "note": null,
+        "date": "2025-09-20",
+        "section": "3. Liga - Gruppe 1",
+        "league": "3. Liga",
+        "group": "Gruppe 1"
+      },
+      {
+        "telegramId": 4158923,
+        "matchNo": 109913,
+        "time": "17:00",
+        "home": "SC Steinhausen",
+        "away": "SC Buochs II",
+        "homeTier": null,
+        "awayTier": null,
+        "homeGoals": 5,
+        "awayGoals": 3,
         "played": true,
         "note": null,
         "date": "2025-09-20",
@@ -10965,23 +11076,6 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4158924,
-        "matchNo": 109914,
-        "time": "18:00",
-        "home": "SC Cham 23",
-        "away": "ESC Erstfeld",
-        "homeTier": null,
-        "awayTier": null,
-        "homeGoals": 1,
-        "awayGoals": 4,
-        "played": true,
-        "note": null,
-        "date": "2025-09-20",
-        "section": "3. Liga - Gruppe 1",
-        "league": "3. Liga",
-        "group": "Gruppe 1"
-      },
-      {
         "telegramId": 4158922,
         "matchNo": 109912,
         "time": "18:00",
@@ -10991,6 +11085,23 @@
         "awayTier": null,
         "homeGoals": 2,
         "awayGoals": 0,
+        "played": true,
+        "note": null,
+        "date": "2025-09-20",
+        "section": "3. Liga - Gruppe 1",
+        "league": "3. Liga",
+        "group": "Gruppe 1"
+      },
+      {
+        "telegramId": 4158924,
+        "matchNo": 109914,
+        "time": "18:00",
+        "home": "SC Cham 23",
+        "away": "ESC Erstfeld",
+        "homeTier": null,
+        "awayTier": null,
+        "homeGoals": 1,
+        "awayGoals": 4,
         "played": true,
         "note": null,
         "date": "2025-09-20",
@@ -11305,23 +11416,6 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4158943,
-        "matchNo": 109933,
-        "time": "14:00",
-        "home": "SC Menzingen I",
-        "away": "FC Sins I",
-        "homeTier": null,
-        "awayTier": null,
-        "homeGoals": 1,
-        "awayGoals": 1,
-        "played": true,
-        "note": null,
-        "date": "2025-10-19",
-        "section": "3. Liga - Gruppe 1",
-        "league": "3. Liga",
-        "group": "Gruppe 1"
-      },
-      {
         "telegramId": 4158947,
         "matchNo": 109937,
         "time": "14:00",
@@ -11331,6 +11425,23 @@
         "awayTier": null,
         "homeGoals": 2,
         "awayGoals": 3,
+        "played": true,
+        "note": null,
+        "date": "2025-10-19",
+        "section": "3. Liga - Gruppe 1",
+        "league": "3. Liga",
+        "group": "Gruppe 1"
+      },
+      {
+        "telegramId": 4158943,
+        "matchNo": 109933,
+        "time": "14:00",
+        "home": "SC Menzingen I",
+        "away": "FC Sins I",
+        "homeTier": null,
+        "awayTier": null,
+        "homeGoals": 1,
+        "awayGoals": 1,
         "played": true,
         "note": null,
         "date": "2025-10-19",
@@ -11543,15 +11654,15 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4158955,
-        "matchNo": 109945,
+        "telegramId": 4158959,
+        "matchNo": 109949,
         "time": "18:00",
-        "home": "FC Rotkreuz II",
-        "away": "FC Sins I",
+        "home": "SC Buochs II",
+        "away": "SC Goldau II",
         "homeTier": null,
         "awayTier": null,
         "homeGoals": 1,
-        "awayGoals": 1,
+        "awayGoals": 0,
         "played": true,
         "note": null,
         "date": "2025-11-01",
@@ -11577,15 +11688,15 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4158959,
-        "matchNo": 109949,
+        "telegramId": 4158955,
+        "matchNo": 109945,
         "time": "18:00",
-        "home": "SC Buochs II",
-        "away": "SC Goldau II",
+        "home": "FC Rotkreuz II",
+        "away": "FC Sins I",
         "homeTier": null,
         "awayTier": null,
         "homeGoals": 1,
-        "awayGoals": 0,
+        "awayGoals": 1,
         "played": true,
         "note": null,
         "date": "2025-11-01",
@@ -11611,23 +11722,6 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4158961,
-        "matchNo": 109951,
-        "time": "17:00",
-        "home": "FC Sins I",
-        "away": "FC Altdorf I",
-        "homeTier": null,
-        "awayTier": null,
-        "homeGoals": 0,
-        "awayGoals": 1,
-        "played": true,
-        "note": null,
-        "date": "2026-03-14",
-        "section": "3. Liga - Gruppe 1",
-        "league": "3. Liga",
-        "group": "Gruppe 1"
-      },
-      {
         "telegramId": 4158966,
         "matchNo": 109956,
         "time": "17:00",
@@ -11645,14 +11739,14 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4158964,
-        "matchNo": 109954,
-        "time": "18:00",
-        "home": "ESC Erstfeld",
-        "away": "FC Meggen I",
+        "telegramId": 4158961,
+        "matchNo": 109951,
+        "time": "17:00",
+        "home": "FC Sins I",
+        "away": "FC Altdorf I",
         "homeTier": null,
         "awayTier": null,
-        "homeGoals": 3,
+        "homeGoals": 0,
         "awayGoals": 1,
         "played": true,
         "note": null,
@@ -11670,6 +11764,23 @@
         "homeTier": null,
         "awayTier": null,
         "homeGoals": 1,
+        "awayGoals": 1,
+        "played": true,
+        "note": null,
+        "date": "2026-03-14",
+        "section": "3. Liga - Gruppe 1",
+        "league": "3. Liga",
+        "group": "Gruppe 1"
+      },
+      {
+        "telegramId": 4158964,
+        "matchNo": 109954,
+        "time": "18:00",
+        "home": "ESC Erstfeld",
+        "away": "FC Meggen I",
+        "homeTier": null,
+        "awayTier": null,
+        "homeGoals": 3,
         "awayGoals": 1,
         "played": true,
         "note": null,
@@ -12427,23 +12538,6 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4159009,
-        "matchNo": 109999,
-        "time": "17:00",
-        "home": "FC Sins I",
-        "away": "SC Menzingen I",
-        "homeTier": null,
-        "awayTier": null,
-        "homeGoals": 2,
-        "awayGoals": 1,
-        "played": true,
-        "note": null,
-        "date": "2026-05-16",
-        "section": "3. Liga - Gruppe 1",
-        "league": "3. Liga",
-        "group": "Gruppe 1"
-      },
-      {
         "telegramId": 4159013,
         "matchNo": 110003,
         "time": "17:00",
@@ -12453,6 +12547,23 @@
         "awayTier": null,
         "homeGoals": 1,
         "awayGoals": 2,
+        "played": true,
+        "note": null,
+        "date": "2026-05-16",
+        "section": "3. Liga - Gruppe 1",
+        "league": "3. Liga",
+        "group": "Gruppe 1"
+      },
+      {
+        "telegramId": 4159009,
+        "matchNo": 109999,
+        "time": "17:00",
+        "home": "FC Sins I",
+        "away": "SC Menzingen I",
+        "homeTier": null,
+        "awayTier": null,
+        "homeGoals": 2,
+        "awayGoals": 1,
         "played": true,
         "note": null,
         "date": "2026-05-16",
@@ -12631,15 +12742,15 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4159026,
-        "matchNo": 110016,
+        "telegramId": 4159021,
+        "matchNo": 110011,
         "time": "18:00",
-        "home": "FC Altdorf I",
-        "away": "SC Schwyz",
+        "home": "FC Sins I",
+        "away": "FC Rotkreuz II",
         "homeTier": null,
         "awayTier": null,
-        "homeGoals": 6,
-        "awayGoals": 1,
+        "homeGoals": 1,
+        "awayGoals": 3,
         "played": true,
         "note": null,
         "date": "2026-06-06",
@@ -12648,14 +12759,31 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4159025,
-        "matchNo": 110015,
+        "telegramId": 4159022,
+        "matchNo": 110012,
         "time": "18:00",
-        "home": "SC Goldau II",
-        "away": "SC Buochs II",
+        "home": "SC Menzingen I",
+        "away": "SC Steinhausen",
         "homeTier": null,
         "awayTier": null,
-        "homeGoals": 7,
+        "homeGoals": 1,
+        "awayGoals": 4,
+        "played": true,
+        "note": null,
+        "date": "2026-06-06",
+        "section": "3. Liga - Gruppe 1",
+        "league": "3. Liga",
+        "group": "Gruppe 1"
+      },
+      {
+        "telegramId": 4159023,
+        "matchNo": 110013,
+        "time": "18:00",
+        "home": "FC Meggen I",
+        "away": "SC Cham 23",
+        "homeTier": null,
+        "awayTier": null,
+        "homeGoals": 1,
         "awayGoals": 4,
         "played": true,
         "note": null,
@@ -12682,14 +12810,14 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4159023,
-        "matchNo": 110013,
+        "telegramId": 4159025,
+        "matchNo": 110015,
         "time": "18:00",
-        "home": "FC Meggen I",
-        "away": "SC Cham 23",
+        "home": "SC Goldau II",
+        "away": "SC Buochs II",
         "homeTier": null,
         "awayTier": null,
-        "homeGoals": 1,
+        "homeGoals": 7,
         "awayGoals": 4,
         "played": true,
         "note": null,
@@ -12699,32 +12827,15 @@
         "group": "Gruppe 1"
       },
       {
-        "telegramId": 4159022,
-        "matchNo": 110012,
+        "telegramId": 4159026,
+        "matchNo": 110016,
         "time": "18:00",
-        "home": "SC Menzingen I",
-        "away": "SC Steinhausen",
+        "home": "FC Altdorf I",
+        "away": "SC Schwyz",
         "homeTier": null,
         "awayTier": null,
-        "homeGoals": 1,
-        "awayGoals": 4,
-        "played": true,
-        "note": null,
-        "date": "2026-06-06",
-        "section": "3. Liga - Gruppe 1",
-        "league": "3. Liga",
-        "group": "Gruppe 1"
-      },
-      {
-        "telegramId": 4159021,
-        "matchNo": 110011,
-        "time": "18:00",
-        "home": "FC Sins I",
-        "away": "FC Rotkreuz II",
-        "homeTier": null,
-        "awayTier": null,
-        "homeGoals": 1,
-        "awayGoals": 3,
+        "homeGoals": 6,
+        "awayGoals": 1,
         "played": true,
         "note": null,
         "date": "2026-06-06",
@@ -53934,11 +54045,11 @@
     },
     "4328093": {
       "telegramId": 4328093,
-      "matchNo": null,
+      "matchNo": 117141,
       "competition": "Meisterschaft - 4. Liga / Gruppe 2",
       "date": "2026-10-24",
       "time": "18:00",
-      "venue": "- Schoeller-Meyer Fussballplatz, Brunnen - 1",
+      "venue": "Schoeller-Meyer Fussballplatz, Brunnen - 1",
       "home": {
         "name": "FC Brunnen IV",
         "teamId": 51023,
@@ -53955,8 +54066,272 @@
         "home": 3,
         "away": 9
       },
-      "halftime": null,
-      "events": [],
+      "halftime": {
+        "home": 0,
+        "away": 3
+      },
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1205571,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 19,
+          "stoppage": 0,
+          "minuteRaw": "19'",
+          "label": "Tor Perlen",
+          "detail": "0:1Torschütze Marc Berset",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marc Berset"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1844716,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 23,
+          "stoppage": 0,
+          "minuteRaw": "23'",
+          "label": "Verwarnung Bilal Lepenica (Brunnen)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1234958,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 24,
+          "stoppage": 0,
+          "minuteRaw": "24'",
+          "label": "Tor Perlen",
+          "detail": "0:2Torschütze Ardon Graishta",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ardon Graishta"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1000231,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 28,
+          "stoppage": 0,
+          "minuteRaw": "28'",
+          "label": "Tor Perlen",
+          "detail": "0:3Torschütze Patrick Funk",
+          "runningScore": {
+            "home": 0,
+            "away": 3
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Patrick Funk"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1234958,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 50,
+          "stoppage": 0,
+          "minuteRaw": "50'",
+          "label": "Tor Perlen",
+          "detail": "0:4Torschütze Ardon Graishta",
+          "runningScore": {
+            "home": 0,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Ardon Graishta"
+        },
+        {
+          "eventId": 1,
+          "roleId": 939882,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 52,
+          "stoppage": 0,
+          "minuteRaw": "52'",
+          "label": "Tor Brunnen",
+          "detail": "1:4Torschütze David Stevanovic",
+          "runningScore": {
+            "home": 1,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "David Stevanovic"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1259542,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 53,
+          "stoppage": 0,
+          "minuteRaw": "53'",
+          "label": "Tor Brunnen",
+          "detail": "2:4Torschütze Neris Shkrijelj",
+          "runningScore": {
+            "home": 2,
+            "away": 4
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Neris Shkrijelj"
+        },
+        {
+          "eventId": 1,
+          "roleId": 544953,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 55,
+          "stoppage": 0,
+          "minuteRaw": "55'",
+          "label": "Tor Perlen",
+          "detail": "2:5Torschütze Leotrim Nesimi",
+          "runningScore": {
+            "home": 2,
+            "away": 5
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Leotrim Nesimi"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1842043,
+          "type": "yellow",
+          "icon": "gelbbank.jpg",
+          "minute": 61,
+          "stoppage": 0,
+          "minuteRaw": "61'",
+          "label": "Verwarnung Enis Seen (Brunnen)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1000231,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 62,
+          "stoppage": 0,
+          "minuteRaw": "62'",
+          "label": "Tor Perlen",
+          "detail": "2:6Torschütze Patrick Funk",
+          "runningScore": {
+            "home": 2,
+            "away": 6
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Patrick Funk"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1310496,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 63,
+          "stoppage": 0,
+          "minuteRaw": "63'",
+          "label": "Verwarnung Belmin Lekic (Brunnen)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1234958,
+          "type": "goal",
+          "icon": "tor_em.gif",
+          "minute": 65,
+          "stoppage": 0,
+          "minuteRaw": "65'",
+          "label": "Tor Perlen",
+          "detail": "2:7Torschütze Ardon Graishta (Penalty)",
+          "runningScore": {
+            "home": 2,
+            "away": 7
+          },
+          "penalty": true,
+          "ownGoal": false,
+          "scorer": "Ardon Graishta"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1205571,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 70,
+          "stoppage": 0,
+          "minuteRaw": "70'",
+          "label": "Tor Perlen",
+          "detail": "2:8Torschütze Marc Berset",
+          "runningScore": {
+            "home": 2,
+            "away": 8
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marc Berset"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1310500,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 74,
+          "stoppage": 0,
+          "minuteRaw": "74'",
+          "label": "Verwarnung Haris Maloski (Brunnen)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1844724,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 76,
+          "stoppage": 0,
+          "minuteRaw": "76'",
+          "label": "Tor Brunnen",
+          "detail": "3:8Torschütze Maithem Abd Al Sada",
+          "runningScore": {
+            "home": 3,
+            "away": 8
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Maithem Abd Al Sada"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1205571,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 90,
+          "stoppage": 0,
+          "minuteRaw": "90'",
+          "label": "Tor Perlen",
+          "detail": "3:9Torschütze Marc Berset",
+          "runningScore": {
+            "home": 3,
+            "away": 9
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Marc Berset"
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Brunnen IV",
@@ -53978,7 +54353,12 @@
               "name": "Maithem Abd Al Sada",
               "captain": false,
               "position": "Verteidigung rechtsaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "76'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -53998,7 +54378,12 @@
               "name": "Belmin Lekic",
               "captain": false,
               "position": "Innenverteidigung links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "63'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -54008,7 +54393,12 @@
               "name": "Bilal Lepenica",
               "captain": false,
               "position": "Verteidigung linksaussen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "23'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -54048,7 +54438,12 @@
               "name": "Haris Maloski",
               "captain": false,
               "position": "Flügel rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "74'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -54058,7 +54453,12 @@
               "name": "Neris Shkrijelj",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "53'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -54091,7 +54491,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 951070,
@@ -54101,7 +54501,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 1076398,
@@ -54140,7 +54540,12 @@
               "name": "David Stevanovic",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "52'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -54212,7 +54617,12 @@
               "name": "Leotrim Nesimi",
               "captain": false,
               "position": "Mittelfeld defensiv",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "55'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -54232,7 +54642,20 @@
               "name": "Marc Berset",
               "captain": false,
               "position": "Mittelfeld linksinnen",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "90'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "70'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "19'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -54252,7 +54675,20 @@
               "name": "Ardon Graishta",
               "captain": true,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor_em.gif",
+                  "minute": "65'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "50'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "24'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -54262,7 +54698,16 @@
               "name": "Patrick Funk",
               "captain": false,
               "position": "Sturmspitze",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "62'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "28'"
+                }
+              ],
               "appeared": true
             }
           ],
@@ -54275,7 +54720,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 919550,

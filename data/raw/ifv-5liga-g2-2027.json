@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70469&a=mrr",
-  "collectedAt": "2026-10-26T08:08:03.093Z",
+  "collectedAt": "2026-11-02T08:06:52.892Z",
   "matches": [
     {
       "telegramId": 4328595,
@@ -518,6 +518,21 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
+      "telegramId": 4328626,
+      "matchNo": 117673,
+      "time": "20:00",
+      "home": "FC Escholzmatt-Marbach",
+      "away": "FC Ruswil II",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": 2,
+      "awayGoals": 3,
+      "played": true,
+      "note": null,
+      "date": "2026-10-09",
+      "section": "5. Liga - Gruppe 2"
+    },
+    {
       "telegramId": 4328624,
       "matchNo": 117671,
       "time": "20:00",
@@ -541,21 +556,6 @@
       "homeTier": null,
       "awayTier": null,
       "homeGoals": 1,
-      "awayGoals": 3,
-      "played": true,
-      "note": null,
-      "date": "2026-10-09",
-      "section": "5. Liga - Gruppe 2"
-    },
-    {
-      "telegramId": 4328626,
-      "matchNo": 117673,
-      "time": "20:00",
-      "home": "FC Escholzmatt-Marbach",
-      "away": "FC Ruswil II",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": 2,
       "awayGoals": 3,
       "played": true,
       "note": null,
@@ -940,7 +940,7 @@
     {
       "telegramId": 4328648,
       "matchNo": 117695,
-      "time": "19:00",
+      "time": "17:00",
       "home": "SC Reiden b",
       "away": "FC Malters a",
       "homeTier": null,
@@ -968,11 +968,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328656,
-      "matchNo": 117703,
+      "telegramId": 4328653,
+      "matchNo": 117700,
       "time": null,
-      "home": "FC Malters a",
-      "away": "FC Entlebuch",
+      "home": "FC Wolhusen",
+      "away": "FC Escholzmatt-Marbach",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -983,11 +983,11 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328653,
-      "matchNo": 117700,
+      "telegramId": 4328656,
+      "matchNo": 117703,
       "time": null,
-      "home": "FC Wolhusen",
-      "away": "FC Escholzmatt-Marbach",
+      "home": "FC Malters a",
+      "away": "FC Entlebuch",
       "homeTier": null,
       "awayTier": null,
       "homeGoals": null,
@@ -1043,21 +1043,6 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
-      "telegramId": 4328657,
-      "matchNo": 117704,
-      "time": null,
-      "home": "FC Zell",
-      "away": "FC Malters a",
-      "homeTier": null,
-      "awayTier": null,
-      "homeGoals": null,
-      "awayGoals": null,
-      "played": false,
-      "note": null,
-      "date": "2027-05-08",
-      "section": "5. Liga - Gruppe 2"
-    },
-    {
       "telegramId": 4328660,
       "matchNo": 117707,
       "time": null,
@@ -1073,9 +1058,24 @@
       "section": "5. Liga - Gruppe 2"
     },
     {
+      "telegramId": 4328657,
+      "matchNo": 117704,
+      "time": null,
+      "home": "FC Zell",
+      "away": "FC Malters a",
+      "homeTier": null,
+      "awayTier": null,
+      "homeGoals": null,
+      "awayGoals": null,
+      "played": false,
+      "note": null,
+      "date": "2027-05-08",
+      "section": "5. Liga - Gruppe 2"
+    },
+    {
       "telegramId": 4328659,
       "matchNo": 117706,
-      "time": "19:00",
+      "time": "17:00",
       "home": "SC Reiden b",
       "away": "FC Nottwil II",
       "homeTier": null,
@@ -1240,7 +1240,7 @@
     {
       "telegramId": 4328670,
       "matchNo": 117717,
-      "time": "19:00",
+      "time": "17:00",
       "home": "SC Reiden b",
       "away": "FC Schüpfheim",
       "homeTier": null,
@@ -1390,7 +1390,7 @@
     {
       "telegramId": 4328681,
       "matchNo": 117728,
-      "time": "19:00",
+      "time": "17:00",
       "home": "SC Reiden b",
       "away": "FC Ruswil II",
       "homeTier": null,
@@ -1428,7 +1428,7 @@
       "wins": 8,
       "draws": 0,
       "losses": 1,
-      "bonus": "(14)",
+      "bonus": "(15)",
       "goalsFor": 19,
       "goalsAgainst": 7,
       "goalDiff": 12,
@@ -1531,7 +1531,7 @@
       "wins": 7,
       "draws": 1,
       "losses": 1,
-      "bonus": "(11)",
+      "bonus": "(13)",
       "goalsFor": 28,
       "goalsAgainst": 12,
       "goalDiff": 16,
@@ -2022,7 +2022,7 @@
       "wins": 3,
       "draws": 0,
       "losses": 6,
-      "bonus": "(7)",
+      "bonus": "(9)",
       "goalsFor": 18,
       "goalsAgainst": 21,
       "goalDiff": -3,
@@ -2221,7 +2221,7 @@
       "wins": 3,
       "draws": 0,
       "losses": 6,
-      "bonus": "(14)",
+      "bonus": "(15)",
       "goalsFor": 20,
       "goalsAgainst": 29,
       "goalDiff": -9,
@@ -2288,7 +2288,7 @@
       "wins": 2,
       "draws": 1,
       "losses": 6,
-      "bonus": "(8)",
+      "bonus": "(9)",
       "goalsFor": 13,
       "goalsAgainst": 25,
       "goalDiff": -12,
@@ -2397,7 +2397,7 @@
       "wins": 1,
       "draws": 0,
       "losses": 8,
-      "bonus": "(13)",
+      "bonus": "(14)",
       "goalsFor": 10,
       "goalsAgainst": 34,
       "goalDiff": -24,
@@ -3613,7 +3613,7 @@
           "matchNo": 117717,
           "status": null,
           "date": "2027-05-29",
-          "time": "19:00",
+          "time": "17:00",
           "home": {
             "name": "SC Reiden b",
             "tier": null,
@@ -4358,7 +4358,7 @@
           "matchNo": 117728,
           "status": null,
           "date": "2027-06-12",
-          "time": "19:00",
+          "time": "17:00",
           "home": {
             "name": "SC Reiden b",
             "tier": null,
@@ -4829,7 +4829,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4407557,
           "matchNo": 515817,
           "status": null,
           "date": "2026-10-27",
@@ -4848,9 +4848,9 @@
             "clubPageId": 384,
             "orgId": 7
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "played": true
         },
         {
           "telegramId": null,
@@ -4905,7 +4905,7 @@
           "matchNo": 117695,
           "status": null,
           "date": "2027-04-24",
-          "time": "19:00",
+          "time": "17:00",
           "home": {
             "name": "SC Reiden b",
             "tier": null,
@@ -4953,7 +4953,7 @@
           "matchNo": 117706,
           "status": null,
           "date": "2027-05-08",
-          "time": "19:00",
+          "time": "17:00",
           "home": {
             "name": "SC Reiden b",
             "tier": null,
@@ -5001,7 +5001,7 @@
           "matchNo": 117717,
           "status": null,
           "date": "2027-05-29",
-          "time": "19:00",
+          "time": "17:00",
           "home": {
             "name": "SC Reiden b",
             "tier": null,
@@ -5049,7 +5049,7 @@
           "matchNo": 117728,
           "status": null,
           "date": "2027-06-12",
-          "time": "19:00",
+          "time": "17:00",
           "home": {
             "name": "SC Reiden b",
             "tier": null,
@@ -5478,7 +5478,7 @@
           "played": true
         },
         {
-          "telegramId": null,
+          "telegramId": 4407557,
           "matchNo": 515817,
           "status": null,
           "date": "2026-10-27",
@@ -5497,9 +5497,9 @@
             "clubPageId": null,
             "orgId": null
           },
-          "homeGoals": null,
-          "awayGoals": null,
-          "played": false
+          "homeGoals": 3,
+          "awayGoals": 0,
+          "played": true
         },
         {
           "telegramId": null,
@@ -6810,7 +6810,7 @@
           "matchNo": 117706,
           "status": null,
           "date": "2027-05-08",
-          "time": "19:00",
+          "time": "17:00",
           "home": {
             "name": "SC Reiden b",
             "tier": null,
@@ -7507,7 +7507,7 @@
           "matchNo": 117695,
           "status": null,
           "date": "2027-04-24",
-          "time": "19:00",
+          "time": "17:00",
           "home": {
             "name": "SC Reiden b",
             "tier": null,
@@ -8066,6 +8066,30 @@
           "homeGoals": 5,
           "awayGoals": 1,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 712845,
+          "status": null,
+          "date": "2027-03-20",
+          "time": "18:00",
+          "home": {
+            "name": "FC Rothenburg III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 373,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Wolhusen",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,
@@ -60930,6 +60954,559 @@
             },
             {
               "name": "Joël Bircher"
+            }
+          ]
+        }
+      }
+    },
+    "4407557": {
+      "telegramId": 4407557,
+      "matchNo": 515817,
+      "competition": "Cup - Liga Cup 5. Liga - 1/8 - Final",
+      "date": "2026-10-27",
+      "time": "20:00",
+      "venue": "Kleinfeld, Reiden - 1",
+      "home": {
+        "name": "SC Reiden b",
+        "teamId": 31217,
+        "clubId": 2531,
+        "logo": "https://blob.football.ch/logos/Verein/2531.gif"
+      },
+      "away": {
+        "name": "FC Zell",
+        "teamId": 31392,
+        "clubId": 2546,
+        "logo": "https://blob.football.ch/logos/Verein/2546.gif"
+      },
+      "score": {
+        "home": 3,
+        "away": 0
+      },
+      "halftime": {
+        "home": 0,
+        "away": 0
+      },
+      "events": [
+        {
+          "eventId": 3,
+          "roleId": 983465,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 57,
+          "stoppage": 0,
+          "minuteRaw": "57'",
+          "label": "Verwarnung Roger Häfliger (Zell)",
+          "detail": ""
+        },
+        {
+          "eventId": 1,
+          "roleId": 1118503,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 78,
+          "stoppage": 0,
+          "minuteRaw": "78'",
+          "label": "Tor Reiden",
+          "detail": "1:0Torschütze Noel Famularo",
+          "runningScore": {
+            "home": 1,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Noel Famularo"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1118503,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 83,
+          "stoppage": 0,
+          "minuteRaw": "83'",
+          "label": "Tor Reiden",
+          "detail": "2:0Torschütze Noel Famularo",
+          "runningScore": {
+            "home": 2,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Noel Famularo"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1008558,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 85,
+          "stoppage": 0,
+          "minuteRaw": "85'",
+          "label": "Tor Reiden",
+          "detail": "3:0Torschütze Jan Nietlispach",
+          "runningScore": {
+            "home": 3,
+            "away": 0
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Jan Nietlispach"
+        }
+      ],
+      "lineups": {
+        "home": {
+          "team": "SC Reiden b",
+          "starters": [
+            {
+              "personId": 747708,
+              "roleId": 830586,
+              "number": 1,
+              "name": "Yannik Fischer",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 779215,
+              "roleId": 871182,
+              "number": 23,
+              "name": "Michael Planzer",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1061593,
+              "roleId": 1222483,
+              "number": 5,
+              "name": "Nevio Wey",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 765272,
+              "roleId": 853381,
+              "number": 12,
+              "name": "Luca Unali",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 611520,
+              "roleId": 651158,
+              "number": 10,
+              "name": "Nicolas Berger",
+              "captain": true,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1062970,
+              "roleId": 1224107,
+              "number": 7,
+              "name": "Elijon Spahiu",
+              "captain": false,
+              "position": "Mittelfeld defensiv rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 888910,
+              "roleId": 1008558,
+              "number": 22,
+              "name": "Jan Nietlispach",
+              "captain": false,
+              "position": "Mittelfeld defensiv links",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "85'"
+                }
+              ],
+              "appeared": true
+            },
+            {
+              "personId": 820309,
+              "roleId": 922846,
+              "number": 9,
+              "name": "Pius Giger",
+              "captain": false,
+              "position": "Mittelfeld",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1002972,
+              "roleId": 1149710,
+              "number": 15,
+              "name": "Sven Neher",
+              "captain": false,
+              "position": "Mittelfeld rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 924236,
+              "roleId": 1052815,
+              "number": 11,
+              "name": "Manuel Vogel",
+              "captain": false,
+              "position": "Mittelfeld linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 978378,
+              "roleId": 1118503,
+              "number": 21,
+              "name": "Noel Famularo",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "83'"
+                },
+                {
+                  "icon": "tor.gif",
+                  "minute": "78'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 924235,
+              "roleId": 1052814,
+              "number": 28,
+              "name": "Pedro Da Silva Macedo",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 964518,
+              "roleId": 1103555,
+              "number": 18,
+              "name": "Raphael Schmid",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1062975,
+              "roleId": 1224112,
+              "number": 13,
+              "name": "Samuel Scheuber",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 583170,
+              "roleId": 614850,
+              "number": 14,
+              "name": "Oliver Steiger",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 791099,
+              "roleId": 886539,
+              "number": 8,
+              "name": "Aaron Gerhard",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1021665,
+              "roleId": 1172544,
+              "number": 3,
+              "name": "Markus Brunner",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1066854,
+              "roleId": 1228679,
+              "number": 17,
+              "name": "Amanuel Abdulhakim",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 477452,
+              "name": "Lionel Tschumper"
+            },
+            {
+              "personId": 510850,
+              "name": "Roland Leuenberger"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Mathja Wymann"
+            },
+            {
+              "name": "Joel Wirz"
+            },
+            {
+              "name": "Gumanan Thiyagalingam"
+            },
+            {
+              "name": "Dan Schweizer"
+            },
+            {
+              "name": "Dario Planzer"
+            },
+            {
+              "name": "Andreas Bühlmann"
+            },
+            {
+              "name": "Martin Bühlmann"
+            },
+            {
+              "name": "Manuel Brunner"
+            },
+            {
+              "name": "Kevin Bieri"
+            },
+            {
+              "name": "Adrian Bienz"
+            },
+            {
+              "name": "Lum Berisha"
+            }
+          ]
+        },
+        "away": {
+          "team": "FC Zell",
+          "starters": [
+            {
+              "personId": 90567,
+              "roleId": 90569,
+              "number": 22,
+              "name": "Gabriel Emmenegger",
+              "captain": false,
+              "position": "Tor",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 911466,
+              "roleId": 1037010,
+              "number": 3,
+              "name": "Florian Schürmann",
+              "captain": false,
+              "position": "Verteidigung rechtsaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 838171,
+              "roleId": 944564,
+              "number": 15,
+              "name": "Jan Rölli",
+              "captain": false,
+              "position": "Innenverteidigung rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 855436,
+              "roleId": 966624,
+              "number": 2,
+              "name": "Nils Leuenberger",
+              "captain": false,
+              "position": "Innenverteidigung links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1439456,
+              "roleId": 1702026,
+              "number": 19,
+              "name": "Vitor Rafael Lauermann",
+              "captain": false,
+              "position": "Verteidigung linksaussen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1286041,
+              "roleId": 1510934,
+              "number": 6,
+              "name": "Andreas Slebodnik",
+              "captain": false,
+              "position": "Mittelfeld defensiv",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 748964,
+              "roleId": 832241,
+              "number": 12,
+              "name": "Stefan Ruckstuhl",
+              "captain": true,
+              "position": "Mittelfeld rechtsinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 920088,
+              "roleId": 1047600,
+              "number": 8,
+              "name": "Fabio Sperduto",
+              "captain": false,
+              "position": "Mittelfeld linksinnen",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 883919,
+              "roleId": 1002479,
+              "number": 10,
+              "name": "Raphael Ritter",
+              "captain": false,
+              "position": "Flügel rechts",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 748956,
+              "roleId": 832232,
+              "number": 7,
+              "name": "Kevin Vogel",
+              "captain": false,
+              "position": "Flügel links",
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 868808,
+              "roleId": 983465,
+              "number": 20,
+              "name": "Roger Häfliger",
+              "captain": false,
+              "position": "Sturmspitze",
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "57'"
+                }
+              ],
+              "appeared": true
+            }
+          ],
+          "bench": [
+            {
+              "personId": 895711,
+              "roleId": 1017506,
+              "number": 4,
+              "name": "David Rölli",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 1110521,
+              "roleId": 1282807,
+              "number": 13,
+              "name": "Dario Roos",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 958191,
+              "roleId": 1096308,
+              "number": 18,
+              "name": "Biraveen Thangavel",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": false
+            },
+            {
+              "personId": 816282,
+              "roleId": 917484,
+              "number": 14,
+              "name": "Josua Odermatt",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            },
+            {
+              "personId": 857528,
+              "roleId": 969122,
+              "number": 16,
+              "name": "Severin Brunner",
+              "captain": false,
+              "position": null,
+              "marks": [],
+              "appeared": true
+            }
+          ],
+          "coaches": [
+            {
+              "personId": 726779,
+              "name": "Daniel Schwegler"
+            }
+          ],
+          "absent": [
+            {
+              "name": "Abiraj Thangavel"
+            },
+            {
+              "name": "Francisco Musio"
+            },
+            {
+              "name": "Lucien Häfliger"
+            },
+            {
+              "name": "Marcio Vilela Da Silva"
+            },
+            {
+              "name": "Justin Oehninger"
+            },
+            {
+              "name": "Luca Herzig"
+            },
+            {
+              "name": "Angelo Bürli"
+            },
+            {
+              "name": "Luca Müller"
+            },
+            {
+              "name": "Matthias Bürli"
+            },
+            {
+              "name": "Dominic Hecht"
             }
           ]
         }

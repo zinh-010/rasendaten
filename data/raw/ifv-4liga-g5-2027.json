@@ -58,7 +58,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13030&ls=25896&sg=70466&a=mrr",
-  "collectedAt": "2026-10-26T08:05:57.896Z",
+  "collectedAt": "2026-11-02T08:05:29.715Z",
   "matches": [
     {
       "telegramId": 4328321,
@@ -1421,7 +1421,7 @@
       "wins": 6,
       "draws": 3,
       "losses": 0,
-      "bonus": "(14)",
+      "bonus": "(16)",
       "goalsFor": 36,
       "goalsAgainst": 11,
       "goalDiff": 25,
@@ -1609,7 +1609,7 @@
       "wins": 5,
       "draws": 2,
       "losses": 2,
-      "bonus": "(6)",
+      "bonus": "(7)",
       "goalsFor": 22,
       "goalsAgainst": 14,
       "goalDiff": 8,
@@ -1724,7 +1724,7 @@
       "wins": 5,
       "draws": 1,
       "losses": 3,
-      "bonus": "(10)",
+      "bonus": "(12)",
       "goalsFor": 24,
       "goalsAgainst": 19,
       "goalDiff": 5,
@@ -1959,7 +1959,7 @@
       "wins": 4,
       "draws": 2,
       "losses": 3,
-      "bonus": "(6)",
+      "bonus": "(7)",
       "goalsFor": 23,
       "goalsAgainst": 17,
       "goalDiff": 6,
@@ -2032,7 +2032,7 @@
       "wins": 4,
       "draws": 2,
       "losses": 3,
-      "bonus": "(18)",
+      "bonus": "(19)",
       "goalsFor": 22,
       "goalsAgainst": 20,
       "goalDiff": 2,
@@ -2099,7 +2099,7 @@
       "wins": 3,
       "draws": 0,
       "losses": 6,
-      "bonus": "(14)",
+      "bonus": "(15)",
       "goalsFor": 12,
       "goalsAgainst": 34,
       "goalDiff": -22,
@@ -2178,7 +2178,7 @@
       "wins": 2,
       "draws": 2,
       "losses": 5,
-      "bonus": "(12)",
+      "bonus": "(14)",
       "goalsFor": 18,
       "goalsAgainst": 20,
       "goalDiff": -2,
@@ -5555,6 +5555,30 @@
         },
         {
           "telegramId": null,
+          "matchNo": 712763,
+          "status": null,
+          "date": "2027-02-27",
+          "time": "16:30",
+          "home": {
+            "name": "FC Hochdorf 04",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "away": {
+            "name": "FC Gunzwil II",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 353,
+            "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 711074,
           "status": null,
           "date": "2027-03-06",
@@ -6294,6 +6318,30 @@
         },
         {
           "telegramId": null,
+          "matchNo": 713150,
+          "status": null,
+          "date": "2027-03-01",
+          "time": "20:30",
+          "home": {
+            "name": "FC Sursee",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 380,
+            "orgId": 4
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 710743,
           "status": null,
           "date": "2027-03-13",
@@ -6303,6 +6351,30 @@
             "tier": 4,
             "own": false,
             "clubPageId": 373,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Knutwil",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713125,
+          "status": null,
+          "date": "2027-03-25",
+          "time": "20:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 369,
             "orgId": 7
           },
           "away": {
@@ -6934,7 +7006,7 @@
           "matchNo": 710654,
           "status": null,
           "date": "2027-02-13",
-          "time": null,
+          "time": "11:00",
           "home": {
             "name": "FC Wolhusen",
             "tier": 4,
@@ -6948,6 +7020,30 @@
             "own": false,
             "clubPageId": 385,
             "orgId": 7
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713181,
+          "status": null,
+          "date": "2027-02-20",
+          "time": "15:30",
+          "home": {
+            "name": "SC Obergeissenstein II",
+            "tier": 3,
+            "own": false,
+            "clubPageId": 365,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Wolhusen",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
           },
           "homeGoals": null,
           "awayGoals": null,
@@ -7577,6 +7673,30 @@
           "homeGoals": 4,
           "awayGoals": 1,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 712749,
+          "status": null,
+          "date": "2027-03-20",
+          "time": "18:00",
+          "home": {
+            "name": "FC Sempach III",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 379,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Buttisholz II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,
@@ -8830,6 +8950,30 @@
         },
         {
           "telegramId": null,
+          "matchNo": 713124,
+          "status": null,
+          "date": "2027-03-20",
+          "time": "17:00",
+          "home": {
+            "name": "SC Nebikon",
+            "tier": 4,
+            "own": false,
+            "clubPageId": 369,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Grosswangen-Ettiswil",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
+        },
+        {
+          "telegramId": null,
           "matchNo": 117414,
           "status": null,
           "date": "2027-04-03",
@@ -9452,6 +9596,30 @@
           "homeGoals": 2,
           "awayGoals": 2,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713131,
+          "status": null,
+          "date": "2027-02-20",
+          "time": "16:00",
+          "home": {
+            "name": "FC Rothenburg III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 373,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Hitzkirch II",
+            "tier": 4,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,

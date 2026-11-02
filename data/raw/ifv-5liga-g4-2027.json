@@ -65,7 +65,7 @@
     }
   ],
   "sourceUrl": "https://matchcenter.ifv.ch/default.aspx?oid=7&lng=1&s=2027&ln=13040&ls=25897&sg=70471&a=mrr",
-  "collectedAt": "2026-10-26T08:09:29.202Z",
+  "collectedAt": "2026-11-02T08:07:48.419Z",
   "matches": [
     {
       "telegramId": 4328755,
@@ -1398,7 +1398,7 @@
       "wins": 8,
       "draws": 0,
       "losses": 1,
-      "bonus": "(1)",
+      "bonus": "(2)",
       "goalsFor": 51,
       "goalsAgainst": 6,
       "goalDiff": 45,
@@ -1923,7 +1923,7 @@
       "wins": 4,
       "draws": 1,
       "losses": 4,
-      "bonus": "(10)",
+      "bonus": "(11)",
       "goalsFor": 17,
       "goalsAgainst": 18,
       "goalDiff": -1,
@@ -2287,7 +2287,7 @@
       "wins": 3,
       "draws": 0,
       "losses": 6,
-      "bonus": "(7)",
+      "bonus": "(12)",
       "goalsFor": 30,
       "goalsAgainst": 27,
       "goalDiff": 3,
@@ -2366,7 +2366,7 @@
       "wins": 2,
       "draws": 1,
       "losses": 6,
-      "bonus": "(2)",
+      "bonus": "(5)",
       "goalsFor": 15,
       "goalsAgainst": 44,
       "goalDiff": -29,
@@ -2463,7 +2463,7 @@
       "wins": 0,
       "draws": 1,
       "losses": 8,
-      "bonus": "(21)",
+      "bonus": "(32)",
       "goalsFor": 5,
       "goalsAgainst": 71,
       "goalDiff": -66,
@@ -6868,6 +6868,30 @@
           "homeGoals": 11,
           "awayGoals": 0,
           "played": true
+        },
+        {
+          "telegramId": null,
+          "matchNo": 713130,
+          "status": null,
+          "date": "2027-03-06",
+          "time": "10:00",
+          "home": {
+            "name": "FC Rothenburg III",
+            "tier": 5,
+            "own": false,
+            "clubPageId": 373,
+            "orgId": 7
+          },
+          "away": {
+            "name": "FC Ruswil III",
+            "tier": 5,
+            "own": true,
+            "clubPageId": null,
+            "orgId": null
+          },
+          "homeGoals": null,
+          "awayGoals": null,
+          "played": false
         },
         {
           "telegramId": null,
@@ -38365,11 +38389,11 @@
     },
     "4328782": {
       "telegramId": 4328782,
-      "matchNo": null,
+      "matchNo": 117829,
       "competition": "Meisterschaft - 5. Liga / Gruppe 4",
       "date": "2026-10-02",
       "time": "20:00",
-      "venue": "- Schützenberg, Ruswil - 1 (Schützenberg)",
+      "venue": "Schützenberg, Ruswil - 1 (Schützenberg)",
       "home": {
         "name": "FC Ruswil III",
         "teamId": 52709,
@@ -40785,11 +40809,11 @@
     },
     "4328786": {
       "telegramId": 4328786,
-      "matchNo": null,
+      "matchNo": 117833,
       "competition": "Meisterschaft - 5. Liga / Gruppe 4",
       "date": "2026-10-10",
       "time": "18:00",
-      "venue": "- FC Knutwil, Knutwil - Birrer Arena",
+      "venue": "FC Knutwil, Knutwil - Birrer Arena",
       "home": {
         "name": "FC Knutwil II",
         "teamId": 31022,
@@ -47037,11 +47061,11 @@
     },
     "4328798": {
       "telegramId": 4328798,
-      "matchNo": null,
+      "matchNo": 117845,
       "competition": "Meisterschaft - 5. Liga / Gruppe 4",
       "date": "2026-10-24",
       "time": "20:00",
-      "venue": "- Sportplatz Chrüzmatt, Dagmersellen - 1",
+      "venue": "Sportplatz Chrüzmatt, Dagmersellen - 1",
       "home": {
         "name": "FC Dagmersellen",
         "teamId": 30843,
@@ -47062,7 +47086,55 @@
         "home": 0,
         "away": 2
       },
-      "events": [],
+      "events": [
+        {
+          "eventId": 1,
+          "roleId": 1126952,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 26,
+          "stoppage": 0,
+          "minuteRaw": "26'",
+          "label": "Tor Hochdorf",
+          "detail": "0:1Torschütze Lewin Meyer",
+          "runningScore": {
+            "home": 0,
+            "away": 1
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Lewin Meyer"
+        },
+        {
+          "eventId": 1,
+          "roleId": 1126965,
+          "type": "goal",
+          "icon": "tor.gif",
+          "minute": 35,
+          "stoppage": 0,
+          "minuteRaw": "35'",
+          "label": "Tor Hochdorf",
+          "detail": "0:2Torschütze Dario Meyer",
+          "runningScore": {
+            "home": 0,
+            "away": 2
+          },
+          "penalty": false,
+          "ownGoal": false,
+          "scorer": "Dario Meyer"
+        },
+        {
+          "eventId": 3,
+          "roleId": 1206774,
+          "type": "yellow",
+          "icon": "gelb.gif",
+          "minute": 79,
+          "stoppage": 0,
+          "minuteRaw": "79'",
+          "label": "Verwarnung Pascal Tunaj (Hochdorf)",
+          "detail": ""
+        }
+      ],
       "lineups": {
         "home": {
           "team": "FC Dagmersellen",
@@ -47217,7 +47289,7 @@
               "captain": false,
               "position": null,
               "marks": [],
-              "appeared": true
+              "appeared": false
             },
             {
               "personId": 708239,
@@ -47352,7 +47424,12 @@
               "name": "Dario Meyer",
               "captain": false,
               "position": "Mittelfeld defensiv rechts",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "35'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47392,7 +47469,12 @@
               "name": "Lewin Meyer",
               "captain": false,
               "position": "Flügel links",
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "tor.gif",
+                  "minute": "26'"
+                }
+              ],
               "appeared": true
             },
             {
@@ -47454,7 +47536,12 @@
               "name": "Pascal Tunaj",
               "captain": false,
               "position": null,
-              "marks": [],
+              "marks": [
+                {
+                  "icon": "gelb.gif",
+                  "minute": "79'"
+                }
+              ],
               "appeared": true
             }
           ],
